@@ -146,7 +146,7 @@ def ik_upload(path, folder):
     r.raise_for_status()
     url = r.json()['url']
     requests.post(f'{IK}/files/purge', auth=ika(), json={'url': url}, timeout=60)
-    return f'{url}?v={int(path.stat().st_mtime)}'
+    return f'{url}?tr=orig&v={int(path.stat().st_mtime)}'
 
 
 # ---------------- graphics ----------------
