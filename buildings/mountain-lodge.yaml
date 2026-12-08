@@ -66,7 +66,7 @@ sections:
     photos:
       - mountain-lodge-atrium-lounge-seating.jpg
       - {file: mountain-lodge-pet-friendly-exterior.jpg, cue: pet-friendly}
-      - {file: mountain-lodge-2br-condo-primary-bedroom.jpg, cue: central air}
+      - {file: mountain-lodge-portable-ac.jpg, cue: central air}
       - {file: mountain-lodge-snowy-parking-courtyard.jpg, cue: busy holiday}
       - mountain-lodge-twilight-aerial-parking-and-slopes.jpg
   - text: >-
