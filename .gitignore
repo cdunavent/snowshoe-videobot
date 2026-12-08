@@ -5,3 +5,4 @@ out/
 assets/music/
 assets/logo.png
 .last-request
+__pycache__/
