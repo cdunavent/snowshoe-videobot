@@ -7,7 +7,7 @@ youtube:
   title: "Mountain Lodge at Snowshoe: Newly Renovated Ski-In/Ski-Out Condos"
 title_card:
   line1: Mountain Lodge
-  line2: Snowshoe Village · Snowshoe, WV
+  line2: Next to Snowshoe Village · Snowshoe, WV
   seconds: 6
 contact:
   name: Chris Dunavent, Broker
@@ -35,7 +35,7 @@ sections:
       ski-in, ski-out access, the Ballhooter lift steps away, and the Village right outside the door.
       Park your car on Friday, and you won't need it again until Sunday.
     photos:
-      - {file: mountain-lodge-snowy-exterior-wayfinding-sign.jpg, label: In Snowshoe Village}
+      - {file: mountain-lodge-snowy-exterior-wayfinding-sign.jpg, label: Next to Snowshoe Village}
       - {file: mountain-lodge-ballhooter-lift-winter-view.jpg, cue: Ballhooter, label: Ski-in / ski-out}
       - {file: mountain-lodge-snowshoe-village-twilight-aerial.jpg, cue: Village right outside}
       - {file: mountain-lodge-winter-main-entrance.jpg, cue: Park your car}
