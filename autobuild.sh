@@ -53,7 +53,7 @@ status RUNNING
 venv/bin/python - "$ARGS" > /tmp/vb-build.log 2>&1 <<'EOF'
 import json, os, sys
 args = json.loads(sys.argv[1])
-if not args or args[0] not in ('build', 'patch', 'check', 'upload', 'thumb', 'unlabel'):
+if not args or args[0] not in ('build', 'patch', 'check', 'upload', 'thumb', 'unlabel', 'avatars'):
     sys.exit(f'refused: {args}')
 os.execv('venv/bin/python', ['venv/bin/python', 'videobot.py', *args])
 EOF

@@ -772,6 +772,64 @@ def yt_unlabel(slug):
     print('AI LABEL OFF', vid, r.json()['status'].get('containsSyntheticMedia'))
 
 
+def make_avatars():
+    """Channel profile picture options (800x800). Uploads previews to /Videos/drafts/avatar."""
+    lg = logo_img()
+    a = lg.split()[-1]
+    rows = [any(a.getpixel((x, y)) > 40 for x in range(0, a.width, 2)) for y in range(a.height)]
+    top = rows.index(True)
+    bot = top
+    while bot < len(rows) and rows[bot]:
+        bot += 1
+    icon = lg.crop((0, top, lg.width, bot))
+    icon = icon.crop(icon.split()[-1].getbbox())
+    navy = (20, 28, 44, 255)
+    out = []
+
+    def circle_base(bg):
+        im = Image.new('RGBA', (800, 800), bg)
+        return im, ImageDraw.Draw(im)
+
+    # A: mountain mark only, big, on navy with orange ring
+    im, d = circle_base(navy)
+    ic = icon.resize((600, round(600 * icon.height / icon.width)), Image.LANCZOS)
+    im.alpha_composite(ic, ((800 - ic.width) // 2, (800 - ic.height) // 2 - 10))
+    d.ellipse([18, 18, 782, 782], outline=ORANGE, width=22)
+    out.append(('avatar-a-mark.png', im))
+    # B: mark + SNOWSHOE wordmark, stacked, large
+    im, d = circle_base(navy)
+    ic = icon.resize((470, round(470 * icon.height / icon.width)), Image.LANCZOS)
+    y0 = 400 - (ic.height + 150) // 2
+    im.alpha_composite(ic, ((800 - ic.width) // 2, y0))
+    d.text((400, y0 + ic.height + 30), 'SNOWSHOE', font=font(104, 'ExtraBold'), fill=(255, 255, 255, 255), anchor='ma')
+    d.text((400, y0 + ic.height + 140), 'PREMIER REALTY', font=font(50, 'Bold'), fill=ORANGE, anchor='ma')
+    d.ellipse([18, 18, 782, 782], outline=ORANGE, width=22)
+    out.append(('avatar-b-mark-words.png', im))
+    # C: Chris's headshot with orange ring
+    hs = ROOT / 'assets' / 'headshot.png'
+    if hs.exists():
+        im, d = circle_base(navy)
+        im.alpha_composite(Image.open(hs).convert('RGBA').resize((740, 740), Image.LANCZOS), (30, 30))
+        d.ellipse([10, 10, 790, 790], outline=ORANGE, width=22)
+        out.append(('avatar-c-headshot.png', im))
+    dest = ROOT / 'out'
+    dest.mkdir(exist_ok=True)
+    for name, im in out:
+        # preview as YouTube shows it: round crop, plus a small 98px copy at the corner
+        m = Image.new('L', (800, 800), 0)
+        ImageDraw.Draw(m).ellipse([0, 0, 799, 799], fill=255)
+        prev = Image.new('RGBA', (1000, 800), (255, 255, 255, 255))
+        rim = im.copy(); rim.putalpha(m)
+        prev.alpha_composite(rim, (0, 0))
+        prev.alpha_composite(rim.resize((98, 98), Image.LANCZOS), (860, 40))
+        prev.alpha_composite(rim.resize((40, 40), Image.LANCZOS), (889, 170))
+        im.convert('RGB').save(dest / name)
+        pv = dest / name.replace('.png', '-preview.png')
+        prev.convert('RGB').save(pv)
+        print('AVATAR', name, ik_upload(pv, '/Videos/drafts/avatar').split('?')[0])
+        ik_upload(dest / name, '/Videos/drafts/avatar')
+
+
 def check():
     ok = True
     for k in ('ELEVENLABS_API_KEY', 'IMAGEKIT_PRIVATE_KEY'):
@@ -786,7 +844,7 @@ def check():
 if __name__ == '__main__':
     load_env()
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel'])
+    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars'])
     ap.add_argument('slug', nargs='?')
     ap.add_argument('--upload', action='store_true')
     ap.add_argument('--force', action='store_true', help='upload: upload again even if already posted')
@@ -797,6 +855,8 @@ if __name__ == '__main__':
         check()
     elif a.cmd == 'yt-auth':
         yt_auth()
+    elif a.cmd == 'avatars':
+        make_avatars()
     elif a.cmd == 'unlabel':
         yt_unlabel(a.slug)
     elif a.cmd == 'upload':
