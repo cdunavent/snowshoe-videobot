@@ -830,6 +830,19 @@ def make_avatars():
         ik_upload(dest / name, '/Videos/drafts/avatar')
 
 
+def logo_icon():
+    """Just the mountain mark from the logo (no wordmark)."""
+    lg = logo_img()
+    a = lg.split()[-1]
+    rows = [any(a.getpixel((x, y)) > 40 for x in range(0, a.width, 2)) for y in range(a.height)]
+    top = rows.index(True)
+    bot = top
+    while bot < len(rows) and rows[bot]:
+        bot += 1
+    icon = lg.crop((0, top, lg.width, bot))
+    return icon.crop(icon.split()[-1].getbbox())
+
+
 def make_banners():
     """Channel banner options (2560x1440; text kept in YouTube's 1546x423 safe area)."""
     files = {f['name']: f for f in ik_list('/Snowshoe/EDITED')}
@@ -840,7 +853,6 @@ def make_banners():
         m = [n for n in files if w in n]
         if m:
             picks.append(sorted(m, key=len)[0])
-    lg = logo_img()
     dest = ROOT / 'out'
     dest.mkdir(exist_ok=True)
     BW, BH, SW, SH = 2560, 1440, 1546, 423
@@ -857,9 +869,10 @@ def make_banners():
             bd.line([(0, y), (BW, y)], fill=(15, 22, 35, int(205 * a)))
         im.alpha_composite(band)
         d = ImageDraw.Draw(im)
-        l = lg.resize((400, round(400 * lg.height / lg.width)), Image.LANCZOS)
-        im.alpha_composite(l, (sx + 20, (BH - l.height) // 2))
-        x = sx + 20 + 400 + 45
+        icon = logo_icon()
+        l = icon.resize((330, round(330 * icon.height / icon.width)), Image.LANCZOS)
+        im.alpha_composite(l, (sx + 30, (BH - l.height) // 2))
+        x = sx + 30 + 330 + 45
         d.rectangle([x, sy + 70, x + 8, sy + SH - 70], fill=ORANGE)
         x += 45
         room = sx + SW - 20 - x
@@ -868,12 +881,11 @@ def make_banners():
             while size > 20 and d.textlength(text, font=font(size, weight)) > room:
                 size -= 2
             return font(size, weight)
-        shadow_text(d, (x, sy + 80), 'Snowshoe Condo Tours', fit('Snowshoe Condo Tours', 96, 'ExtraBold'),
-                    (255, 255, 255, 255))
-        shadow_text(d, (x + 3, sy + 205), 'Buy smarter. Rent smarter.',
-                    fit('Buy smarter. Rent smarter.', 62, 'Bold'), ORANGE)
-        shadow_text(d, (x + 3, sy + 295), 'Building-by-building guides to Snowshoe, WV',
-                    fit('Building-by-building guides to Snowshoe, WV', 38, 'SemiBold'), (255, 255, 255, 235))
+        for txt, yy, size, weight, col in (
+                ('Snowshoe Premier Realty', 80, 96, 'ExtraBold', (255, 255, 255, 255)),
+                ('Buy smarter. Rent smarter.', 205, 62, 'Bold', ORANGE),
+                ('Snowshoe, WV condos, homes & building tours', 295, 38, 'SemiBold', (255, 255, 255, 235))):
+            shadow_text(d, (x + (0 if yy == 80 else 3), sy + yy), txt, fit(txt, size, weight), col)
         out = dest / f'banner-{"abc"[i]}.jpg'
         im.convert('RGB').save(out, quality=92)
         # preview: full banner with the TV/desktop/phone crops outlined
