@@ -1,0 +1,49 @@
+#!/bin/bash
+# Runs every minute from a systemd timer (see install-autobuild.sh).
+# Pulls GitHub. When request.yaml has a new id, runs: videobot.py <args>
+# and posts a status report to ImageKit: /Videos/drafts/status/status.txt
+cd /opt/videobot || exit 1
+exec 9>/tmp/vb-autobuild.lock
+flock -n 9 || exit 0
+
+git pull -q --ff-only >/tmp/vb-pull.log 2>&1
+
+read -r ID ARGS < <(venv/bin/python - <<'EOF'
+import yaml, json
+r = yaml.safe_load(open('request.yaml')) or {}
+print(r.get('id', 0), json.dumps([str(a) for a in r.get('args') or []]))
+EOF
+)
+LAST=$(cat .last-request 2>/dev/null)
+if [ -z "$LAST" ]; then echo "$ID" > .last-request; exit 0; fi
+[ "$ID" = "$LAST" ] && exit 0
+echo "$ID" > .last-request
+
+status() {  # status <state> [exit code]
+  {
+    echo "request: $ID"
+    echo "state: $1"
+    [ -n "$2" ] && echo "exit: $2"
+    echo "args: $ARGS"
+    echo "commit: $(git log --oneline -1)"
+    echo "time: $(date -Is)"
+    echo "----- log -----"
+    grep -vE '^\+ ' /tmp/vb-build.log 2>/dev/null | tail -n 60
+  } > /tmp/status.txt
+  venv/bin/python - <<'EOF'
+import pathlib, videobot as vb
+vb.load_env()
+print(vb.ik_upload(pathlib.Path('/tmp/status.txt'), '/Videos/drafts/status'))
+EOF
+}
+
+: > /tmp/vb-build.log
+status RUNNING
+venv/bin/python - "$ARGS" > /tmp/vb-build.log 2>&1 <<'EOF'
+import json, os, sys
+args = json.loads(sys.argv[1])
+if not args or args[0] not in ('build', 'patch', 'check'):
+    sys.exit(f'refused: {args}')
+os.execv('venv/bin/python', ['venv/bin/python', 'videobot.py', *args])
+EOF
+status DONE $?
