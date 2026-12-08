@@ -22,39 +22,42 @@ sections:
     photos:
       - mountain-lodge-winter-twilight-aerial.jpg
       - mountain-lodge-slopeside-lodge-aerial.jpg
-      - mountain-lodge-atrium-wide-view.jpg
+      - {file: mountain-lodge-lobby-chairlift-bench.jpg, cue: renovation}
   - text: >-
       And the location was always the best part. It sits right at the edge of Snowshoe Village, with
       ski-in, ski-out access, the Ballhooter lift steps away, and the Village right outside the door.
       Park your car on Friday, and you won't need it again until Sunday.
     photos:
-      - mountain-lodge-ballhooter-lift-winter-view.jpg
+      - {file: mountain-lodge-ballhooter-lift-winter-view.jpg, cue: Ballhooter}
       - mountain-lodge-ski-lift-and-slopes-aerial.jpg
-      - mountain-lodge-snowshoe-village-twilight-aerial.jpg
-      - mountain-lodge-winter-main-entrance.jpg
+      - {file: mountain-lodge-snowshoe-village-twilight-aerial.jpg, cue: Village right outside}
+      - {file: mountain-lodge-winter-main-entrance.jpg, cue: Park your car}
   - text: >-
       Units range from one-bedroom condos all the way up to a handful of three-bedroom units that can
       sleep up to ten guests. Additionally, there are six units in the building that have wood-burning
       fireplaces.
     photos:
-      - mountain-lodge-2br-condo-living-room.jpg
       - mountain-lodge-2br-condo-kitchen.jpg
       - mountain-lodge-2br-condo-primary-bedroom.jpg
       - mountain-lodge-1br-condo-bathroom.jpg
       - mountain-lodge-3br-condo-balcony-view.jpg
+      - {file: mountain-lodge-2br-condo-living-room.jpg, cue: wood-burning}
   - text: >-
       The renovated common areas include a twenty-four-hour front desk, a gym with some of the best
       views on the mountain, a Glice synthetic skating rink, billiards, ping pong, and a kids' play
       area. Some of those amenities carry a fee. Al Dente, a seasonal Italian restaurant, is
       downstairs, and Split Rock Pools is right next door to Mountain Lodge.
     photos:
-      - mountain-lodge-front-desk-ski-family.jpg
-      - mountain-lodge-fitness-room.jpg
-      - mountain-lodge-atrium-skating-rink.jpg
-      - mountain-lodge-billiards-lounge.jpg
-      - mountain-lodge-ping-pong-room.jpg
-      - mountain-lodge-indoor-playground.jpg
-      - mountain-lodge-atrium-market.jpg
+      - mountain-lodge-atrium-wide-view.jpg
+      - {file: mountain-lodge-front-desk-ski-family.jpg, cue: front desk}
+      - {file: mountain-lodge-fitness-room.jpg, cue: gym}
+      - {file: mountain-lodge-atrium-skating-rink.jpg, cue: skating rink}
+      - {file: mountain-lodge-billiards-lounge.jpg, cue: billiards}
+      - {file: mountain-lodge-ping-pong-room.jpg, cue: ping pong}
+      - {file: mountain-lodge-indoor-playground.jpg, cue: play area}
+      - {file: mountain-lodge-atrium-market.jpg, cue: carry a fee}
+      - {file: mountain-lodge-al-dente-restaurant.jpg, cue: Al Dente}
+      - {file: mountain-lodge-split-rock-pools.jpg, cue: Split Rock}
   - text: >-
       A few things buyers should know. Mountain Lodge is now pet-friendly for owners, but not for
       guests. There's no central air in the building, though many owners have added portable A/C for
@@ -62,18 +65,20 @@ sections:
       cars may need to park at Top of the World and take the shuttle.
     photos:
       - mountain-lodge-lobby-stone-fireplace.jpg
-      - mountain-lodge-snowy-parking-courtyard.jpg
+      - {file: mountain-lodge-atrium-shop-overlook.jpg, cue: pet-friendly}
+      - {file: mountain-lodge-atrium-lounge-seating.jpg, cue: central air}
+      - {file: mountain-lodge-snowy-parking-courtyard.jpg, cue: busy holiday}
       - mountain-lodge-twilight-aerial-parking-and-slopes.jpg
   - text: >-
       Because of where it sits, Mountain Lodge is a favorite with renters. Its back door literally
       leads directly to the slopes. Great location!
     photos:
       - mountain-lodge-ski-slope-view-seating.jpg
-      - mountain-lodge-ski-lockers.jpg
+      - {file: mountain-lodge-ski-lift-and-slopes-aerial.jpg, cue: back door}
   - text: >-
       I also run a vacation rental company here, so I can tell you how these condos actually perform.
       To see what's for sale, check the link below. I'm Chris, broker with Snowshoe Premier Realty.
       Questions about Mountain Lodge? Call me at 301-501-7231.
     photos:
       - mountain-lodge-atrium-fireplace-lounge.jpg
-      - mountain-lodge-lodge-and-chalets-twilight-aerial.jpg
+      - {file: mountain-lodge-lodge-and-chalets-twilight-aerial.jpg, cue: for sale}
