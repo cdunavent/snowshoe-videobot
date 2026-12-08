@@ -226,16 +226,32 @@ def make_endcard(cfg, bg_path, out):
     # WV REC advertising rule (174CSR1 §17): company name, broker name + "Broker",
     # licensed office physical address, and phone number on every ad.
     c = {**CONTACT, **(cfg.get('contact') or {})}
-    shadow_text(d, (W // 2, y), c['name'], font(64), (255, 255, 255, 255), 'ma')
-    y += 88
-    shadow_text(d, (W // 2, y), c['company'], font(48), (255, 255, 255, 255), 'ma')
-    d.rectangle([W // 2 - 60, y + 72, W // 2 + 60, y + 78], fill=(255, 151, 31, 255))
-    y += 105
-    for line in (c['address'], f"Office: {c['phone']}", c['email'], c['website']):
-        shadow_text(d, (W // 2, y), line, font(42, 'SemiBold'), (255, 255, 255, 255), 'ma')
-        y += 62
+    hs_path = ROOT / 'assets' / 'headshot.png'
+    parts = c['address'].split(', ')
+    street, town = ', '.join(parts[:-2]), ', '.join(parts[-2:])  # two lines
+    lines = [(c['name'], font(64), 88), (c['company'], font(48), 105)] + \
+            [(t, font(42, 'SemiBold'), 62) for t in
+             (street, town, f"Office: {c['phone']}", c['email'], c['website'])]
+    block_h = sum(h for _, _, h in lines)
+    if hs_path.exists():
+        # Headshot on the left, contact block left-aligned beside it
+        hs_d = 340
+        text_w = max(d.textlength(t, font=f) for t, f, _ in lines)
+        x0 = int((W - (hs_d + 60 + text_w)) // 2)
+        hy = y + (block_h - hs_d) // 2
+        d.ellipse([x0 - 8, hy - 8, x0 + hs_d + 8, hy + hs_d + 8], fill=ORANGE)
+        im.alpha_composite(Image.open(hs_path).convert('RGBA').resize((hs_d, hs_d), Image.LANCZOS), (x0, hy))
+        tx, anchor = x0 + hs_d + 60, 'la'
+    else:
+        tx, anchor = W // 2, 'ma'
+    for i, (t, f, h) in enumerate(lines):
+        shadow_text(d, (tx, y), t, f, (255, 255, 255, 255), anchor)
+        if i == 1:
+            bx = tx if anchor == 'la' else W // 2 - 60
+            d.rectangle([bx, y + 72, bx + 120, y + 78], fill=ORANGE)
+        y += h
     shadow_text(d, (W // 2, y + 22), c.get('cta', 'Subscribe for more Snowshoe building tours').upper(),
-                font(32, 'SemiBold'), (255, 151, 31, 255), 'ma')
+                font(32, 'SemiBold'), ORANGE, 'ma')
     im.convert('RGB').save(out, quality=95)
 
 
