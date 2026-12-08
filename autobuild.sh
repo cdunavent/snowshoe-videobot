@@ -6,7 +6,11 @@ cd /opt/videobot || exit 1
 exec 9>/tmp/vb-autobuild.lock
 flock -n 9 || exit 0
 
-git pull -q --ff-only >/tmp/vb-pull.log 2>&1
+if ! git pull -q --ff-only >/tmp/vb-pull.log 2>&1; then
+  # Stray untracked files (never ignored ones like .env, venv, work, out) can block a pull
+  git clean -fdq -e .env -e venv -e work -e out -e assets -e .last-request
+  git pull -q --ff-only >>/tmp/vb-pull.log 2>&1
+fi
 
 read -r ID ARGS < <(venv/bin/python - <<'EOF'
 import yaml, json
@@ -34,6 +38,13 @@ status() {  # status <state> [exit code]
 import pathlib, videobot as vb
 vb.load_env()
 print(vb.ik_upload(pathlib.Path('/tmp/status.txt'), '/Videos/drafts/status'))
+EOF
+  # Per-request copy with a fresh name, so the CDN can never serve a stale report
+  cp /tmp/status.txt "/tmp/status-$ID.txt"
+  venv/bin/python - "/tmp/status-$ID.txt" <<'EOF'
+import pathlib, sys, videobot as vb
+vb.load_env()
+print(vb.ik_upload(pathlib.Path(sys.argv[1]), '/Videos/drafts/status'))
 EOF
 }
 
