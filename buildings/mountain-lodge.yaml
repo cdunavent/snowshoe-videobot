@@ -19,17 +19,17 @@ endcard_photo: mountain-lodge-winter-twilight-aerial.jpg
 hook:
   shots:
     - {photo: mountain-lodge-lodge-and-chalets-twilight-aerial.jpg, text: "Ski-in.\nSki-out.", seconds: 1.1}
-    - {photo: mountain-lodge-lobby-stone-fireplace.jpg, text: "Fully\nrenovated.", seconds: 1.1}
+    - {photo: mountain-lodge-lobby-stone-fireplace.jpg, text: "Brand-new\nlobby.", seconds: 1.1}
     - {photo: mountain-lodge-ballhooter-lift-winter-view.jpg, text: "Steps to\nBallhooter.", seconds: 1.1}
 # Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
 sections:
   - text: >-
-      If you wrote off Mountain Lodge years ago, it's time for a second look. A recent renovation,
-      inside and out, has completely changed this building.
+      If you wrote off Mountain Lodge years ago, it's time for a second look. New siding and decks in
+      2023, and a completely renovated lobby and common areas in 2024, have transformed this building.
     photos:
       - mountain-lodge-winter-twilight-aerial.jpg
-      - mountain-lodge-twilight-aerial-over-the-basin.jpg
-      - {file: mountain-lodge-lobby-stone-fireplace.jpg, cue: renovation, label: Newly renovated}
+      - {file: mountain-lodge-twilight-aerial-over-the-basin.jpg, cue: New siding, label: New siding & decks (2023)}
+      - {file: mountain-lodge-lobby-stone-fireplace.jpg, cue: renovated lobby, label: Common areas renovated (2024)}
   - text: >-
       And the location was always the best part. It sits right at the edge of Snowshoe Village, with
       ski-in, ski-out access, the Ballhooter lift steps away, and the Village right outside the door.
