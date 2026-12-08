@@ -122,19 +122,24 @@ def ik_list(folder):
 
 
 def fetch_photos(folder, names, dest):
+    """Download photos. A plain name comes from the building's folder; a name starting
+    with / is a full ImageKit path, e.g. /Snowshoe/EDITED/snowshoe-village-winter-walkway-to-slopes.jpg"""
     dest.mkdir(parents=True, exist_ok=True)
-    need = [n for n in names if not (dest / n).exists()]
-    if not need:
-        return
-    found = {f['name']: f for f in ik_list(folder)}
-    missing = [n for n in need if n not in found]
-    if missing:
-        sys.exit(f'Missing in ImageKit {folder}: {missing}')
-    for n in need:
-        r = requests.get(found[n]['url'], timeout=300)
-        r.raise_for_status()
-        (dest / n).write_bytes(r.content)
-        print('photo', n, flush=True)
+    groups = {}
+    for n in names:
+        d, b = n.rsplit('/', 1) if n.startswith('/') else (folder, n)
+        if not (dest / b).exists():
+            groups.setdefault(d, []).append(b)
+    for d, need in groups.items():
+        found = {f['name']: f for f in ik_list(d)}
+        missing = [n for n in need if n not in found]
+        if missing:
+            sys.exit(f'Missing in ImageKit {d}: {missing}')
+        for n in need:
+            r = requests.get(found[n]['url'], timeout=300)
+            r.raise_for_status()
+            (dest / n).write_bytes(r.content)
+            print('photo', n, flush=True)
 
 
 def ik_upload(path, folder):
@@ -438,10 +443,10 @@ def build(slug, upload):
     for i, (p, d, kind) in enumerate(plan):
         c = work / f'clip{i:02d}.mp4'
         move = 'in' if kind == 'hook' else MOVES[i % len(MOVES)]
-        render_clip(photos / p, d + TD, move, c)
+        render_clip(photos / pathlib.Path(p).name, d + TD, move, c)
         clips.append((c, d, kind))
     endcard = work / 'endcard.jpg'
-    make_endcard(cfg, photos / cfg['endcard_photo'], endcard)
+    make_endcard(cfg, photos / pathlib.Path(cfg['endcard_photo']).name, endcard)
     ec = work / 'clip_end.mp4'
     render_clip(endcard, OUTRO, 'in', ec)
     clips.append((ec, OUTRO, 'end'))
