@@ -21,15 +21,15 @@ sections:
       inside and out, has completely changed this building.
     photos:
       - mountain-lodge-winter-twilight-aerial.jpg
-      - mountain-lodge-slopeside-lodge-aerial.jpg
+      - mountain-lodge-twilight-aerial-over-the-basin.jpg
       - {file: mountain-lodge-lobby-stone-fireplace.jpg, cue: renovation}
   - text: >-
       And the location was always the best part. It sits right at the edge of Snowshoe Village, with
       ski-in, ski-out access, the Ballhooter lift steps away, and the Village right outside the door.
       Park your car on Friday, and you won't need it again until Sunday.
     photos:
+      - mountain-lodge-snowy-exterior-wayfinding-sign.jpg
       - {file: mountain-lodge-ballhooter-lift-winter-view.jpg, cue: Ballhooter}
-      - mountain-lodge-ski-lift-and-slopes-aerial.jpg
       - {file: mountain-lodge-snowshoe-village-twilight-aerial.jpg, cue: Village right outside}
       - {file: mountain-lodge-winter-main-entrance.jpg, cue: Park your car}
   - text: >-
@@ -74,7 +74,7 @@ sections:
       leads directly to the slopes. Great location!
     photos:
       - mountain-lodge-ski-slope-view-seating.jpg
-      - {file: mountain-lodge-ski-lift-and-slopes-aerial.jpg, cue: back door}
+      - {file: mountain-lodge-ski-lockers.jpg, cue: back door}
   - text: >-
       I also run a vacation rental company here, so I can tell you how these condos actually perform.
       To see what's for sale, check the link below. I'm Chris, broker with Snowshoe Premier Realty.
