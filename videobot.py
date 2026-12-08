@@ -651,9 +651,10 @@ def yth():
 def yt_description(cfg):
     y = cfg.get('youtube') or {}
     c = {**CONTACT, **(cfg.get('contact') or {})}
-    parts = [y.get('description', '').strip()]
-    if y.get('community_url'):
-        parts.append(f"{cfg['name']} condos for sale, photos and building details:\n{y['community_url']}")
+    parts = []
+    if y.get('community_url'):  # first line: the video ends with "check the link below"
+        parts.append(f"See what's for sale at {cfg['name']}: {y['community_url']}")
+    parts.append(y.get('description', '').strip())
     parts.append('\n'.join([c['name'], c['company'], c['address'], f"Office: {c['phone']}",
                             c['email'], f"https://www.{c['website']}"]))
     if y.get('hashtags'):
