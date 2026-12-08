@@ -5,6 +5,17 @@ voice: Chris 1
 history_item_id:
 youtube:
   title: "Mountain Lodge at Snowshoe: Ski-In/Ski-Out Condos, Newly Renovated Lobby & Exterior"
+  # Community page on snowshoemtnhomes.com (links to the FlexMLS listings). Required before upload.
+  community_url:
+  description: |
+    A quick tour of Mountain Lodge at Snowshoe Mountain, WV: ski-in/ski-out condos right next to Snowshoe Village and steps from the Ballhooter lift. New siding and decks in 2023 and a completely renovated lobby and common areas in 2024, plus a 24-hour front desk, gym, Glice skating rink, game room, Al Dente Italian restaurant downstairs, and a large, gated, private parking lot. Pet-friendly for owners.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty. I also own Mountaintop Condos, a vacation rental company here on the mountain, so I can tell you how these condos actually rent, not just how they look.
+  tags: [Mountain Lodge Snowshoe, Snowshoe WV condos, Snowshoe Mountain real estate, ski in ski out condo West Virginia, Snowshoe condos for sale, Snowshoe Village, Ballhooter, West Virginia ski condo, Snowshoe Premier Realty, vacation rental investment]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiInSkiOut]
+  category: 19   # Travel & Events
+  thumbnail_text: "Mountain\nLodge"
+  thumbnail_sub: "Ski-in / Ski-out · Snowshoe, WV"
 title_card:
   line1: Mountain Lodge
   line2: Next to Snowshoe Village · Snowshoe, WV

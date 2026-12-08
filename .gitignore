@@ -6,3 +6,4 @@ assets/music/
 assets/logo.png
 .last-request
 __pycache__/
+youtube-token.json

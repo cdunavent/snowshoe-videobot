@@ -3,6 +3,8 @@
 
   venv/bin/python videobot.py build mountain-lodge [--upload]
   venv/bin/python videobot.py check
+  venv/bin/python videobot.py yt-auth            (one time, run by hand)
+  venv/bin/python videobot.py upload mountain-lodge
 """
 import argparse, json, os, pathlib, re, shutil, subprocess, sys, time
 import requests, yaml
@@ -603,6 +605,156 @@ def patch(slug, old, new):
     print(f'PATCHED {a:.2f}-{b:.2f}s; now {probe_dur(audio):.1f}s. Rebuild to see it.', flush=True)
 
 
+# ---------------- YouTube ----------------
+GOOG_TOKEN = 'https://oauth2.googleapis.com/token'
+YT = 'https://www.googleapis.com/youtube/v3'
+YT_TOKEN_FILE = ROOT / 'youtube-token.json'
+PLAYLIST = 'Snowshoe Condo & Community Tours'
+
+
+def yt_auth():
+    """One-time: approve this server for the YouTube channel (device code flow)."""
+    cid = os.environ['YT_CLIENT_ID']
+    r = requests.post('https://oauth2.googleapis.com/device/code', timeout=60,
+                      data={'client_id': cid, 'scope': 'https://www.googleapis.com/auth/youtube'})
+    r.raise_for_status()
+    dc = r.json()
+    print(f"\n  1. Open {dc['verification_url']}\n  2. Enter code:  {dc['user_code']}\n"
+          f"  3. Pick the Snowshoe Premier Realty channel and allow.\n\n  Waiting...", flush=True)
+    while True:
+        time.sleep(dc.get('interval', 5))
+        t = requests.post(GOOG_TOKEN, timeout=60, data={
+            'client_id': cid, 'client_secret': os.environ['YT_CLIENT_SECRET'],
+            'device_code': dc['device_code'],
+            'grant_type': 'urn:ietf:params:oauth:grant-type:device_code'}).json()
+        if 'refresh_token' in t:
+            YT_TOKEN_FILE.write_text(json.dumps({'refresh_token': t['refresh_token']}))
+            YT_TOKEN_FILE.chmod(0o600)
+            ch = requests.get(f'{YT}/channels', params={'part': 'snippet', 'mine': 'true'},
+                              headers={'Authorization': f"Bearer {t['access_token']}"}, timeout=60).json()
+            names = [i['snippet']['title'] for i in ch.get('items', [])]
+            print('YOUTUBE CONNECTED:', ', '.join(names) or '(no channel found)')
+            return
+        if t.get('error') not in ('authorization_pending', 'slow_down'):
+            sys.exit(f"YouTube auth failed: {t}")
+
+
+def yth():
+    tok = json.loads(YT_TOKEN_FILE.read_text())
+    r = requests.post(GOOG_TOKEN, timeout=60, data={
+        'client_id': os.environ['YT_CLIENT_ID'], 'client_secret': os.environ['YT_CLIENT_SECRET'],
+        'refresh_token': tok['refresh_token'], 'grant_type': 'refresh_token'})
+    r.raise_for_status()
+    return {'Authorization': f"Bearer {r.json()['access_token']}"}
+
+
+def yt_description(cfg):
+    y = cfg.get('youtube') or {}
+    c = {**CONTACT, **(cfg.get('contact') or {})}
+    parts = [y.get('description', '').strip()]
+    if y.get('community_url'):
+        parts.append(f"{cfg['name']} condos for sale, photos and building details:\n{y['community_url']}")
+    parts.append('\n'.join([c['name'], c['company'], c['address'], f"Office: {c['phone']}",
+                            c['email'], f"https://www.{c['website']}"]))
+    if y.get('hashtags'):
+        parts.append(' '.join('#' + h.lstrip('#') for h in y['hashtags']))
+    return '\n\n'.join(p for p in parts if p)
+
+
+def make_thumbnail(cfg, work, out):
+    y = cfg.get('youtube') or {}
+    photo = work / 'photos' / pathlib.Path(y.get('thumbnail_photo') or cfg['endcard_photo']).name
+    im = cover(Image.open(photo), 1280, 720).convert('RGBA')
+    shade = Image.new('RGBA', (1280, 720), (0, 0, 0, 0))
+    sd = ImageDraw.Draw(shade)
+    for x in range(1280):
+        sd.line([(x, 0), (x, 720)], fill=(15, 22, 35, int(200 * max(0, 1 - x / 900))))
+    im.alpha_composite(shade)
+    d = ImageDraw.Draw(im)
+    lines = (y.get('thumbnail_text') or cfg['name']).upper().split('\n')
+    yy = 360 - len(lines) * 62
+    d.rectangle([60, yy + 10, 72, yy + len(lines) * 124 - 20], fill=ORANGE)
+    for ln in lines:
+        shadow_text(d, (100, yy), ln, font(110, 'ExtraBold'), (255, 255, 255, 255))
+        yy += 124
+    shadow_text(d, (104, yy + 10), (y.get('thumbnail_sub') or 'Snowshoe, WV').upper(),
+                font(44, 'ExtraBold'), ORANGE)
+    lg = logo_img()
+    if lg:
+        lg = lg.resize((230, round(230 * lg.height / lg.width)), Image.LANCZOS)
+        im.alpha_composite(lg, (1280 - 230 - 40, 720 - lg.height - 36))
+    im.convert('RGB').save(out, quality=92)
+
+
+def yt_playlist(h):
+    r = requests.get(f'{YT}/playlists', headers=h, timeout=60,
+                     params={'part': 'snippet', 'mine': 'true', 'maxResults': 50}).json()
+    for p in r.get('items', []):
+        if p['snippet']['title'] == PLAYLIST:
+            return p['id']
+    r = requests.post(f'{YT}/playlists', headers=h, timeout=60, params={'part': 'snippet,status'},
+                      json={'snippet': {'title': PLAYLIST, 'description':
+                            'Building-by-building video tours of Snowshoe, WV condos and communities.'},
+                            'status': {'privacyStatus': 'public'}})
+    r.raise_for_status()
+    return r.json()['id']
+
+
+def yt_upload(slug, force=False):
+    """Upload out/<slug>.mp4 once. Records the result in out/<slug>.youtube.json."""
+    cfg = yaml.safe_load((ROOT / 'buildings' / f'{slug}.yaml').read_text())
+    y = cfg.get('youtube') or {}
+    video = ROOT / 'out' / f'{slug}.mp4'
+    rec = ROOT / 'out' / f'{slug}.youtube.json'
+    if rec.exists() and not force:
+        sys.exit(f'Already on YouTube: {json.loads(rec.read_text())["url"]}  (use --force to upload again)')
+    if not y.get('community_url'):
+        sys.exit('Add youtube: community_url to the building file first')
+    h = yth()
+    body = {
+        'snippet': {'title': y['title'][:100], 'description': yt_description(cfg)[:5000],
+                    'tags': y.get('tags', []), 'categoryId': str(y.get('category', 19)),
+                    'defaultLanguage': 'en', 'defaultAudioLanguage': 'en'},
+        # Narration is an AI clone of Chris's voice: YouTube asks for the altered/synthetic label.
+        'status': {'privacyStatus': y.get('privacy', 'public'), 'selfDeclaredMadeForKids': False,
+                   'containsSyntheticMedia': True, 'embeddable': True},
+    }
+    size = video.stat().st_size
+    r = requests.post('https://www.googleapis.com/upload/youtube/v3/videos', timeout=120,
+                      params={'uploadType': 'resumable', 'part': 'snippet,status'},
+                      headers={**h, 'X-Upload-Content-Type': 'video/mp4',
+                               'X-Upload-Content-Length': str(size)}, json=body)
+    r.raise_for_status()
+    with open(video, 'rb') as f:
+        r = requests.put(r.headers['Location'], data=f, timeout=3600,
+                         headers={**h, 'Content-Type': 'video/mp4'})
+    r.raise_for_status()
+    v = r.json()
+    vid, privacy = v['id'], v['status']['privacyStatus']
+    url = f'https://youtu.be/{vid}'
+    print('YOUTUBE UPLOADED', url, 'privacy:', privacy, flush=True)
+    rec.write_text(json.dumps({'id': vid, 'url': url, 'privacy': privacy,
+                               'time': time.strftime('%Y-%m-%d %H:%M')}))
+    work = ROOT / 'work' / slug
+    thumb = work / 'thumbnail.jpg'
+    make_thumbnail(cfg, work, thumb)
+    with open(thumb, 'rb') as f:
+        t = requests.post('https://www.googleapis.com/upload/youtube/v3/thumbnails/set', params={'videoId': vid}, timeout=300,
+                          headers={**yth(), 'Content-Type': 'image/jpeg'}, data=f)
+    print('thumbnail:', 'set' if t.ok else f'NOT SET ({t.status_code}: {t.text[:200]})', flush=True)
+    try:
+        h = yth()
+        requests.post(f'{YT}/playlistItems', headers=h, timeout=60, params={'part': 'snippet'},
+                      json={'snippet': {'playlistId': yt_playlist(h),
+                                        'resourceId': {'kind': 'youtube#video', 'videoId': vid}}}
+                      ).raise_for_status()
+        print('playlist: added', flush=True)
+    except Exception as e:
+        print('playlist: NOT ADDED', e, flush=True)
+    if privacy != y.get('privacy', 'public'):
+        print('NOTE: YouTube kept it', privacy, '- unverified API apps upload as private until Google approves the app.')
+
+
 def check():
     ok = True
     for k in ('ELEVENLABS_API_KEY', 'IMAGEKIT_PRIVATE_KEY'):
@@ -617,14 +769,24 @@ def check():
 if __name__ == '__main__':
     load_env()
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['build', 'check', 'patch'])
+    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb'])
     ap.add_argument('slug', nargs='?')
     ap.add_argument('--upload', action='store_true')
+    ap.add_argument('--force', action='store_true', help='upload: upload again even if already posted')
     ap.add_argument('--old', help='patch: sentence to replace (as spoken)')
     ap.add_argument('--new', default='', help='patch: replacement sentence (empty = cut)')
     a = ap.parse_args()
     if a.cmd == 'check':
         check()
+    elif a.cmd == 'yt-auth':
+        yt_auth()
+    elif a.cmd == 'upload':
+        yt_upload(a.slug, a.force)
+    elif a.cmd == 'thumb':
+        cfg = yaml.safe_load((ROOT / 'buildings' / f'{a.slug}.yaml').read_text())
+        t = ROOT / 'work' / a.slug / f'{a.slug}-thumbnail.jpg'
+        make_thumbnail(cfg, ROOT / 'work' / a.slug, t)
+        print('THUMB', ik_upload(t, '/Videos/drafts'))
     elif a.cmd == 'patch':
         patch(a.slug, a.old, a.new)
     else:
