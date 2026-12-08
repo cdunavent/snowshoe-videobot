@@ -830,6 +830,64 @@ def make_avatars():
         ik_upload(dest / name, '/Videos/drafts/avatar')
 
 
+def make_banners():
+    """Channel banner options (2560x1440; text kept in YouTube's 1546x423 safe area)."""
+    files = {f['name']: f for f in ik_list('/Snowshoe/EDITED')}
+    want = ['village-winter-aerial', 'village-pool-courtyard-and-ballhooter-winter-aerial',
+            'snowy-village-and-ballhooter-direction-sign']
+    picks = []
+    for w in want:
+        m = [n for n in files if w in n]
+        if m:
+            picks.append(sorted(m, key=len)[0])
+    lg = logo_img()
+    dest = ROOT / 'out'
+    dest.mkdir(exist_ok=True)
+    BW, BH, SW, SH = 2560, 1440, 1546, 423
+    sx, sy = (BW - SW) // 2, (BH - SH) // 2
+    for i, name in enumerate(picks[:3]):
+        src = dest / name
+        if not src.exists():
+            src.write_bytes(requests.get(files[name]['url'], timeout=300).content)
+        im = cover(Image.open(src), BW, BH).convert('RGBA')
+        band = Image.new('RGBA', (BW, BH), (0, 0, 0, 0))
+        bd = ImageDraw.Draw(band)
+        for y in range(BH):  # darken the middle strip where the text sits
+            a = max(0, 1 - abs(y - BH / 2) / 420)
+            bd.line([(0, y), (BW, y)], fill=(15, 22, 35, int(205 * a)))
+        im.alpha_composite(band)
+        d = ImageDraw.Draw(im)
+        l = lg.resize((400, round(400 * lg.height / lg.width)), Image.LANCZOS)
+        im.alpha_composite(l, (sx + 20, (BH - l.height) // 2))
+        x = sx + 20 + 400 + 45
+        d.rectangle([x, sy + 70, x + 8, sy + SH - 70], fill=ORANGE)
+        x += 45
+        room = sx + SW - 20 - x
+
+        def fit(text, size, weight):
+            while size > 20 and d.textlength(text, font=font(size, weight)) > room:
+                size -= 2
+            return font(size, weight)
+        shadow_text(d, (x, sy + 80), 'Snowshoe Condo Tours', fit('Snowshoe Condo Tours', 96, 'ExtraBold'),
+                    (255, 255, 255, 255))
+        shadow_text(d, (x + 3, sy + 205), 'Buy smarter. Rent smarter.',
+                    fit('Buy smarter. Rent smarter.', 62, 'Bold'), ORANGE)
+        shadow_text(d, (x + 3, sy + 295), 'Building-by-building guides to Snowshoe, WV',
+                    fit('Building-by-building guides to Snowshoe, WV', 38, 'SemiBold'), (255, 255, 255, 235))
+        out = dest / f'banner-{"abc"[i]}.jpg'
+        im.convert('RGB').save(out, quality=92)
+        # preview: full banner with the TV/desktop/phone crops outlined
+        pv = im.copy()
+        pd = ImageDraw.Draw(pv)
+        pd.rectangle([0, (BH - 423) // 2 - 260, BW - 1, (BH + 423) // 2 + 260], outline=(80, 200, 255, 255), width=6)
+        pd.rectangle([sx, sy, sx + SW, sy + SH], outline=(255, 60, 60, 255), width=6)
+        pv = pv.convert('RGB').resize((1280, 720), Image.LANCZOS)
+        pvp = dest / f'banner-{"abc"[i]}-preview.jpg'
+        pv.save(pvp, quality=85)
+        print('BANNER', name, ik_upload(pvp, '/Videos/drafts/banner').split('?')[0])
+        ik_upload(out, '/Videos/drafts/banner')
+
+
 def check():
     ok = True
     for k in ('ELEVENLABS_API_KEY', 'IMAGEKIT_PRIVATE_KEY'):
@@ -844,7 +902,7 @@ def check():
 if __name__ == '__main__':
     load_env()
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars'])
+    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners'])
     ap.add_argument('slug', nargs='?')
     ap.add_argument('--upload', action='store_true')
     ap.add_argument('--force', action='store_true', help='upload: upload again even if already posted')
@@ -855,6 +913,8 @@ if __name__ == '__main__':
         check()
     elif a.cmd == 'yt-auth':
         yt_auth()
+    elif a.cmd == 'banners':
+        make_banners()
     elif a.cmd == 'avatars':
         make_avatars()
     elif a.cmd == 'unlabel':
