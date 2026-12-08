@@ -450,7 +450,7 @@ def build(slug, upload):
     make_title(cfg, title)
     ass = work / 'captions.ass'
     make_ass(words, lead, ass)
-    overlays = []  # (png, start, end, slide)
+    overlays = []  # (png, start, end, label y-position or False)
     t0 = 0.0
     for i, h in enumerate(hook_shots):
         png = work / f'hook{i}.png'
@@ -458,11 +458,12 @@ def build(slug, upload):
         overlays.append((png, t0 + 0.05, t0 + h.get('seconds', 1.0), False))
         t0 += h.get('seconds', 1.0)
     tin = lead + 0.2
-    overlays.append((title, tin, tin + cfg['title_card'].get('seconds', 6), False))
+    tout = tin + cfg['title_card'].get('seconds', 6)
+    overlays.append((title, tin, tout, False))
     for k, (lab, t) in enumerate(labels):
         png = work / f'label{k}.png'
         make_pill(lab.upper(), png)
-        overlays.append((png, t, t + 2.8, True))
+        overlays.append((png, t, t + 2.8, 270 if t < tout + 0.3 else 110))  # sit below the title card
 
     total = sum(d for _, d, _ in clips)
     args = ['ffmpeg', '-y', '-v', 'error']
@@ -496,7 +497,7 @@ def build(slug, upload):
                  f'fade=t=out:st={en - 0.3:.3f}:d=0.3:alpha=1[o{j}]')
         if slide:
             x = f"'if(lt(t,{st:.3f}),-w,if(lt(t,{st + 0.3:.3f}),-w+(w+90)*(t-{st:.3f})/0.3,90))'"
-            f.append(f"{prev}[o{j}]overlay=x={x}:y=110:enable='between(t,{st:.3f},{en:.3f})'[w{j}]")
+            f.append(f"{prev}[o{j}]overlay=x={x}:y={slide}:enable='between(t,{st:.3f},{en:.3f})'[w{j}]")
         else:
             f.append(f"{prev}[o{j}]overlay=0:0:enable='between(t,{st:.3f},{en:.3f})'[w{j}]")
         prev = f'[w{j}]'
