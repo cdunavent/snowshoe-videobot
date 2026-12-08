@@ -144,7 +144,9 @@ def ik_upload(path, folder):
                           data={'fileName': path.name, 'folder': folder,
                                 'useUniqueFileName': 'false', 'overwriteFile': 'true'})
     r.raise_for_status()
-    return r.json()['url']
+    url = r.json()['url']
+    requests.post(f'{IK}/files/purge', auth=ika(), json={'url': url}, timeout=60)
+    return f'{url}?v={int(path.stat().st_mtime)}'
 
 
 # ---------------- graphics ----------------
@@ -266,6 +268,64 @@ def section_times(paras, words, audio_dur):
     return list(zip(starts, ends))
 
 
+def toks(s):
+    return re.findall(r"[a-z0-9']+", s.lower().replace('’', "'"))
+
+
+def section_word_ranges(paras, words):
+    counts = [len(p.split()) for p in paras]
+    total, idx, out = sum(counts), 0, []
+    for c in counts:
+        a = round(idx * len(words) / total)
+        idx += c
+        out.append((a, round(idx * len(words) / total)))
+    return out
+
+
+def cue_time(cue, words, a, b):
+    """Start time of the first occurrence of the cue phrase among words[a:b] (with a little slack)."""
+    flat = [(t, i) for i in range(max(0, a - 3), min(len(words), b + 3)) for t in toks(words[i]['text'])]
+    ct = toks(cue)
+    for k in range(len(flat) - len(ct) + 1):
+        if [t for t, _ in flat[k:k + len(ct)]] == ct:
+            return words[flat[k][1]]['start']
+    return None
+
+
+def photo_starts(photos, st, en, words, rng, warn):
+    """Each photo with a cue starts when its phrase is spoken; the rest fill the gaps evenly."""
+    n = len(photos)
+    t = [None] * n
+    for i, p in enumerate(photos):
+        if isinstance(p, dict) and p.get('cue'):
+            c = cue_time(p['cue'], words, *rng)
+            if c is None:
+                warn.append(f"cue not found: {p['cue']!r}")
+            elif i > 0:
+                t[i] = c - 0.25
+    t[0] = st
+    known = [i for i in range(n) if t[i] is not None] + [n]
+    tt = t + [en]
+    for j in range(len(known) - 1):
+        i0, i1 = known[j], known[j + 1]
+        for i in range(i0 + 1, i1):
+            tt[i] = tt[i0] + (tt[i1] - tt[i0]) * (i - i0) / (i1 - i0)
+    mn = 1.0  # shortest time any photo stays on screen
+    if (en - st) < mn * n:
+        warn.append('section too short for its photos; spacing evenly')
+        return [st + (en - st) * i / n for i in range(n)]
+    for i in range(1, n):                 # push later photos forward if crowded
+        tt[i] = max(tt[i], tt[i - 1] + mn)
+    tt[n] = en
+    for i in range(n - 1, 0, -1):         # pull back if we ran past the section end
+        tt[i] = min(tt[i], tt[i + 1] - mn)
+    return tt[:n]
+
+
+def pname(p):
+    return p['file'] if isinstance(p, dict) else p
+
+
 MOVES = ['in', 'pan_r', 'out', 'pan_l']
 
 
@@ -296,18 +356,22 @@ def build(slug, upload):
     words = get_alignment(text, audio, work / 'alignment.json')
     adur = probe_dur(audio)
 
-    names = [p for s in sections for p in s['photos']] + [cfg['endcard_photo']]
+    names = [pname(p) for s in sections for p in s['photos']] + [cfg['endcard_photo']]
     photos = work / 'photos'
     fetch_photos(cfg['imagekit_folder'], sorted(set(names)), photos)
 
-    # Clip durations: each section's photos share that section's time.
+    # Photo timing: cued photos appear when their phrase is spoken; others share the gaps.
     spans = section_times(paras, words, adur)
-    plan = []
-    for (st, en), s in zip(spans, sections):
-        seg = (en - st) + (LEAD if not plan else 0)
-        for p in s['photos']:
-            plan.append([p, seg / len(s['photos'])])
-    plan[-1][1] += 0.8  # breathe after the last word
+    ranges = section_word_ranges(paras, words)
+    starts, warn = [], []
+    for (st, en), rng, s in zip(spans, ranges, sections):
+        for p, t in zip(s['photos'], photo_starts(s['photos'], st, en, words, rng, warn)):
+            starts.append((pname(p), t + LEAD))
+    starts[0] = (starts[0][0], 0.0)
+    ends = [t for _, t in starts[1:]] + [LEAD + adur + 0.8]
+    plan = [[p, e - t] for (p, t), e in zip(starts, ends)]
+    for w in warn:
+        print('WARNING', w, flush=True)
 
     clips = []
     for i, (p, d) in enumerate(plan):
