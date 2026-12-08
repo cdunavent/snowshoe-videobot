@@ -883,8 +883,8 @@ def make_banners():
             return font(size, weight)
         for txt, yy, size, weight, col in (
                 ('Snowshoe Premier Realty', 80, 96, 'ExtraBold', (255, 255, 255, 255)),
-                ('Buy smarter. Rent smarter.', 205, 62, 'Bold', ORANGE),
-                ('Snowshoe, WV condos, homes & building tours', 295, 38, 'SemiBold', (255, 255, 255, 235))):
+                ('Everything Snowshoe, WV', 205, 62, 'Bold', ORANGE),
+                ('Real estate, rentals, skiing, dining & mountain life', 295, 38, 'SemiBold', (255, 255, 255, 235))):
             shadow_text(d, (x + (0 if yy == 80 else 3), sy + yy), txt, fit(txt, size, weight), col)
         out = dest / f'banner-{"abc"[i]}.jpg'
         im.convert('RGB').save(out, quality=92)
