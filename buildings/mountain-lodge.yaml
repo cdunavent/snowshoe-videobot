@@ -37,7 +37,7 @@ sections:
     photos:
       - {file: mountain-lodge-snowy-exterior-wayfinding-sign.jpg, label: Next to Snowshoe Village}
       - {file: mountain-lodge-ballhooter-lift-winter-view.jpg, cue: Ballhooter, label: Ski-in / ski-out}
-      - {file: mountain-lodge-snowshoe-village-twilight-aerial.jpg, cue: Village right outside}
+      - {file: /Snowshoe/EDITED/snowshoe-village-winter-walkway-to-slopes.jpg, cue: Village right outside}
       - {file: mountain-lodge-winter-main-entrance.jpg, cue: Park your car}
   - text: >-
       Units range from one-bedroom condos all the way up to a handful of three-bedroom units that can
