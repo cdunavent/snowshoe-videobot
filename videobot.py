@@ -202,25 +202,39 @@ def make_title(cfg, out):
     im.save(out)
 
 
+CONTACT = {
+    'name': 'Chris Dunavent, Broker',
+    'company': 'Snowshoe Premier Realty',
+    'address': '51 Leatherbark Lane, Suite 207A, Snowshoe, WV 26209',
+    'phone': '301-501-7231',
+    'email': 'chris@snowshoerealtor.com',
+    'website': 'snowshoemtnhomes.com',
+}
+
+
 def make_endcard(cfg, bg_path, out):
     bg = cover(Image.open(bg_path), W, H).filter(ImageFilter.GaussianBlur(6))
     im = bg.convert('RGBA')
     im.alpha_composite(Image.new('RGBA', (W, H), (15, 22, 35, 150)))
     d = ImageDraw.Draw(im)
     lg = logo_img()
-    y = 150
+    y = 90
     if lg:
-        lg = lg.resize((620, round(620 * lg.height / lg.width)), Image.LANCZOS)
+        lg = lg.resize((520, round(520 * lg.height / lg.width)), Image.LANCZOS)
         im.alpha_composite(lg, ((W - lg.width) // 2, y))
-        y += lg.height + 50
-    c = cfg['contact']
+        y += lg.height + 40
+    # WV REC advertising rule (174CSR1 §17): company name, broker name + "Broker",
+    # licensed office physical address, and phone number on every ad.
+    c = {**CONTACT, **(cfg.get('contact') or {})}
     shadow_text(d, (W // 2, y), c['name'], font(64), (255, 255, 255, 255), 'ma')
-    d.rectangle([W // 2 - 60, y + 95, W // 2 + 60, y + 101], fill=(255, 151, 31, 255))
-    y += 135
-    for line in (c['phone'], c['email'], c['website']):
-        shadow_text(d, (W // 2, y), line, font(48, 'SemiBold'), (255, 255, 255, 255), 'ma')
-        y += 72
-    shadow_text(d, (W // 2, y + 30), c.get('cta', 'Subscribe for more Snowshoe building tours').upper(),
+    y += 88
+    shadow_text(d, (W // 2, y), c['company'], font(48), (255, 255, 255, 255), 'ma')
+    d.rectangle([W // 2 - 60, y + 72, W // 2 + 60, y + 78], fill=(255, 151, 31, 255))
+    y += 105
+    for line in (c['address'], f"Office: {c['phone']}", c['email'], c['website']):
+        shadow_text(d, (W // 2, y), line, font(42, 'SemiBold'), (255, 255, 255, 255), 'ma')
+        y += 62
+    shadow_text(d, (W // 2, y + 22), c.get('cta', 'Subscribe for more Snowshoe building tours').upper(),
                 font(32, 'SemiBold'), (255, 151, 31, 255), 'ma')
     im.convert('RGB').save(out, quality=95)
 
