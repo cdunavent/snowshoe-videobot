@@ -4,7 +4,7 @@
   venv/bin/python videobot.py build mountain-lodge [--upload]
   venv/bin/python videobot.py check
 """
-import argparse, json, os, pathlib, re, subprocess, sys
+import argparse, json, os, pathlib, re, shutil, subprocess, sys, time
 import requests, yaml
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
@@ -220,6 +220,41 @@ def make_endcard(cfg, bg_path, out):
     im.convert('RGB').save(out, quality=95)
 
 
+ORANGE = (255, 151, 31, 255)
+NAVY = (20, 28, 44, 230)
+
+
+def make_pill(text, out, size=54):
+    """Orange-edged label used for slide-in callouts."""
+    f = font(size, 'ExtraBold')
+    tw = f.getbbox(text)[2]
+    w, h = tw + 80, size + 46
+    im = Image.new('RGBA', (w + 20, h + 20), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([10, 14, w + 10, h + 14], radius=14, fill=(0, 0, 0, 90))
+    d.rounded_rectangle([0, 0, w, h], radius=14, fill=NAVY)
+    d.rounded_rectangle([0, 0, 14, h], radius=7, fill=ORANGE)
+    d.text((48, h // 2), text, font=f, fill=(255, 255, 255, 255), anchor='lm')
+    im.save(out)
+
+
+def make_hook_text(text, out):
+    im = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    g = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    gd = ImageDraw.Draw(g)
+    for y in range(H):
+        a = int(120 * (1 - abs(y - H / 2) / (H / 2)))
+        gd.line([(0, y), (W, y)], fill=(10, 15, 25, a))
+    im.alpha_composite(g)
+    d = ImageDraw.Draw(im)
+    f = font(120, 'ExtraBold')
+    lines = text.upper().split('\n')
+    y0 = H // 2 - (len(lines) - 1) * 70
+    for i, ln in enumerate(lines):
+        shadow_text(d, (W // 2, y0 + i * 140), ln, f, (255, 255, 255, 255) if i == 0 else ORANGE, 'mm')
+    im.save(out)
+
+
 # ---------------- captions ----------------
 def ass_time(t):
     t = max(0, t)
@@ -228,11 +263,12 @@ def ass_time(t):
 
 
 def make_ass(words, offset, out):
+    """Bold word-by-word captions: the word being spoken lights up orange."""
     chunks, cur = [], []
     for w in words:
         cur.append(w)
         txt = ' '.join(x['text'] for x in cur)
-        if len(cur) >= 6 or len(txt) >= 34 or re.search(r'[.,?!;:]$', w['text']):
+        if len(cur) >= 4 or len(txt) >= 24 or re.search(r'[.,?!;:]$', w['text']):
             chunks.append(cur)
             cur = []
     if cur:
@@ -242,16 +278,21 @@ def make_ass(words, offset, out):
              'Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, '
              'Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, '
              'Shadow, Alignment, MarginL, MarginR, MarginV, Encoding',
-             'Style: Cap,Montserrat SemiBold,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,'
-             '-1,0,0,0,100,100,0,0,1,4,2,2,120,120,80,1', '',
+             'Style: Cap,Montserrat ExtraBold,76,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,'
+             '-1,0,0,0,100,100,1,0,1,5,3,2,120,120,95,1', '',
              '[Events]', 'Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text']
+    clean = lambda s: s.replace('{', '(').replace('}', ')').upper()
     for i, c in enumerate(chunks):
-        st = c[0]['start'] + offset
-        en = c[-1]['end'] + offset
+        cend = c[-1]['end'] + offset
         if i + 1 < len(chunks):
-            en = min(max(en, st + 0.6), chunks[i + 1][0]['start'] + offset)
-        text = ' '.join(x['text'] for x in c).replace('{', '(').replace('}', ')')
-        lines.append(f'Dialogue: 0,{ass_time(st)},{ass_time(en)},Cap,,0,0,0,,{text}')
+            cend = min(max(cend, c[0]['start'] + offset + 0.6), chunks[i + 1][0]['start'] + offset)
+        for j, w in enumerate(c):
+            st = w['start'] + offset
+            en = c[j + 1]['start'] + offset if j + 1 < len(c) else cend
+            parts = [('{\\c&H1F97FF&}' + clean(x['text']) + '{\\c&HFFFFFF&}') if k == j else clean(x['text'])
+                     for k, x in enumerate(c)]
+            pop = '{\\fscx104\\fscy104\\t(0,90,\\fscx100\\fscy100)}' if j == 0 else ''
+            lines.append(f'Dialogue: 0,{ass_time(st)},{ass_time(en)},Cap,,0,0,0,,{pop}{" ".join(parts)}')
     out.write_text('\n'.join(lines) + '\n')
 
 
@@ -343,6 +384,17 @@ def render_clip(img, dur, move, out):
     src.unlink()
 
 
+TRANSITIONS = ['smoothleft', 'fade', 'smoothup', 'zoomin', 'slideleft', 'fade', 'smoothright', 'circleopen']
+TD = 0.45  # transition seconds
+
+
+def make_whoosh(out):
+    if not out.exists():
+        run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'anoisesrc=d=0.7:c=pink:a=0.6', '-af',
+             'highpass=f=300,lowpass=f=4000,afade=t=in:d=0.35,afade=t=out:st=0.35:d=0.35,volume=0.5',
+             '-ar', '44100', '-ac', '2', out])
+
+
 def build(slug, upload):
     cfg = yaml.safe_load((ROOT / 'buildings' / f'{slug}.yaml').read_text())
     work = ROOT / 'work' / slug
@@ -356,65 +408,116 @@ def build(slug, upload):
     words = get_alignment(text, audio, work / 'alignment.json')
     adur = probe_dur(audio)
 
+    hook = cfg.get('hook') or {}
+    hook_shots = hook.get('shots', [])
     names = [pname(p) for s in sections for p in s['photos']] + [cfg['endcard_photo']]
+    names += [h['photo'] for h in hook_shots]
     photos = work / 'photos'
     fetch_photos(cfg['imagekit_folder'], sorted(set(names)), photos)
+
+    hook_len = sum(h.get('seconds', 1.0) for h in hook_shots)
+    lead = hook_len + (0.5 if hook_shots else LEAD)
 
     # Photo timing: cued photos appear when their phrase is spoken; others share the gaps.
     spans = section_times(paras, words, adur)
     ranges = section_word_ranges(paras, words)
-    starts, warn = [], []
+    starts, warn, labels = [], [], []
     for (st, en), rng, s in zip(spans, ranges, sections):
         for p, t in zip(s['photos'], photo_starts(s['photos'], st, en, words, rng, warn)):
-            starts.append((pname(p), t + LEAD))
-    starts[0] = (starts[0][0], 0.0)
-    ends = [t for _, t in starts[1:]] + [LEAD + adur + 0.8]
-    plan = [[p, e - t] for (p, t), e in zip(starts, ends)]
+            starts.append((pname(p), t + lead))
+            if isinstance(p, dict) and p.get('label'):
+                labels.append((p['label'], t + lead + 0.35))
+    starts[0] = (starts[0][0], hook_len)
+    ends = [t for _, t in starts[1:]] + [lead + adur + 0.8]
+    plan = [[p, e - t, 'kb'] for (p, t), e in zip(starts, ends)]
+    plan = [[h['photo'], h.get('seconds', 1.0), 'hook'] for h in hook_shots] + plan
     for w in warn:
         print('WARNING', w, flush=True)
 
     clips = []
-    for i, (p, d) in enumerate(plan):
+    for i, (p, d, kind) in enumerate(plan):
         c = work / f'clip{i:02d}.mp4'
-        render_clip(photos / p, d + XF, MOVES[i % len(MOVES)], c)
-        clips.append((c, d))
+        move = 'in' if kind == 'hook' else MOVES[i % len(MOVES)]
+        render_clip(photos / p, d + TD, move, c)
+        clips.append((c, d, kind))
     endcard = work / 'endcard.jpg'
     make_endcard(cfg, photos / cfg['endcard_photo'], endcard)
     ec = work / 'clip_end.mp4'
     render_clip(endcard, OUTRO, 'in', ec)
-    clips.append((ec, OUTRO))
+    clips.append((ec, OUTRO, 'end'))
 
     title = work / 'title.png'
     make_title(cfg, title)
     ass = work / 'captions.ass'
-    make_ass(words, LEAD, ass)
+    make_ass(words, lead, ass)
+    overlays = []  # (png, start, end, slide)
+    t0 = 0.0
+    for i, h in enumerate(hook_shots):
+        png = work / f'hook{i}.png'
+        make_hook_text(h['text'], png)
+        overlays.append((png, t0 + 0.05, t0 + h.get('seconds', 1.0), False))
+        t0 += h.get('seconds', 1.0)
+    tin = lead + 0.2
+    overlays.append((title, tin, tin + cfg['title_card'].get('seconds', 6), False))
+    for k, (lab, t) in enumerate(labels):
+        png = work / f'label{k}.png'
+        make_pill(lab.upper(), png)
+        overlays.append((png, t, t + 2.8, True))
 
-    total = sum(d for _, d in clips)
+    total = sum(d for _, d, _ in clips)
     args = ['ffmpeg', '-y', '-v', 'error']
-    for c, _ in clips:
+    for c, _, _ in clips:
         args += ['-i', c]
-    args += ['-loop', '1', '-i', title, '-i', audio]
+    n = len(clips)
+    for png, _, _, _ in overlays:
+        args += ['-loop', '1', '-t', f'{total:.3f}', '-i', png]
+    ai = n + len(overlays)
+    args += ['-i', audio]
     music = sorted((ROOT / 'assets' / 'music').glob('*.mp3'))
+    whoosh = ROOT / 'assets' / 'whoosh.wav'
+    make_whoosh(whoosh)
+    args += ['-i', whoosh]
     if music:
         args += ['-stream_loop', '-1', '-i', music[0]]
-    n = len(clips)
-    f, prev, off = [], '[0:v]', 0.0
+
+    f, prev, off, cuts = [], '[0:v]', 0.0, []
     for k in range(1, n):
         off += clips[k - 1][1]
-        f.append(f'{prev}[{k}:v]xfade=transition=fade:duration={XF}:offset={off - XF:.3f}[v{k}]')
+        hooky = clips[k - 1][2] == 'hook'
+        tr = 'fadewhite' if hooky else ('fade' if clips[k][2] == 'end' else TRANSITIONS[k % len(TRANSITIONS)])
+        dur = 0.15 if hooky else TD
+        f.append(f'{prev}[{k}:v]xfade=transition={tr}:duration={dur}:offset={off - dur:.3f}[v{k}]')
         prev = f'[v{k}]'
-    tin, tout = 0.8, cfg['title_card'].get('seconds', 6)
-    f.append(f"[{n}:v]format=rgba,fade=t=in:st={tin}:d=0.6:alpha=1,"
-             f"fade=t=out:st={tin + tout}:d=0.6:alpha=1,trim=duration={total}[t]")
+        if tr != 'fade':
+            cuts.append(off - dur)
+    for j, (png, st, en, slide) in enumerate(overlays):
+        idx = n + j
+        f.append(f'[{idx}:v]format=rgba,fade=t=in:st={st:.3f}:d=0.25:alpha=1,'
+                 f'fade=t=out:st={en - 0.3:.3f}:d=0.3:alpha=1[o{j}]')
+        if slide:
+            x = f"'if(lt(t,{st:.3f}),-w,if(lt(t,{st + 0.3:.3f}),-w+(w+90)*(t-{st:.3f})/0.3,90))'"
+            f.append(f"{prev}[o{j}]overlay=x={x}:y=110:enable='between(t,{st:.3f},{en:.3f})'[w{j}]")
+        else:
+            f.append(f"{prev}[o{j}]overlay=0:0:enable='between(t,{st:.3f},{en:.3f})'[w{j}]")
+        prev = f'[w{j}]'
     subs = str(ass).replace(':', r'\:')
-    f.append(f"{prev}[t]overlay=0:0,subtitles='{subs}',format=yuv420p[vout]")
-    delay = int(LEAD * 1000)
-    f.append(f'[{n + 1}:a]adelay={delay}|{delay},apad[voice]')
+    f.append(f"{prev}subtitles='{subs}',format=yuv420p[vout]")
+
+    delay = int(lead * 1000)
+    f.append(f'[{ai}:a]adelay={delay}|{delay},apad[voice]')
+    mix = ['[voice]']
+    if cuts:
+        f.append(f'[{ai + 1}:a]asplit={len(cuts)}' + ''.join(f'[ws{i}]' for i in range(len(cuts))))
+        for i, c in enumerate(cuts):
+            d = max(0, int((c - 0.15) * 1000))
+            f.append(f'[ws{i}]adelay={d}|{d},volume={1.0 if c < hook_len + 0.5 else 0.45}[wd{i}]')
+            mix.append(f'[wd{i}]')
     if music:
-        f.append(f'[{n + 2}:a]volume=0.07,afade=t=out:st={total - 3}:d=3[mus]')
-        f.append('[voice][mus]amix=inputs=2:duration=first:normalize=0[aout]')
-    else:
-        f.append('[voice]anull[aout]')
+        vol = f"'if(lt(t,{lead - 0.3:.2f}),0.30,0.07)'"
+        f.append(f'[{ai + 2}:a]volume={vol}:eval=frame,afade=t=out:st={total - 3:.2f}:d=3[mus]')
+        mix.append('[mus]')
+    f.append(''.join(mix) + f'amix=inputs={len(mix)}:duration=first:normalize=0,atrim=0:{total:.3f}[aout]')
+
     out = ROOT / 'out' / f'{slug}.mp4'
     out.parent.mkdir(exist_ok=True)
     args += ['-filter_complex', ';'.join(f), '-map', '[vout]', '-map', '[aout]', '-t', f'{total:.3f}',
@@ -424,6 +527,44 @@ def build(slug, upload):
     print(f'DONE {out} ({probe_dur(out):.1f}s)', flush=True)
     if upload:
         print('DRAFT URL', ik_upload(out, '/Videos/drafts'), flush=True)
+
+
+def patch(slug, old, new):
+    """Swap one sentence of the approved voiceover for new words in the same voice.
+    Leave new empty to just cut the sentence. Update the building's YAML text to match."""
+    cfg = yaml.safe_load((ROOT / 'buildings' / f'{slug}.yaml').read_text())
+    work = ROOT / 'work' / slug
+    audio = work / 'voice.mp3'
+    words = json.loads((work / 'alignment.json').read_text())
+    flat = [(t, i) for i, w in enumerate(words) for t in toks(w['text'])]
+    ot = toks(old)
+    hit = next((k for k in range(len(flat) - len(ot) + 1) if [t for t, _ in flat[k:k + len(ot)]] == ot), None)
+    if hit is None:
+        sys.exit(f'Could not find in voiceover: {old!r}')
+    i0, i1 = flat[hit][1], flat[hit + len(ot) - 1][1]
+    a = max(0, words[i0]['start'] - 0.03)
+    b = words[i1 + 1]['start'] - 0.03 if i1 + 1 < len(words) else probe_dur(audio)
+    shutil.copy(audio, work / f'voice-before-patch-{int(time.time())}.mp3')
+    src = work / 'patch-src.mp3'
+    shutil.copy(audio, src)
+    ins = ['-i', src]
+    if new.strip():
+        vid = voice_id(cfg.get('voice', 'Chris 1'))
+        r = requests.post(f'{EL}/text-to-speech/{vid}', headers=elh(),
+                          params={'output_format': 'mp3_44100_192'},
+                          json={'text': new, 'model_id': pick_model(cfg.get('model_id'))}, timeout=600)
+        r.raise_for_status()
+        (work / 'patch-new.mp3').write_bytes(r.content)
+        ins += ['-i', work / 'patch-new.mp3']
+        fc = (f'[0:a]atrim=0:{a:.3f},asetpts=PTS-STARTPTS[h];'
+              f'[1:a]aresample=44100,apad=pad_dur=0.35[m];'
+              f'[0:a]atrim=start={b:.3f},asetpts=PTS-STARTPTS[t];[h][m][t]concat=n=3:v=0:a=1[o]')
+    else:
+        fc = (f'[0:a]atrim=0:{a:.3f},asetpts=PTS-STARTPTS[h];'
+              f'[0:a]atrim=start={b:.3f},asetpts=PTS-STARTPTS[t];[h][t]concat=n=2:v=0:a=1[o]')
+    run(['ffmpeg', '-y', '-v', 'error'] + ins + ['-filter_complex', fc, '-map', '[o]', '-b:a', '192k', audio])
+    (work / 'alignment.json').unlink()
+    print(f'PATCHED {a:.2f}-{b:.2f}s; now {probe_dur(audio):.1f}s. Rebuild to see it.', flush=True)
 
 
 def check():
@@ -440,11 +581,15 @@ def check():
 if __name__ == '__main__':
     load_env()
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['build', 'check'])
+    ap.add_argument('cmd', choices=['build', 'check', 'patch'])
     ap.add_argument('slug', nargs='?')
     ap.add_argument('--upload', action='store_true')
+    ap.add_argument('--old', help='patch: sentence to replace (as spoken)')
+    ap.add_argument('--new', default='', help='patch: replacement sentence (empty = cut)')
     a = ap.parse_args()
     if a.cmd == 'check':
         check()
+    elif a.cmd == 'patch':
+        patch(a.slug, a.old, a.new)
     else:
         build(a.slug, a.upload)
