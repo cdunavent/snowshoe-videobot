@@ -83,7 +83,7 @@ def get_audio(cfg, text, out):
     model = pick_model(cfg.get('model_id'))
     print('Generating voice with model', model, flush=True)
     r = requests.post(f'{EL}/text-to-speech/{vid}', headers=elh(),
-                      params={'output_format': 'mp3_44100_192'},
+                      params={'output_format': 'mp3_44100_128'},
                       json={'text': text, 'model_id': model}, timeout=600)
     r.raise_for_status()
     out.write_bytes(r.content)
@@ -551,7 +551,7 @@ def patch(slug, old, new):
     if new.strip():
         vid = voice_id(cfg.get('voice', 'Chris 1'))
         r = requests.post(f'{EL}/text-to-speech/{vid}', headers=elh(),
-                          params={'output_format': 'mp3_44100_192'},
+                          params={'output_format': 'mp3_44100_128'},
                           json={'text': new, 'model_id': pick_model(cfg.get('model_id'))}, timeout=600)
         r.raise_for_status()
         (work / 'patch-new.mp3').write_bytes(r.content)
