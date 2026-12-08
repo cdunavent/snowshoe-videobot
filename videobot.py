@@ -1,0 +1,386 @@
+#!/usr/bin/env python3
+"""Snowshoe Premier Realty video builder.
+
+  venv/bin/python videobot.py build mountain-lodge [--upload]
+  venv/bin/python videobot.py check
+"""
+import argparse, json, os, pathlib, re, subprocess, sys
+import requests, yaml
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+ROOT = pathlib.Path(__file__).resolve().parent
+W, H, FPS = 1920, 1080, 30
+XF = 0.6      # crossfade seconds
+LEAD = 0.6    # silence before voice starts
+OUTRO = 6.0   # end card seconds
+EL = 'https://api.elevenlabs.io/v1'
+IK = 'https://api.imagekit.io/v1'
+
+
+def load_env():
+    p = ROOT / '.env'
+    if p.exists():
+        for line in p.read_text().splitlines():
+            line = line.strip()
+            if line and not line.startswith('#') and '=' in line:
+                k, v = line.split('=', 1)
+                os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+
+
+def run(cmd):
+    cmd = [str(c) for c in cmd]
+    print('+', ' '.join(cmd)[:240], flush=True)
+    subprocess.run(cmd, check=True)
+
+
+def probe_dur(path):
+    out = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration',
+                          '-of', 'csv=p=0', str(path)], capture_output=True, text=True, check=True)
+    return float(out.stdout.strip())
+
+
+def norm(s):
+    return re.sub(r'\s+', ' ', s).strip()
+
+
+# ---------------- ElevenLabs ----------------
+def elh():
+    return {'xi-api-key': os.environ['ELEVENLABS_API_KEY']}
+
+
+def voice_id(name):
+    r = requests.get(f'{EL}/voices', headers=elh(), timeout=60)
+    r.raise_for_status()
+    for v in r.json()['voices']:
+        if v['name'].strip().lower() == name.strip().lower():
+            return v['voice_id']
+    sys.exit(f'ElevenLabs voice {name!r} not found')
+
+
+def pick_model(want):
+    if want:
+        return want
+    r = requests.get(f'{EL}/models', headers=elh(), timeout=60)
+    r.raise_for_status()
+    ids = [m['model_id'] for m in r.json() if m.get('can_do_text_to_speech', True)]
+    for pref in ('v4', 'v3', 'multilingual_v2'):
+        for i in ids:
+            if pref in i:
+                return i
+    return ids[0]
+
+
+def get_audio(cfg, text, out):
+    if out.exists():
+        return
+    vid = voice_id(cfg.get('voice', 'Chris 1'))
+    hid = cfg.get('history_item_id')
+    if hid:
+        r = requests.get(f'{EL}/history/{hid}/audio', headers=elh(), timeout=300)
+        r.raise_for_status()
+        out.write_bytes(r.content)
+        return
+    model = pick_model(cfg.get('model_id'))
+    print('Generating voice with model', model, flush=True)
+    r = requests.post(f'{EL}/text-to-speech/{vid}', headers=elh(),
+                      params={'output_format': 'mp3_44100_192'},
+                      json={'text': text, 'model_id': model}, timeout=600)
+    r.raise_for_status()
+    out.write_bytes(r.content)
+
+
+def get_alignment(text, audio, out):
+    if out.exists():
+        return json.loads(out.read_text())
+    with open(audio, 'rb') as f:
+        r = requests.post(f'{EL}/forced-alignment', headers=elh(),
+                          files={'file': (audio.name, f, 'audio/mpeg')},
+                          data={'text': text}, timeout=600)
+    r.raise_for_status()
+    words = [{'text': w['text'].strip(), 'start': w['start'], 'end': w['end']}
+             for w in r.json()['words'] if w['text'].strip()]
+    out.write_text(json.dumps(words, indent=1))
+    return words
+
+
+# ---------------- ImageKit ----------------
+def ika():
+    return (os.environ['IMAGEKIT_PRIVATE_KEY'], '')
+
+
+def ik_list(folder):
+    files, skip = [], 0
+    while True:
+        r = requests.get(f'{IK}/files', auth=ika(), timeout=60,
+                         params={'path': folder, 'type': 'file', 'limit': 1000, 'skip': skip})
+        r.raise_for_status()
+        batch = r.json()
+        files += batch
+        if len(batch) < 1000:
+            return files
+        skip += 1000
+
+
+def fetch_photos(folder, names, dest):
+    dest.mkdir(parents=True, exist_ok=True)
+    need = [n for n in names if not (dest / n).exists()]
+    if not need:
+        return
+    found = {f['name']: f for f in ik_list(folder)}
+    missing = [n for n in need if n not in found]
+    if missing:
+        sys.exit(f'Missing in ImageKit {folder}: {missing}')
+    for n in need:
+        r = requests.get(found[n]['url'], timeout=300)
+        r.raise_for_status()
+        (dest / n).write_bytes(r.content)
+        print('photo', n, flush=True)
+
+
+def ik_upload(path, folder):
+    with open(path, 'rb') as f:
+        r = requests.post('https://upload.imagekit.io/api/v1/files/upload', auth=ika(), timeout=1800,
+                          files={'file': (path.name, f)},
+                          data={'fileName': path.name, 'folder': folder,
+                                'useUniqueFileName': 'false', 'overwriteFile': 'true'})
+    r.raise_for_status()
+    return r.json()['url']
+
+
+# ---------------- graphics ----------------
+def font(size, weight='Bold'):
+    for p in (f'/usr/share/fonts/truetype/montserrat/Montserrat-{weight}.ttf',
+              f'/usr/share/fonts/opentype/montserrat/Montserrat-{weight}.otf',
+              '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'):
+        if os.path.exists(p):
+            return ImageFont.truetype(p, size)
+    return ImageFont.load_default()
+
+
+def cover(img, w, h):
+    img = img.convert('RGB')
+    s = max(w / img.width, h / img.height)
+    img = img.resize((round(img.width * s), round(img.height * s)), Image.LANCZOS)
+    l, t = (img.width - w) // 2, (img.height - h) // 2
+    return img.crop((l, t, l + w, t + h))
+
+
+def logo_img():
+    p = ROOT / 'assets' / 'logo.png'
+    return Image.open(p).convert('RGBA') if p.exists() else None
+
+
+def shadow_text(d, xy, text, f, fill, anchor='la'):
+    for dx, dy in ((3, 3), (2, 2)):
+        d.text((xy[0] + dx, xy[1] + dy), text, font=f, fill=(0, 0, 0, 170), anchor=anchor)
+    d.text(xy, text, font=f, fill=fill, anchor=anchor)
+
+
+def make_title(cfg, out):
+    """Transparent lower-third shown over the opening shots."""
+    im = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    band = Image.new('RGBA', (W, 260), (0, 0, 0, 0))
+    bd = ImageDraw.Draw(band)
+    for y in range(260):
+        bd.line([(0, y), (W, y)], fill=(15, 22, 35, int(170 * (1 - y / 260))))
+    im.alpha_composite(band, (0, 0))
+    d = ImageDraw.Draw(im)
+    d.rectangle([90, 70, 98, 190], fill=(255, 151, 31, 255))
+    shadow_text(d, (125, 62), cfg['title_card']['line1'], font(78), (255, 255, 255, 255))
+    shadow_text(d, (128, 155), cfg['title_card']['line2'].upper(), font(34, 'SemiBold'), (255, 151, 31, 255))
+    lg = logo_img()
+    if lg:
+        lg = lg.resize((300, round(300 * lg.height / lg.width)), Image.LANCZOS)
+        im.alpha_composite(lg, (W - 300 - 80, 60))
+    im.save(out)
+
+
+def make_endcard(cfg, bg_path, out):
+    bg = cover(Image.open(bg_path), W, H).filter(ImageFilter.GaussianBlur(6))
+    im = bg.convert('RGBA')
+    im.alpha_composite(Image.new('RGBA', (W, H), (15, 22, 35, 150)))
+    d = ImageDraw.Draw(im)
+    lg = logo_img()
+    y = 150
+    if lg:
+        lg = lg.resize((620, round(620 * lg.height / lg.width)), Image.LANCZOS)
+        im.alpha_composite(lg, ((W - lg.width) // 2, y))
+        y += lg.height + 50
+    c = cfg['contact']
+    shadow_text(d, (W // 2, y), c['name'], font(64), (255, 255, 255, 255), 'ma')
+    d.rectangle([W // 2 - 60, y + 95, W // 2 + 60, y + 101], fill=(255, 151, 31, 255))
+    y += 135
+    for line in (c['phone'], c['email'], c['website']):
+        shadow_text(d, (W // 2, y), line, font(48, 'SemiBold'), (255, 255, 255, 255), 'ma')
+        y += 72
+    shadow_text(d, (W // 2, y + 30), c.get('cta', 'Subscribe for more Snowshoe building tours').upper(),
+                font(32, 'SemiBold'), (255, 151, 31, 255), 'ma')
+    im.convert('RGB').save(out, quality=95)
+
+
+# ---------------- captions ----------------
+def ass_time(t):
+    t = max(0, t)
+    h, m = int(t // 3600), int(t % 3600 // 60)
+    return f'{h}:{m:02d}:{t % 60:05.2f}'
+
+
+def make_ass(words, offset, out):
+    chunks, cur = [], []
+    for w in words:
+        cur.append(w)
+        txt = ' '.join(x['text'] for x in cur)
+        if len(cur) >= 6 or len(txt) >= 34 or re.search(r'[.,?!;:]$', w['text']):
+            chunks.append(cur)
+            cur = []
+    if cur:
+        chunks.append(cur)
+    lines = ['[Script Info]', 'ScriptType: v4.00+', f'PlayResX: {W}', f'PlayResY: {H}', '',
+             '[V4+ Styles]',
+             'Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, '
+             'Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, '
+             'Shadow, Alignment, MarginL, MarginR, MarginV, Encoding',
+             'Style: Cap,Montserrat SemiBold,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,'
+             '-1,0,0,0,100,100,0,0,1,4,2,2,120,120,80,1', '',
+             '[Events]', 'Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text']
+    for i, c in enumerate(chunks):
+        st = c[0]['start'] + offset
+        en = c[-1]['end'] + offset
+        if i + 1 < len(chunks):
+            en = min(max(en, st + 0.6), chunks[i + 1][0]['start'] + offset)
+        text = ' '.join(x['text'] for x in c).replace('{', '(').replace('}', ')')
+        lines.append(f'Dialogue: 0,{ass_time(st)},{ass_time(en)},Cap,,0,0,0,,{text}')
+    out.write_text('\n'.join(lines) + '\n')
+
+
+# ---------------- timeline ----------------
+def section_times(paras, words, audio_dur):
+    counts = [len(p.split()) for p in paras]
+    total = sum(counts)
+    starts, idx = [], 0
+    for c in counts:
+        j = min(round(idx * len(words) / total), len(words) - 1) if len(words) != total else idx
+        starts.append(0.0 if not starts else words[j]['start'])
+        idx += c
+    ends = starts[1:] + [audio_dur]
+    return list(zip(starts, ends))
+
+
+MOVES = ['in', 'pan_r', 'out', 'pan_l']
+
+
+def render_clip(img, dur, move, out):
+    frames = max(2, round(dur * FPS))
+    src = out.with_suffix('.src.jpg')
+    cover(Image.open(img), W * 2, H * 2).save(src, quality=93)
+    n = frames - 1
+    z = {'in': f'1+0.10*on/{n}', 'out': f'1.10-0.10*on/{n}', 'pan_r': '1.10', 'pan_l': '1.10'}[move]
+    x = {'pan_r': f'(iw-iw/zoom)*on/{n}', 'pan_l': f'(iw-iw/zoom)*(1-on/{n})'}.get(move, 'iw/2-(iw/zoom/2)')
+    y = 'ih/2-(ih/zoom/2)'
+    run(['ffmpeg', '-y', '-v', 'error', '-i', src, '-vf',
+         f"zoompan=z='{z}':x='{x}':y='{y}':d={frames}:s={W}x{H}:fps={FPS},format=yuv420p",
+         '-frames:v', frames, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '16', out])
+    src.unlink()
+
+
+def build(slug, upload):
+    cfg = yaml.safe_load((ROOT / 'buildings' / f'{slug}.yaml').read_text())
+    work = ROOT / 'work' / slug
+    work.mkdir(parents=True, exist_ok=True)
+    sections = cfg['sections']
+    paras = [norm(s['text']) for s in sections]
+    text = '\n\n'.join(paras)
+
+    audio = work / 'voice.mp3'
+    get_audio(cfg, text, audio)
+    words = get_alignment(text, audio, work / 'alignment.json')
+    adur = probe_dur(audio)
+
+    names = [p for s in sections for p in s['photos']] + [cfg['endcard_photo']]
+    photos = work / 'photos'
+    fetch_photos(cfg['imagekit_folder'], sorted(set(names)), photos)
+
+    # Clip durations: each section's photos share that section's time.
+    spans = section_times(paras, words, adur)
+    plan = []
+    for (st, en), s in zip(spans, sections):
+        seg = (en - st) + (LEAD if not plan else 0)
+        for p in s['photos']:
+            plan.append([p, seg / len(s['photos'])])
+    plan[-1][1] += 0.8  # breathe after the last word
+
+    clips = []
+    for i, (p, d) in enumerate(plan):
+        c = work / f'clip{i:02d}.mp4'
+        render_clip(photos / p, d + XF, MOVES[i % len(MOVES)], c)
+        clips.append((c, d))
+    endcard = work / 'endcard.jpg'
+    make_endcard(cfg, photos / cfg['endcard_photo'], endcard)
+    ec = work / 'clip_end.mp4'
+    render_clip(endcard, OUTRO, 'in', ec)
+    clips.append((ec, OUTRO))
+
+    title = work / 'title.png'
+    make_title(cfg, title)
+    ass = work / 'captions.ass'
+    make_ass(words, LEAD, ass)
+
+    total = sum(d for _, d in clips)
+    args = ['ffmpeg', '-y', '-v', 'error']
+    for c, _ in clips:
+        args += ['-i', c]
+    args += ['-loop', '1', '-i', title, '-i', audio]
+    music = sorted((ROOT / 'assets' / 'music').glob('*.mp3'))
+    if music:
+        args += ['-stream_loop', '-1', '-i', music[0]]
+    n = len(clips)
+    f, prev, off = [], '[0:v]', 0.0
+    for k in range(1, n):
+        off += clips[k - 1][1]
+        f.append(f'{prev}[{k}:v]xfade=transition=fade:duration={XF}:offset={off - XF:.3f}[v{k}]')
+        prev = f'[v{k}]'
+    tin, tout = 0.8, cfg['title_card'].get('seconds', 6)
+    f.append(f"[{n}:v]format=rgba,fade=t=in:st={tin}:d=0.6:alpha=1,"
+             f"fade=t=out:st={tin + tout}:d=0.6:alpha=1,trim=duration={total}[t]")
+    subs = str(ass).replace(':', r'\:')
+    f.append(f"{prev}[t]overlay=0:0,subtitles='{subs}',format=yuv420p[vout]")
+    delay = int(LEAD * 1000)
+    f.append(f'[{n + 1}:a]adelay={delay}|{delay},apad[voice]')
+    if music:
+        f.append(f'[{n + 2}:a]volume=0.07,afade=t=out:st={total - 3}:d=3[mus]')
+        f.append('[voice][mus]amix=inputs=2:duration=first:normalize=0[aout]')
+    else:
+        f.append('[voice]anull[aout]')
+    out = ROOT / 'out' / f'{slug}.mp4'
+    out.parent.mkdir(exist_ok=True)
+    args += ['-filter_complex', ';'.join(f), '-map', '[vout]', '-map', '[aout]', '-t', f'{total:.3f}',
+             '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-r', FPS,
+             '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', out]
+    run(args)
+    print(f'DONE {out} ({probe_dur(out):.1f}s)', flush=True)
+    if upload:
+        print('DRAFT URL', ik_upload(out, '/Videos/drafts'), flush=True)
+
+
+def check():
+    ok = True
+    for k in ('ELEVENLABS_API_KEY', 'IMAGEKIT_PRIVATE_KEY'):
+        v = os.environ.get(k, '')
+        print(k, 'set' if v and 'PASTE' not in v else 'MISSING')
+        ok &= bool(v) and 'PASTE' not in v
+    if ok:
+        print('ElevenLabs voice Chris 1:', voice_id('Chris 1'))
+        print('ImageKit files in /Mountain-Lodge/EDITED:', len(ik_list('/Mountain-Lodge/EDITED')))
+
+
+if __name__ == '__main__':
+    load_env()
+    ap = argparse.ArgumentParser()
+    ap.add_argument('cmd', choices=['build', 'check'])
+    ap.add_argument('slug', nargs='?')
+    ap.add_argument('--upload', action='store_true')
+    a = ap.parse_args()
+    if a.cmd == 'check':
+        check()
+    else:
+        build(a.slug, a.upload)
