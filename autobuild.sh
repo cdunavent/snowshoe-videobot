@@ -6,10 +6,15 @@ cd /opt/videobot || exit 1
 exec 9>/tmp/vb-autobuild.lock
 flock -n 9 || exit 0
 
+BEFORE=$(git rev-parse HEAD)
 if ! git pull -q --ff-only >/tmp/vb-pull.log 2>&1; then
   # Stray untracked files (never ignored ones like .env, venv, work, out) can block a pull
   git clean -fdq -e .env -e venv -e work -e out -e assets -e .last-request
   git pull -q --ff-only >>/tmp/vb-pull.log 2>&1
+fi
+# If this pull changed this script, restart once so the new version runs
+if [ -z "$VB_REEXEC" ] && ! git diff --quiet "$BEFORE" HEAD -- autobuild.sh 2>/dev/null; then
+  VB_REEXEC=1 exec /bin/bash /opt/videobot/autobuild.sh
 fi
 
 read -r ID ARGS < <(venv/bin/python - <<'EOF'
