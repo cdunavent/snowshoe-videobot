@@ -43,17 +43,17 @@ hook:
 sections:
   - chapter: "Right in Snowshoe Village"
     text: >-
-      If you want to be in the heart of Snowshoe, Rimfire is it. This building sits right in Snowshoe
+      If you want to be in the heart of Snowshoe, Rimfire is it. This building is in Snowshoe
       Village, so the shops, the restaurants and the slopes are all just outside your door.
     photos:
       - rimfire-village-and-lake-aerial.jpg
-      - {file: rimfire-winter-courtyard-entrance.jpg, cue: right in Snowshoe, label: In Snowshoe Village}
+      - {file: rimfire-winter-courtyard-entrance.jpg, cue: is in Snowshoe, label: In Snowshoe Village}
       - {file: rimfire-village-courtyard-overhead.jpg, cue: the shops}
       - {file: rimfire-winter-family-arrival.jpg, cue: outside your door}
   - chapter: "Starbucks, Foxfire Grille & shops"
     text: >-
       And some of the best of it is inside the building. There's a Starbucks on site for your morning
-      coffee, Foxfire Grille for dinner, and retail shops right in the building.
+      coffee, Foxfire Grille for dinner, and retail shops, too.
     photos:
       - rimfire-lodge-exterior-main-entrance.jpg
       - {file: "Snowboarders enjoying coffee at Starbucks.png", cue: Starbucks, label: Starbucks on site}
@@ -72,8 +72,7 @@ sections:
   - chapter: "Hot tubs, sauna & amenities"
     text: >-
       After a day on the slopes, head to the west-facing hot tubs and watch the sun set over the
-      mountains. There's also a cedar sauna, a workout area, ski lockers, coin laundry and vending
-      right on site.
+      mountains. There's also a cedar sauna, a workout area, ski lockers, coin laundry and vending.
     photos:
       - rimfire-sunset-patio-seating.jpg
       - {file: rimfire-winter-sunset-hot-tubs.jpg, cue: west-facing, label: West-facing hot tubs}
@@ -87,7 +86,7 @@ sections:
     text: >-
       And here's a big one in winter. Rimfire has heated, underground parking, with EV charging
       stations and bike storage. No scraping ice off your windshield. Park once, and everything you
-      need is right here.
+      need is steps away.
     photos:
       - rimfire-roadside-garage-aerial.jpg
       - {file: rimfire-parking-garage-entrance.jpg, cue: heated, label: Heated underground parking}
