@@ -22,7 +22,7 @@ Building videos: about 90 seconds of narration (about 1:50 with the opener and e
 3. **Script and YAML.** Copy `buildings/mountain-lodge.yaml` to `buildings/<slug>.yaml`.
    - Write about 230 words across 6–7 sections, each with a `chapter`.
    - Include a hook (3 quick shots), title_card, endcard_photo, and a `youtube` block: search-first title (100 characters max), `community_url` (snowshoemtnhomes.com/<slug>/), description, FAQ (confirmed facts only), tags, hashtags, thumbnail_text and thumbnail_sub.
-   - The closing line says to check the link below for listings, and that Chris also runs a rental company.
+   - Closing section (ease into the rental angle, don't jump to it): "In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation rental management company that operates in most of the buildings across the resort, so I can tell you how these condos actually perform. To see what's for sale at <Building>, check the link below. I'm Chris, broker with Snowshoe Premier Realty. Questions? Call me at 301-501-7231." 
    - Chris approves the script before any voice is made.
    - Pick background music: `music: <name>` from `music.yaml`. Use a different track from the last few videos. New tracks must be instrumental, NOT Content ID registered and NOT AI-generated (check the Pixabay page). Add them to `music.yaml`, then run the `getmusic` job.
 4. **Build the draft:** `args: [build, <slug>, --upload]`. With no `voice.mp3` yet, ElevenLabs (voice "Chris 1") makes a new take. Chris reviews the draft with timestamps.
