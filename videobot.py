@@ -605,6 +605,65 @@ def patch(slug, old, new):
     print(f'PATCHED {a:.2f}-{b:.2f}s; now {probe_dur(audio):.1f}s. Rebuild to see it.', flush=True)
 
 
+# ---------------- search: captions, chapters, description ----------------
+def timeline(slug):
+    """Where each section and word lands in the finished video (no rendering)."""
+    cfg = yaml.safe_load((ROOT / 'buildings' / f'{slug}.yaml').read_text())
+    work = ROOT / 'work' / slug
+    paras = [norm(x['text']) for x in cfg['sections']]
+    audio = work / 'voice.mp3'
+    words = get_alignment('\n\n'.join(paras), audio, work / 'alignment.json')
+    adur = probe_dur(audio)
+    shots = (cfg.get('hook') or {}).get('shots', [])
+    lead = sum(h.get('seconds', 1.0) for h in shots) + (0.5 if shots else LEAD)
+    spans = [(a + lead, b + lead) for a, b in section_times(paras, words, adur)]
+    return cfg, words, lead, spans
+
+
+def srt_time(t):
+    ms = int(round(t * 1000))
+    return f'{ms // 3600000:02}:{ms // 60000 % 60:02}:{ms // 1000 % 60:02},{ms % 1000:03}'
+
+
+def make_srt(words, offset):
+    """Plain sentence-case captions (what search engines read), max ~42 chars a line."""
+    cues, cur = [], []
+    for w in words:
+        cur.append(w)
+        txt = ' '.join(x['text'] for x in cur)
+        if len(txt) >= 38 or re.search(r'[.?!]$', w['text']):
+            cues.append(cur)
+            cur = []
+    if cur:
+        cues.append(cur)
+    out = []
+    for i, c in enumerate(cues):
+        st = c[0]['start'] + offset
+        en = c[-1]['end'] + offset
+        if i + 1 < len(cues):
+            en = min(max(en, st + 1.0), cues[i + 1][0]['start'] + offset)
+        out.append(f"{i + 1}\n{srt_time(st)} --> {srt_time(en)}\n{' '.join(x['text'] for x in c)}\n")
+    return '\n'.join(out)
+
+
+def chapters(cfg, spans):
+    """YouTube chapters: first at 0:00, each at least 10 s, at least 3 total."""
+    marks = []
+    for i, (sec, (st, en)) in enumerate(zip(cfg['sections'], spans)):
+        title = sec.get('chapter')
+        if not title:
+            continue
+        t = 0 if not marks else int(st)
+        if marks and t - marks[-1][0] < 10:
+            continue
+        marks.append((t, title))
+    return marks if len(marks) >= 3 else []
+
+
+def fmt_ts(t):
+    return f'{t // 60}:{t % 60:02}'
+
+
 # ---------------- YouTube ----------------
 GOOG_TOKEN = 'https://oauth2.googleapis.com/token'
 YT = 'https://www.googleapis.com/youtube/v3'
@@ -648,13 +707,18 @@ def yth():
     return {'Authorization': f"Bearer {r.json()['access_token']}"}
 
 
-def yt_description(cfg):
+def yt_description(cfg, spans=None):
     y = cfg.get('youtube') or {}
     c = {**CONTACT, **(cfg.get('contact') or {})}
     parts = []
     if y.get('community_url'):  # first line: the video ends with "check the link below"
         parts.append(f"See what's for sale at {cfg['name']}: {y['community_url']}")
     parts.append(y.get('description', '').strip())
+    ch = chapters(cfg, spans) if spans else []
+    if ch:
+        parts.append('Chapters:\n' + '\n'.join(f'{fmt_ts(t)} {title}' for t, title in ch))
+    if y.get('faq'):
+        parts.append(f"{cfg['name']} FAQ\n\n" + '\n\n'.join(f"Q: {q['q']}\nA: {q['a']}" for q in y['faq']))
     parts.append('\n'.join([c['name'], c['company'], c['address'], f"Office: {c['phone']}",
                             c['email'], f"https://www.{c['website']}"]))
     if y.get('hashtags'):
@@ -711,9 +775,10 @@ def yt_upload(slug, force=False):
         sys.exit(f'Already on YouTube: {json.loads(rec.read_text())["url"]}  (use --force to upload again)')
     if not y.get('community_url'):
         sys.exit('Add youtube: community_url to the building file first')
+    cfg, words, lead, spans = timeline(slug)
     h = yth()
     body = {
-        'snippet': {'title': y['title'][:100], 'description': yt_description(cfg)[:5000],
+        'snippet': {'title': y['title'][:100], 'description': yt_description(cfg, spans)[:5000],
                     'tags': y.get('tags', []), 'categoryId': str(y.get('category', 19)),
                     'defaultLanguage': 'en', 'defaultAudioLanguage': 'en'},
         # Narration is Chris's own cloned voice: YouTube exempts "cloning one's own voice to
@@ -737,6 +802,7 @@ def yt_upload(slug, force=False):
     print('YOUTUBE UPLOADED', url, 'privacy:', privacy, flush=True)
     rec.write_text(json.dumps({'id': vid, 'url': url, 'privacy': privacy,
                                'time': time.strftime('%Y-%m-%d %H:%M')}))
+    yt_captions(vid, make_srt(words, lead), yth())
     work = ROOT / 'work' / slug
     thumb = work / 'thumbnail.jpg'
     make_thumbnail(cfg, work, thumb)
@@ -755,6 +821,41 @@ def yt_upload(slug, force=False):
         print('playlist: NOT ADDED', e, flush=True)
     if privacy != y.get('privacy', 'public'):
         print('NOTE: YouTube kept it', privacy, '- unverified API apps upload as private until Google approves the app.')
+
+
+def yt_captions(vid, srt_text, h):
+    """Replace the English caption track with our exact script."""
+    old = requests.get(f'{YT}/captions', headers=h, timeout=60,
+                       params={'part': 'snippet', 'videoId': vid}).json().get('items', [])
+    for cap in old:
+        if cap['snippet'].get('language') == 'en' and cap['snippet'].get('trackKind') != 'asr':
+            requests.delete(f'{YT}/captions', headers=h, params={'id': cap['id']}, timeout=60)
+    meta = json.dumps({'snippet': {'videoId': vid, 'language': 'en', 'name': 'English',
+                                   'isDraft': False}})
+    boundary = 'vbcaptions'
+    body = (f'--{boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{meta}\r\n'
+            f'--{boundary}\r\nContent-Type: application/octet-stream\r\n\r\n{srt_text}\r\n'
+            f'--{boundary}--').encode()
+    r = requests.post('https://www.googleapis.com/upload/youtube/v3/captions', timeout=120,
+                      params={'uploadType': 'multipart', 'part': 'snippet'},
+                      headers={**h, 'Content-Type': f'multipart/related; boundary={boundary}'}, data=body)
+    print('captions:', 'uploaded' if r.ok else f'NOT UPLOADED ({r.status_code}: {r.text[:200]})', flush=True)
+
+
+def yt_refresh(slug):
+    """Push current title, description (chapters + FAQ), tags and captions to the posted video."""
+    cfg, words, lead, spans = timeline(slug)
+    y = cfg.get('youtube') or {}
+    vid = json.loads((ROOT / 'out' / f'{slug}.youtube.json').read_text())['id']
+    h = yth()
+    r = requests.put(f'{YT}/videos', headers=h, timeout=60, params={'part': 'snippet'},
+                     json={'id': vid, 'snippet': {
+                         'title': y['title'][:100], 'description': yt_description(cfg, spans)[:5000],
+                         'tags': y.get('tags', []), 'categoryId': str(y.get('category', 19)),
+                         'defaultLanguage': 'en', 'defaultAudioLanguage': 'en'}})
+    print('snippet:', 'updated' if r.ok else f'FAILED ({r.status_code}: {r.text[:300]})', flush=True)
+    yt_captions(vid, make_srt(words, lead), h)
+    print('CHAPTERS', ' | '.join(f'{fmt_ts(t)} {x}' for t, x in chapters(cfg, spans)) or 'none')
 
 
 def yt_unlabel(slug):
@@ -914,7 +1015,7 @@ def check():
 if __name__ == '__main__':
     load_env()
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners'])
+    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh'])
     ap.add_argument('slug', nargs='?')
     ap.add_argument('--upload', action='store_true')
     ap.add_argument('--force', action='store_true', help='upload: upload again even if already posted')
@@ -925,6 +1026,8 @@ if __name__ == '__main__':
         check()
     elif a.cmd == 'yt-auth':
         yt_auth()
+    elif a.cmd == 'refresh':
+        yt_refresh(a.slug)
     elif a.cmd == 'banners':
         make_banners()
     elif a.cmd == 'avatars':

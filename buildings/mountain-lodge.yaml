@@ -4,13 +4,26 @@ voice: Chris 1
 # Approved take (ElevenLabs history id). Leave blank to generate a new take.
 history_item_id:
 youtube:
-  title: "Mountain Lodge at Snowshoe: Ski-In/Ski-Out Condos, Newly Renovated Lobby & Exterior"
+  title: "Mountain Lodge Snowshoe WV Condo Tour | Ski-In/Ski-Out, Renovated Lobby & Exterior"
   # Community page on snowshoemtnhomes.com (links to the FlexMLS listings). Required before upload.
   community_url: https://www.snowshoemtnhomes.com/mountain-lodge/
   description: |
     A quick tour of Mountain Lodge at Snowshoe Mountain, WV: ski-in/ski-out condos right next to Snowshoe Village and steps from the Ballhooter lift. New siding and decks in 2023 and a completely renovated lobby and common areas in 2024, plus a 24-hour front desk, gym, Glice skating rink, game room, Al Dente Italian restaurant downstairs, and a large, gated, private parking lot. Pet-friendly for owners.
 
     I'm Chris Dunavent, broker at Snowshoe Premier Realty. I also own Mountaintop Condos, a vacation rental company here on the mountain, so I can tell you how these condos actually rent, not just how they look.
+  faq:
+    - q: Is Mountain Lodge ski-in/ski-out?
+      a: Yes. It sits at the edge of Snowshoe Village with ski-in/ski-out access, and the Ballhooter lift is steps away.
+    - q: Was Mountain Lodge renovated?
+      a: The building got new siding and decks in 2023, and the lobby and common areas were renovated in 2024. Condos are individually owned, so interiors vary by unit.
+    - q: What size are the condos?
+      a: From one-bedroom units up to a handful of three-bedroom units that sleep up to 10. Six units have wood-burning fireplaces.
+    - q: Is Mountain Lodge pet-friendly?
+      a: Pets are allowed for owners, but not for rental guests.
+    - q: Does Mountain Lodge have parking?
+      a: Yes, a large, gated, private parking lot, which is hard to find in other Snowshoe buildings.
+    - q: What amenities does Mountain Lodge have?
+      a: A 24-hour front desk, gym, Glice synthetic skating rink, billiards, ping pong and a kids' play area (some carry a fee), plus Al Dente, a seasonal Italian restaurant downstairs. Split Rock Pools is next door.
   tags: [Mountain Lodge Snowshoe, Snowshoe WV condos, Snowshoe Mountain real estate, ski in ski out condo West Virginia, Snowshoe condos for sale, Snowshoe Village, Ballhooter, West Virginia ski condo, Snowshoe Premier Realty, vacation rental investment]
   hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiInSkiOut]
   category: 19   # Travel & Events
@@ -29,14 +42,16 @@ hook:
     - {photo: mountain-lodge-ballhooter-lift-winter-view.jpg, text: "Steps to\nBallhooter.", seconds: 1.1}
 # Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
 sections:
-  - text: >-
+  - chapter: "Renovated exterior & lobby"
+    text: >-
       If you wrote off Mountain Lodge years ago, it's time for a second look. New siding and decks in
       2023, and a completely renovated lobby and common areas in 2024, have transformed this building.
     photos:
       - mountain-lodge-winter-twilight-aerial.jpg
       - {file: mountain-lodge-twilight-aerial-over-the-basin.jpg, cue: New siding, label: New siding & decks (2023)}
       - {file: mountain-lodge-lobby-stone-fireplace.jpg, cue: renovated lobby, label: Common areas renovated (2024)}
-  - text: >-
+  - chapter: "Location: next to Snowshoe Village"
+    text: >-
       And the location was always the best part. It sits right at the edge of Snowshoe Village, with
       ski-in, ski-out access, the Ballhooter lift steps away, and the Village right outside the door.
       Park your car on Friday, and you won't need it again until Sunday.
@@ -45,7 +60,8 @@ sections:
       - {file: mountain-lodge-ballhooter-lift-winter-view.jpg, cue: Ballhooter, label: Ski-in / ski-out}
       - {file: /Snowshoe/EDITED/snowshoe-village-winter-walkway-to-slopes.jpg, cue: Village right outside}
       - {file: mountain-lodge-winter-main-entrance.jpg, cue: Park your car}
-  - text: >-
+  - chapter: "Inside the condos"
+    text: >-
       Units range from one-bedroom condos all the way up to a handful of three-bedroom units that can
       sleep up to ten guests. Additionally, there are six units in the building that have wood-burning
       fireplaces.
@@ -55,7 +71,8 @@ sections:
       - mountain-lodge-1br-condo-bathroom.jpg
       - {file: mountain-lodge-3br-condo-balcony-view.jpg, cue: three-bedroom, label: Sleeps up to 10}
       - {file: mountain-lodge-2br-condo-living-room.jpg, cue: wood-burning, label: Wood-burning fireplaces}
-  - text: >-
+  - chapter: "Amenities"
+    text: >-
       The renovated common areas include a twenty-four-hour front desk, a gym with some of the best
       views on the mountain, a Glice synthetic skating rink, billiards, ping pong, and a kids' play
       area. Some of those amenities carry a fee. Al Dente, a seasonal Italian restaurant, is
@@ -71,7 +88,8 @@ sections:
       - {file: mountain-lodge-atrium-market.jpg, cue: carry a fee}
       - {file: mountain-lodge-al-dente-restaurant.jpg, cue: Al Dente}
       - {file: mountain-lodge-split-rock-pools.jpg, cue: Split Rock, label: Split Rock Pools next door}
-  - text: >-
+  - chapter: "Pets & parking"
+    text: >-
       A few things buyers should know. Mountain Lodge is now pet-friendly for owners, but not for
       guests. Mountain Lodge also has a large, gated, private parking lot, something that's hard to
       find in other buildings, and one of the biggest reasons owners choose it.
@@ -80,13 +98,15 @@ sections:
       - {file: mountain-lodge-pet-friendly-exterior.jpg, cue: pet-friendly, label: Pet-friendly for owners}
       - {file: mountain-lodge-snowy-parking-courtyard.jpg, cue: gated, label: Gated private parking}
       - mountain-lodge-twilight-aerial-parking-and-slopes.jpg
-  - text: >-
+  - chapter: "Why renters love it"
+    text: >-
       Because of where it sits, Mountain Lodge is a favorite with renters. Its back door literally
       leads directly to the slopes. Great location!
     photos:
       - mountain-lodge-ski-slope-view-seating.jpg
       - {file: mountain-lodge-ski-lockers.jpg, cue: back door, label: Back door to the slopes}
-  - text: >-
+  - chapter: "Buying & renting at Mountain Lodge"
+    text: >-
       I also run a vacation rental company here, so I can tell you how these condos actually perform.
       To see what's for sale, check the link below. I'm Chris, broker with Snowshoe Premier Realty.
       Questions about Mountain Lodge? Call me at 301-501-7231.
