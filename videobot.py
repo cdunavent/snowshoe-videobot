@@ -1062,7 +1062,7 @@ def check():
 if __name__ == '__main__':
     load_env()
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2', 'setthumb', 'retake'])
+    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2', 'setthumb', 'retake', 'list'])
     ap.add_argument('slug', nargs='?')
     ap.add_argument('--upload', action='store_true')
     ap.add_argument('--force', action='store_true', help='upload: upload again even if already posted')
@@ -1075,6 +1075,15 @@ if __name__ == '__main__':
         yt_auth_desktop()
     elif a.cmd == 'yt-auth':
         yt_auth()
+    elif a.cmd == 'list':
+        # list ImageKit folders/files; slug = comma-separated folder paths ('/' = top level)
+        for folder in (a.slug or '/').split(','):
+            r = requests.get(f'{IK}/files', auth=ika(), timeout=60,
+                             params={'path': folder, 'limit': 1000, 'type': 'all'})
+            print(f'== {folder} ({r.status_code})')
+            items = r.json() if r.ok else []
+            for f in sorted(items, key=lambda f: (f.get('type') != 'folder', f.get('name', ''))):
+                print(('[DIR] ' if f.get('type') == 'folder' else '  ') + f.get('name', ''))
     elif a.cmd == 'retake':
         # Fresh voiceover from the current script (old take kept as a backup), then rebuild + upload draft
         w = ROOT / 'work' / a.slug
