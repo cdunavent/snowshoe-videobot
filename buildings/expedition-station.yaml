@@ -89,8 +89,8 @@ sections:
       And Expedition Station sits right next to the brand-new Shavers Center, one of the newest
       additions to the Village.
     photos:
-      - {file: /Snowshoe/EDITED/snowshoe-shavers-center-village-paver-walkway.jpg, label: Next to the new Shavers Center}
-      - {file: expedition-station-winter-chairlift.jpg, cue: newest additions}
+      - {file: /Shavers-Center/EDITED/shavers-center-outdoor-deck.jpg, label: Next to the new Shavers Center}
+      - {file: /Shavers-Center/EDITED/shavers-center-common-room.jpg, cue: one of the newest}
   - chapter: "Buying & renting at Expedition Station"
     text: >-
       In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
@@ -105,3 +105,4 @@ sections:
       - {file: expedition-station-winter-slopes-aerial.jpg, cue: actually perform}
       - {file: expedition-station-summer-village-exterior.jpg, cue: for sale}
       - {file: expedition-station-entrance-canopy.jpg, cue: broker with}
+      - {file: expedition-station-summer-facade.jpg, cue: Call me}
