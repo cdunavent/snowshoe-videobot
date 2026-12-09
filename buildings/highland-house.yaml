@@ -45,9 +45,9 @@ sections:
       the Skidder slope in the center of Snowshoe Village, steps from both the Skidder and Ballhooter
       lifts. Shops and restaurants are right outside the door.
     photos:
-      - highland-house-aerial-rooftop-and-village.jpg
+      - "Highland House_s finished charcoal roof.png"
       - {file: highland-house-slopeside-entrance.jpg, cue: ski-in, label: Ski-in / ski-out}
-      - {file: highland-house-aerial-slopeside-summer.jpg, cue: Skidder slope, label: Steps to Skidder & Ballhooter}
+      - {file: "Highland House's charcoal shingle roof.png", cue: Skidder slope, label: Steps to Skidder & Ballhooter}
       - {file: highland-house-village-plaza-aerial.jpg, cue: Shops, label: In Snowshoe Village}
   - chapter: "Inside the condos"
     text: >-
@@ -55,7 +55,8 @@ sections:
       air-conditioned, a real plus on summer weekends.
     photos:
       - highland-house-living-room-sofa.jpg
-      - {file: highland-house-living-dining.jpg, cue: spacious, label: Studios to 3 bedrooms}
+      - {file: highland-house-living-dining.jpg, cue: cozy junior}
+      - {file: highland-house-bedroom-blue-blanket.jpg, cue: spacious, label: Studios to 3 bedrooms}
       - {file: highland-house-fireplace-kitchen.jpg, cue: air-conditioned, label: Every unit air-conditioned}
   - chapter: "Hearth Room & amenities"
     text: >-
