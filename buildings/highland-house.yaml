@@ -91,4 +91,9 @@ sections:
       Premier Realty. Questions? Call me at 301-501-7231.
     photos:
       - highland-house-hot-tub-terrace.jpg
+      - {file: highland-house-fireplace-balcony.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
+      - {file: highland-house-aerial-village-and-lake.jpg, cue: most of the buildings}
+      - {file: highland-house-kitchen-living-view.jpg, cue: actually perform}
       - {file: highland-house-village-side-aerial.jpg, cue: for sale}
+      - {file: highland-house-main-entrance-exterior.jpg, cue: "I'm Chris"}
+      - {file: highland-house-lobby-fireplace.jpg, cue: Questions}

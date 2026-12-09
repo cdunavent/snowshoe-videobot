@@ -468,6 +468,9 @@ def build(slug, upload):
     starts[0] = (starts[0][0], hook_len)
     ends = [t for _, t in starts[1:]] + [lead + adur + 0.8]
     plan = [[p, e - t, 'kb'] for (p, t), e in zip(starts, ends)]
+    for p, d, _ in plan:
+        if d > 6.5:
+            print(f'WARNING long hold: {p} stays {d:.1f}s; add a photo with a cue', flush=True)
     plan = [[h['photo'], h.get('seconds', 1.0), 'hook'] for h in hook_shots] + plan
     for w in warn:
         print('WARNING', w, flush=True)

@@ -17,7 +17,7 @@ Building videos: about 90 seconds of narration (about 1:50 with the opener and e
    - Don't say a building was "renovated" when only the common areas were; units are individually owned.
    - Never give prices. Never link snowshoemtn.com.
 2. **Photos.** List `/<Building>/EDITED` in ImageKit. Any other ImageKit photo can be used by its full path, e.g. `/Snowshoe/EDITED/...`.
-   - Every spoken item needs a matching photo, brought in by a `cue` phrase.
+   - Every spoken item needs a matching photo, brought in by a `cue` phrase. No photo should hold longer than about 6 seconds (the build prints `WARNING long hold`), so give the long closing section 5–6 cued photos.
    - Don't overuse aerials of the same lift. If a needed photo is missing, ask Chris to upload it.
 3. **Script and YAML.** Copy `buildings/mountain-lodge.yaml` to `buildings/<slug>.yaml`.
    - Write about 230 words across 6–7 sections, each with a `chapter`.
