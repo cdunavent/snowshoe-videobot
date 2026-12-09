@@ -56,7 +56,7 @@ sections:
       coffee, Foxfire Grille for dinner, and retail shops right in the building.
     photos:
       - rimfire-lodge-exterior-main-entrance.jpg
-      - {file: rimfire-starbucks.jpg, cue: Starbucks, label: Starbucks on site}
+      - {file: "Snowboarders enjoying coffee at Starbucks.png", cue: Starbucks, label: Starbucks on site}
       - {file: /Foxfire/EDITED/foxfire-grille-main-dining-room.jpg, cue: Foxfire Grille, label: Foxfire Grille in the building}
       - {file: /Snowshoe/EDITED/snowshoe-village-shop-mugs-and-fireplace.jpg, cue: retail shops}
   - chapter: "Inside the condos"
