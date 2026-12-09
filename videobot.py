@@ -5,6 +5,7 @@
   venv/bin/python videobot.py check
   venv/bin/python videobot.py yt-auth            (one time, run by hand)
   venv/bin/python videobot.py upload mountain-lodge
+  See PLAYBOOK.md for the full "make the next video" process.
 """
 import argparse, json, os, pathlib, re, shutil, subprocess, sys, time
 import requests, yaml
@@ -1061,7 +1062,7 @@ def check():
 if __name__ == '__main__':
     load_env()
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2', 'setthumb'])
+    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2', 'setthumb', 'retake'])
     ap.add_argument('slug', nargs='?')
     ap.add_argument('--upload', action='store_true')
     ap.add_argument('--force', action='store_true', help='upload: upload again even if already posted')
@@ -1074,6 +1075,14 @@ if __name__ == '__main__':
         yt_auth_desktop()
     elif a.cmd == 'yt-auth':
         yt_auth()
+    elif a.cmd == 'retake':
+        # Fresh voiceover from the current script (old take kept as a backup), then rebuild + upload draft
+        w = ROOT / 'work' / a.slug
+        stamp = time.strftime('%Y%m%d-%H%M%S')
+        for f in ('voice.mp3', 'alignment.json'):
+            if (w / f).exists():
+                (w / f).rename(w / f'{f}.{stamp}.bak')
+        build(a.slug, True)
     elif a.cmd == 'setthumb':
         yt_set_thumbnail(a.slug)
     elif a.cmd == 'refresh':

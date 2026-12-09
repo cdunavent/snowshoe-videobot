@@ -1,0 +1,54 @@
+# Snowshoe Premier Realty: making the next video
+
+Channel: **Snowshoe Premier Realty** (@SnowshoePremierRealty): everything Snowshoe, WV, including real estate.
+Building videos: about 90 seconds of narration (about 1:50 with the opener and end card), photos from ImageKit, Chris's cloned voice.
+
+## How it runs (no console needed)
+- Code lives in this repo. The server (`/opt/videobot`) pulls GitHub every minute.
+- To run a job: edit `request.yaml` (bump `id`, set `args`), commit, and push.
+- Allowed jobs: `build`, `retake`, `patch`, `upload`, `refresh`, `setthumb`, `thumb`, `unlabel`, `check`, `avatars`, `banners`.
+- Result: `https://ik.imagekit.io/SPR/Videos/drafts/status/status-<id>.txt?tr=orig` (fresh name per job, so the CDN never serves a stale copy).
+  Read it in the browser with `fetch()`. Strip `?...` query strings from the output, because the browser tool blocks them.
+- Draft video: `https://ik.imagekit.io/SPR/Videos/drafts/<slug>.mp4?tr=orig&v=<n>`. Always use `?tr=orig`, because the free ImageKit plan's video transformation limit is used up.
+
+## Steps for a new building
+1. **Facts first.** Ask Chris for building facts and confirm every one. Positives only: never stress a negative (no "no central A/C"; turn parking and similar points into strengths).
+   - Use "next to" or "adjacent to" Snowshoe Village unless the building really is in it.
+   - Don't say a building was "renovated" when only the common areas were; units are individually owned.
+   - Never give prices. Never link snowshoemtn.com.
+2. **Photos.** List `/<Building>/EDITED` in ImageKit. Any other ImageKit photo can be used by its full path, e.g. `/Snowshoe/EDITED/...`.
+   - Every spoken item needs a matching photo, brought in by a `cue` phrase.
+   - Don't overuse aerials of the same lift. If a needed photo is missing, ask Chris to upload it.
+3. **Script and YAML.** Copy `buildings/mountain-lodge.yaml` to `buildings/<slug>.yaml`.
+   - Write about 230 words across 6–7 sections, each with a `chapter`.
+   - Include a hook (3 quick shots), title_card, endcard_photo, and a `youtube` block: search-first title (100 characters max), `community_url` (snowshoemtnhomes.com/<slug>/), description, FAQ (confirmed facts only), tags, hashtags, thumbnail_text and thumbnail_sub.
+   - The closing line says to check the link below for listings, and that Chris also runs a rental company.
+   - Chris approves the script before any voice is made.
+4. **Build the draft:** `args: [build, <slug>, --upload]`. With no `voice.mp3` yet, ElevenLabs (voice "Chris 1") makes a new take. Chris reviews the draft with timestamps.
+5. **Fixes.**
+   - Photo, label or timing changes: edit the YAML, then `build` again.
+   - Small wording change: `args: [patch, <slug>, --old, "<sentence as spoken>", --new, "<new sentence>"]`, and update the YAML text to match. To cut a sentence, leave `--new` empty.
+   - Whole new take: `args: [retake, <slug>]`.
+6. **Publish (only when Chris approves):** `args: [upload, <slug>]`. This posts once, as public, with:
+   - description, chapters, FAQ and the WV REC contact block
+   - exact captions
+   - thumbnail
+   - the "Snowshoe Condo & Community Tours" playlist
+   - no AI label (YouTube exempts cloning your own voice)
+   - Check the status report for `privacy: public`.
+7. **Later edits to a posted video's text:** `refresh` re-pushes the title, description and captions. `setthumb` redoes the thumbnail.
+
+## Compliance (WV Real Estate Commission, 174CSR1 §17)
+The end card and every description must show:
+- Chris Dunavent, Broker
+- Snowshoe Premier Realty
+- 51 Leatherbark Lane, Suite 207A, Snowshoe, WV 26209
+- Office 301-501-7231
+
+This is set once in `CONTACT` in `videobot.py`.
+
+## One-time setup already done
+- VPS, venv and fonts are installed; keys are in `/opt/videobot/.env`. Chris enters keys himself; never handle them.
+- The auto-builder runs as a systemd timer (`install-autobuild.sh`).
+- YouTube is connected with the desktop OAuth client (`yt-auth2`), so caption uploads work.
+- Channel phone-verified (custom thumbnails). Advanced features (clickable links) requested 2026-12-09.
