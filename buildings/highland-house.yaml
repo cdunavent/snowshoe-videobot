@@ -43,7 +43,8 @@ sections:
     text: >-
       Want to ski right from the heart of the Village? Highland House is ski-in, ski-out, right beside
       the Skidder slope in the center of Snowshoe Village, steps from both the Skidder and Ballhooter
-      lifts. Shops and restaurants are right outside the door.
+      lifts. Shops and restaurants are right outside the door, and some are right inside the building,
+      including Sunset Cantina, The Junction, and several retail shops.
     photos:
       - "Highland House_s finished charcoal roof.png"
       - {file: highland-house-slopeside-entrance.jpg, cue: ski-in, label: Ski-in / ski-out}

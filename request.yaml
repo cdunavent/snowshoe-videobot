@@ -1,4 +1,4 @@
 # The server checks this file every minute. To run a job, change args and bump id.
 # args are passed to: videobot.py <args>   (allowed: build, patch, check, upload, thumb)
-id: 28
-args: [upload, highland-house]
+id: 29
+args: [patch, highland-house, --old, "Shops and restaurants are right outside the door.", --new, "Shops and restaurants are right outside the door, and some are right inside the building, including Sunset Cantina, The Junction, and several retail shops."]
