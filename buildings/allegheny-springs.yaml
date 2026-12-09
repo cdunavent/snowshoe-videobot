@@ -1,0 +1,101 @@
+name: Allegheny Springs
+imagekit_folder: /Allegheny-Springs/EDITED
+voice: Chris 1
+# Approved take (ElevenLabs history id). Leave blank to generate a new take.
+history_item_id:
+youtube:
+  title: "Allegheny Springs Snowshoe WV Condo Tour | Ski-In/Ski-Out in the Heart of Snowshoe Village"
+  community_url: https://www.snowshoemtnhomes.com/allegheny-springs/
+  description: |
+    A quick tour of Allegheny Springs at Snowshoe Mountain, WV: ski-in/ski-out condos in the heart of Snowshoe Village, steps from the Ballhooter lift. The only Village property with valet service, plus a year-round heated outdoor pool and hot tub, fire pit, fitness center, sauna, ski lockers, the Hearth Room, and Cheat Mountain Pizza on site.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty. I also own Mountaintop Condos, a vacation rental company here on the mountain, so I can tell you how these condos actually rent, not just how they look.
+  faq:
+    - q: Is Allegheny Springs ski-in/ski-out?
+      a: Yes. It sits in the heart of Snowshoe Village with ski-in/ski-out access, steps from the Ballhooter lift.
+    - q: How many units are in Allegheny Springs?
+      a: 145, from standard hotel-style rooms, junior studios and studios up to one-, two- and three-bedroom condos.
+    - q: Does Allegheny Springs have valet?
+      a: Yes. It's the only Snowshoe Village property with valet service.
+    - q: Does Allegheny Springs have a pool?
+      a: Yes, a heated outdoor pool and hot tub open year-round, plus an outdoor fire pit in the courtyard.
+    - q: What other amenities does Allegheny Springs have?
+      a: A fitness center, sauna, ski locker room, bike storage, the Hearth Room with a double stone fireplace, a front desk staffed 24 hours a day in winter, Cheat Mountain Pizza on site, and the Mountain Adventure Center.
+  tags: [Allegheny Springs Snowshoe, Snowshoe WV condos, Snowshoe Village condos, Snowshoe Mountain real estate, ski in ski out condo West Virginia, Snowshoe condos for sale, Ballhooter, Cheat Mountain Pizza, Snowshoe Premier Realty, vacation rental investment]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiInSkiOut]
+  category: 19   # Travel & Events
+  thumbnail_photo: allegheny-springs-pool-and-clock-tower-at-sunset.jpg
+  thumbnail_text: "Allegheny\nSprings"
+  thumbnail_sub: "Heart of Snowshoe Village"
+title_card:
+  line1: Allegheny Springs
+  line2: In Snowshoe Village · Snowshoe, WV
+  seconds: 6
+endcard_photo: allegheny-springs-winter-twilight-entrance-aerial.jpg
+hook:
+  shots:
+    - {photo: allegheny-springs-winter-sunset-over-ballhooter.jpg, text: "Heart of\nthe Village.", seconds: 1.1}
+    - {photo: allegheny-springs-courtyard-pool-winter-dusk.jpg, text: "Year-round\nheated pool.", seconds: 1.1}
+    - {photo: allegheny-springs-winter-main-entrance-driveway.jpg, text: "Valet\nservice.", seconds: 1.1}
+# Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
+sections:
+  - chapter: "In the heart of Snowshoe Village"
+    text: >-
+      If you want to be in the middle of everything at Snowshoe, this is it. Allegheny Springs sits in
+      the heart of Snowshoe Village, steps from the Ballhooter lift, with ski-in, ski-out access.
+      Restaurants, shops, and the Village plaza are right outside the door.
+    photos:
+      - allegheny-springs-clock-tower-from-village-plaza.jpg
+      - {file: allegheny-springs-village-clock-tower-and-ballhooter-aerial.jpg, cue: Ballhooter, label: Steps to Ballhooter}
+      - {file: allegheny-springs-slopeside-exterior-with-skiers.jpg, cue: ski-in, label: Ski-in / ski-out}
+      - {file: allegheny-springs-village-plaza-by-cheat-mountain-pizza.jpg, cue: Restaurants, label: In Snowshoe Village}
+  - chapter: "Valet & front desk"
+    text: >-
+      It's also the only Village property with valet service, and in winter, the front desk is
+      staffed twenty-four hours a day.
+    photos:
+      - {file: allegheny-springs-winter-main-entrance-driveway.jpg, label: Only Village valet}
+      - {file: allegheny-springs-lobby-fireplace-and-striped-armchairs.jpg, cue: front desk}
+  - chapter: "Pool, hot tub & fire pit"
+    text: >-
+      Out in the courtyard, there's a heated outdoor pool and hot tub open year-round, plus a fire pit
+      for après-ski nights.
+    photos:
+      - {file: allegheny-springs-courtyard-pool-winter-dusk.jpg, label: Heated pool, open year-round}
+      - {file: allegheny-springs-outdoor-hot-tub-with-stone-border.jpg, cue: hot tub}
+      - {file: allegheny-springs-courtyard-fire-pit-gathering.jpg, cue: fire pit}
+  - chapter: "Amenities"
+    text: >-
+      Inside, you'll find a fitness center, a sauna, a ski locker room, bike storage, and the Hearth
+      Room with its double fireplace. Cheat Mountain Pizza is right on site, and so is the Mountain
+      Adventure Center.
+    photos:
+      - {file: allegheny-springs-fitness-room-treadmills.jpg, cue: fitness center}
+      - {file: allegheny-springs-dry-sauna.jpg, cue: sauna}
+      - {file: Skiers preparing in a bright locker room.png, cue: locker room}
+      - {file: allegheny-springs-ski-bike-storage-and-conference-center-doors.jpg, cue: bike storage}
+      - {file: allegheny-springs-timber-lounge-stone-fireplace.jpg, cue: Hearth, label: The Hearth Room}
+      - {file: allegheny-springs-cheat-mountain-pizza-entrance.jpg, cue: Cheat Mountain, label: Cheat Mountain Pizza on site}
+      - {file: allegheny-springs-snowy-mac-storefront-and-skiers.jpg, cue: Adventure Center}
+  - chapter: "Inside the condos"
+    text: >-
+      Units range from hotel-style rooms and studios up to one-, two-, and three-bedroom condos, so
+      there's a fit for almost any group.
+    photos:
+      # TODO: interiors Chris is uploading
+      - allegheny-springs-timber-lounge-leather-sofas.jpg
+  - chapter: "Why renters love it"
+    text: >-
+      For renters, the central location is unbeatable. Once you arrive, everything Snowshoe offers is
+      a short walk away.
+    photos:
+      - allegheny-springs-snowy-village-walkway.jpg
+      - {file: allegheny-springs-winter-village-aerial.jpg, cue: short walk}
+  - chapter: "Buying & renting at Allegheny Springs"
+    text: >-
+      I also run a vacation rental company here, so I can tell you how these condos actually perform.
+      To see what's for sale at Allegheny Springs, check the link below. I'm Chris, broker with
+      Snowshoe Premier Realty. Questions? Call me at 301-501-7231.
+    photos:
+      - allegheny-springs-courtyard-pools-and-lodge-at-twilight.jpg
+      - {file: allegheny-springs-winter-blue-hour-aerial.jpg, cue: for sale}
