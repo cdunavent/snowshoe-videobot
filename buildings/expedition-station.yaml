@@ -9,14 +9,14 @@ youtube:
   # Community page on snowshoemtnhomes.com (links to the FlexMLS listings). Required before upload.
   community_url: https://www.snowshoemtnhomes.com/expedition-station/
   description: |
-    A quick tour of Expedition Station at Snowshoe Mountain, WV: studio, one-bedroom and two-bedroom condos in the heart of Snowshoe Village, on the beginner slope next to the ski school. An on-site rental shop, ski and snowboard lockers and a workout area, next to the brand-new Shavers Center.
+    A quick tour of Expedition Station at Snowshoe Mountain, WV: studio, one-, two- and three-bedroom condos in the heart of Snowshoe Village, on the beginner slope next to the ski school. An on-site rental shop, ski and snowboard lockers and a workout area, next to the brand-new Shavers Center.
 
     I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental management company here on the mountain, so I can tell you how these condos actually rent, not just how they look.
   faq:
     - q: Where is Expedition Station at Snowshoe?
-      a: Right in Snowshoe Village, on the beginner slope next to the ski school, and next to the new Shavers Center.
+      a: In the heart of Snowshoe Village, on the beginner slope next to the ski school, and next to the new Shavers Center.
     - q: What size are the condos at Expedition Station?
-      a: Studios, one-bedroom and two-bedroom condos.
+      a: Studios, plus one-, two- and three-bedroom condos.
     - q: Is there a ski rental shop at Expedition Station?
       a: Yes, there's a rental shop on site, plus lockers for skis and boards.
     - q: What amenities does Expedition Station have?
@@ -36,14 +36,14 @@ endcard_photo: expedition-station-winter-building-aerial.jpg
 # Quick-cut opener before the voice starts (about 1 second each)
 hook:
   shots:
-    - {photo: expedition-station-village-aerial.jpg, text: "Right in\nthe Village.", seconds: 1.1}
+    - {photo: expedition-station-village-aerial.jpg, text: "In the heart\nof the Village.", seconds: 1.1}
     - {photo: expedition-station-slope-conveyor-view.jpg, text: "On the\nbeginner slope.", seconds: 1.1}
     - {photo: expedition-station-ski-rental-counter.jpg, text: "Rentals\non site.", seconds: 1.1}
 # Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
 sections:
-  - chapter: "Right in Snowshoe Village"
+  - chapter: "In the heart of Snowshoe Village"
     text: >-
-      Want to stay in the middle of everything? Expedition Station sits in the heart of Snowshoe
+      Wanna stay in the middle of everything? Expedition Station sits in the heart of Snowshoe
       Village, so restaurants, shops, and après-ski are just steps from your door.
     photos:
       - expedition-station-winter-building-aerial.jpg
@@ -51,7 +51,7 @@ sections:
       - {file: 8.jpg, cue: restaurants}
   - chapter: "Beginner slope & ski school"
     text: >-
-      It's also right on the beginner slope, next to the ski school, which makes it one of the best
+      It also sits on the beginner slope, next to the ski school, which makes it one of the best
       buildings on the mountain for families and first-time skiers and riders. Drop the kids off at lessons, and
       you're on the snow in minutes.
     photos:
@@ -70,10 +70,10 @@ sections:
       - {file: expedition-station-ski-locker-room-wide.jpg, cue: haul your gear}
   - chapter: "Inside the condos"
     text: >-
-      Inside, you'll find studios, one-bedroom, and two-bedroom condos, a great fit for couples and
-      small families who want to be where the action is.
+      Inside, you'll find studios and one, two, and three-bedroom condos, so there's a fit for couples,
+      families, and bigger groups who want to be where the action is.
     photos:
-      - {file: 4.jpg, cue: studios, label: Studios, 1 & 2 bedrooms}
+      - {file: 4.jpg, cue: studios, label: Studios to 3 bedrooms}
       - Warm lamps, tidy pillows, styled trunk table.jpg
       - 5.jpg
       - 2.jpg
