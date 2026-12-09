@@ -99,10 +99,9 @@ sections:
       the link below. I'm Chris, broker with Snowshoe Premier Realty. Questions? Call me at
       301-501-7231.
     photos:
-      - expedition-station-elevator-lobby.jpg
-      - {file: 6.jpg, cue: vacation rental}
-      - {file: 9.jpg, cue: across the resort}
-      - {file: expedition-station-winter-slopes-aerial.jpg, cue: actually perform}
-      - {file: expedition-station-summer-village-exterior.jpg, cue: for sale}
-      - {file: expedition-station-entrance-canopy.jpg, cue: broker with}
-      - {file: expedition-station-summer-facade.jpg, cue: Call me}
+      - expedition-station-summer-village-exterior.jpg
+      - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg, cue: across the resort}
+      - {file: 6.jpg, cue: actually perform}
+      - {file: expedition-station-summer-facade.jpg, cue: for sale}
+      - {file: expedition-station-village-aerial.jpg, cue: Questions}
