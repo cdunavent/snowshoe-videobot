@@ -922,6 +922,15 @@ def yt_set_thumbnail(slug):
     print('THUMB', ik_upload(thumb, '/Videos/drafts').split('?')[0])
 
 
+def yt_delete(slug, vid):
+    """Permanently delete an old, replaced YouTube video. Refuses to delete the building's current one."""
+    cur = json.loads((ROOT / 'out' / f'{slug}.youtube.json').read_text())['id']
+    if not vid or vid == cur:
+        sys.exit(f'Refusing: {vid!r} is the current video for {slug} (or empty)')
+    r = requests.delete(f'{YT}/videos', headers=yth(), params={'id': vid}, timeout=60)
+    print('DELETED' if r.status_code == 204 else f'DELETE FAILED ({r.status_code}: {r.text[:200]})', vid, flush=True)
+
+
 def yt_unlabel(slug):
     """Turn off the AI/altered-content label on an already-uploaded video."""
     vid = json.loads((ROOT / 'out' / f'{slug}.youtube.json').read_text())['id']
@@ -1137,7 +1146,7 @@ def check():
 if __name__ == '__main__':
     load_env()
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2', 'setthumb', 'retake', 'list', 'getmusic', 'contact'])
+    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2', 'setthumb', 'retake', 'list', 'getmusic', 'contact', 'ytdelete'])
     ap.add_argument('slug', nargs='?')
     ap.add_argument('--upload', action='store_true')
     ap.add_argument('--force', action='store_true', help='upload: upload again even if already posted')
@@ -1151,6 +1160,8 @@ if __name__ == '__main__':
         yt_auth_desktop()
     elif a.cmd == 'yt-auth':
         yt_auth()
+    elif a.cmd == 'ytdelete':
+        yt_delete(a.slug, a.old)
     elif a.cmd == 'contact':
         contact_sheet(a.slug)
     elif a.cmd == 'getmusic':
