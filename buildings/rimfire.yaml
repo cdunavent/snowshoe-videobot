@@ -1,0 +1,109 @@
+name: Rimfire
+imagekit_folder: /Rimfire/EDITED
+voice: Chris 1
+music: inspiring-piano-cinematic
+# Approved take (ElevenLabs history id). Leave blank to generate a new take.
+history_item_id:
+youtube:
+  title: "Rimfire Snowshoe WV Condo Tour | In the Village, Starbucks On Site, Heated Parking"
+  # Community page on snowshoemtnhomes.com (links to the FlexMLS listings). Required before upload.
+  community_url: https://www.snowshoemtnhomes.com/rimfire/
+  description: |
+    A quick tour of Rimfire at Snowshoe Mountain, WV: studio, one-bedroom and two-bedroom condos right in Snowshoe Village. Starbucks, Foxfire Grille and retail shops are in the building, plus west-facing hot tubs with great sunset views, a cedar sauna, a workout area, ski lockers, coin laundry and vending. Heated underground parking with EV charging and bike storage.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental management company here on the mountain, so I can tell you how these condos actually rent, not just how they look.
+  faq:
+    - q: Where is Rimfire at Snowshoe?
+      a: Right in Snowshoe Village, with the Village's shops and restaurants just outside the door.
+    - q: What size are the condos at Rimfire?
+      a: Studios, one-bedroom and two-bedroom condos.
+    - q: What's in the Rimfire building?
+      a: A Starbucks, Foxfire Grille and retail shops are all in the building.
+    - q: What amenities does Rimfire have?
+      a: West-facing hot tubs with great views, a cedar sauna, a workout area, ski lockers, coin laundry and vending.
+    - q: Does Rimfire have parking?
+      a: Yes, heated underground parking, with EV charging stations and bike storage.
+  tags: [Rimfire Snowshoe, Rimfire Lodge Snowshoe, Snowshoe WV condos, Snowshoe Village condos, Snowshoe Mountain real estate, Snowshoe condos for sale, Starbucks Snowshoe, Foxfire Grille, West Virginia ski condo, Snowshoe Premier Realty]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SnowshoeVillage]
+  category: 19   # Travel & Events
+  thumbnail_text: "Rimfire"
+  thumbnail_sub: "In Snowshoe Village · Snowshoe, WV"
+title_card:
+  line1: Rimfire
+  line2: In Snowshoe Village · Snowshoe, WV
+  seconds: 6
+endcard_photo: rimfire-village-blue-hour-aerial.jpg
+# Quick-cut opener before the voice starts (about 1 second each)
+hook:
+  shots:
+    - {photo: rimfire-village-aerial-dusk.jpg, text: "Right in\nthe Village.", seconds: 1.1}
+    - {photo: rimfire-winter-sunset-hot-tubs.jpg, text: "Sunset\nhot tubs.", seconds: 1.1}
+    - {photo: rimfire-parking-garage-entrance.jpg, text: "Heated\nparking.", seconds: 1.1}
+# Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
+sections:
+  - chapter: "Right in Snowshoe Village"
+    text: >-
+      If you want to be in the heart of Snowshoe, Rimfire is it. This building sits right in Snowshoe
+      Village, so the shops, the restaurants and the slopes are all just outside your door.
+    photos:
+      - rimfire-village-and-lake-aerial.jpg
+      - {file: rimfire-winter-courtyard-entrance.jpg, cue: right in Snowshoe, label: In Snowshoe Village}
+      - {file: rimfire-village-courtyard-overhead.jpg, cue: the shops}
+      - {file: rimfire-winter-family-arrival.jpg, cue: outside your door}
+  - chapter: "Starbucks, Foxfire Grille & shops"
+    text: >-
+      And some of the best of it is inside the building. There's a Starbucks on site for your morning
+      coffee, Foxfire Grille for dinner, and retail shops right in the building.
+    photos:
+      - rimfire-lodge-exterior-main-entrance.jpg
+      - {file: rimfire-starbucks.jpg, cue: Starbucks, label: Starbucks on site}
+      - {file: /Foxfire/EDITED/foxfire-grille-main-dining-room.jpg, cue: Foxfire Grille, label: Foxfire Grille in the building}
+      - {file: /Snowshoe/EDITED/snowshoe-village-shop-mugs-and-fireplace.jpg, cue: retail shops}
+  - chapter: "Inside the condos"
+    text: >-
+      The condos are studios, one-bedroom and two-bedroom units, a great fit for couples and small
+      families who want to be in the middle of everything.
+    photos:
+      - "Warm kitchen island with coffee and charcuterie.jpg"
+      - {file: 12.jpg, cue: studios, label: "Studios, 1BR & 2BR"}
+      - {file: 22.jpg, cue: two-bedroom}
+      - {file: 26.jpg, cue: couples}
+      - {file: "Elegant Four-Setting Table with Candle Centerpiece-2.jpg", cue: middle of everything}
+  - chapter: "Hot tubs, sauna & amenities"
+    text: >-
+      After a day on the slopes, head to the west-facing hot tubs and watch the sun set over the
+      mountains. There's also a cedar sauna, a workout area, ski lockers, coin laundry and vending
+      right on site.
+    photos:
+      - rimfire-sunset-patio-seating.jpg
+      - {file: rimfire-winter-sunset-hot-tubs.jpg, cue: west-facing, label: West-facing hot tubs}
+      - {file: rimfire-sunset-hot-tub-terrace.jpg, cue: sun set}
+      - {file: rimfire-cedar-sauna.jpg, cue: cedar sauna, label: Cedar sauna}
+      - {file: rimfire-fitness-room-treadmill.jpg, cue: workout area}
+      - {file: rimfire-ski-locker-corridor.jpg, cue: ski lockers, label: Ski lockers}
+      - {file: rimfire-laundry-room-ice-machine.jpg, cue: coin laundry}
+      - {file: rimfire-vending-area.jpg, cue: vending}
+  - chapter: "Heated underground parking"
+    text: >-
+      And here's a big one in winter. Rimfire has heated, underground parking, with EV charging
+      stations and bike storage. No scraping ice off your windshield. Park once, and everything you
+      need is right here.
+    photos:
+      - rimfire-roadside-garage-aerial.jpg
+      - {file: rimfire-parking-garage-entrance.jpg, cue: heated, label: Heated underground parking}
+      - {file: rimfire-garage-ev-charging-stations.jpg, cue: EV charging, label: EV charging}
+      - {file: rimfire-garage-bicycle-storage.jpg, cue: bike storage}
+      - {file: rimfire-winter-roadside-exterior.jpg, cue: Park once}
+  - chapter: "Buying & renting at Rimfire"
+    text: >-
+      In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
+      rental management company that operates in most of the buildings across the resort, so I can
+      tell you how these condos actually perform. To see what's for sale at Rimfire, check the link
+      below. I'm Chris, broker with Snowshoe Premier Realty. Questions? Call me at 301-501-7231.
+    photos:
+      - rimfire-lobby-lounge-window-view.jpg
+      - {file: "Cozy mountain coffee station.jpg", cue: Mountaintop Condos, label: Mountaintop Condos rentals}
+      - {file: "Folded guest towels on a blue quilt.jpg", cue: across the resort}
+      - {file: rimfire-twilight-aerial-exterior.jpg, cue: actually perform}
+      - {file: rimfire-village-and-lift-aerial.jpg, cue: for sale}
+      - {file: rimfire-facade-balconies-close-aerial.jpg, cue: Questions}
