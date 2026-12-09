@@ -1,0 +1,26 @@
+# Background music library. Free Pixabay tracks, instrumental, checked NOT Content ID registered
+# and NOT AI-generated (2026-12-09). Run the "getmusic" job to download them to the server.
+# A building picks one with `music: <name>` in its YAML; otherwise the builder rotates by building.
+tracks:
+  - name: country-boy-with-his-banjo      # already on the server (Abydos_Music)
+    mood: upbeat banjo
+  - name: acoustic-guitar-warm
+    by: MiroMaxMusic
+    mood: warm, relaxed acoustic guitar
+    url: https://cdn.pixabay.com/download/audio/2026/12/03/audio_5347c5e0e6.mp3
+  - name: inspiring-piano-cinematic
+    by: Kulakovka
+    mood: hopeful cinematic piano
+    url: https://cdn.pixabay.com/download/audio/2026/10/04/audio_7a2fb1cbc8.mp3
+  - name: travel-vlog-orchestral
+    by: MondaMusic
+    mood: energetic, epic
+    url: https://cdn.pixabay.com/download/audio/2026/08/20/audio_fa521a0046.mp3
+  - name: fried-taters-bluegrass
+    by: Caffeine_Creek_Band
+    mood: laid-back bluegrass
+    url: https://cdn.pixabay.com/download/audio/2022/02/10/audio_58e750058d.mp3
+  - name: banjo-romp
+    by: Caffeine_Creek_Band
+    mood: fast, cheerful banjo
+    url: https://cdn.pixabay.com/download/audio/2022/04/16/audio_89496d5892.mp3

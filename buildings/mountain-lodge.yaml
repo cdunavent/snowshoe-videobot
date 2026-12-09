@@ -1,6 +1,7 @@
 name: Mountain Lodge
 imagekit_folder: /Mountain-Lodge/EDITED
 voice: Chris 1
+music: country-boy-with-his-banjo
 # Approved take (ElevenLabs history id). Leave blank to generate a new take.
 history_item_id:
 youtube:

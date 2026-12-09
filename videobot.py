@@ -512,7 +512,8 @@ def build(slug, upload):
         args += ['-loop', '1', '-t', f'{total:.3f}', '-i', png]
     ai = n + len(overlays)
     args += ['-i', audio]
-    music = sorted((ROOT / 'assets' / 'music').glob('*.mp3'))
+    music = [pick_music(cfg, slug)]
+    music = [m for m in music if m]
     whoosh = ROOT / 'assets' / 'whoosh.wav'
     make_whoosh(whoosh)
     args += ['-i', whoosh]
@@ -1048,6 +1049,40 @@ def make_banners():
         ik_upload(out, '/Videos/drafts/banner')
 
 
+def pick_music(cfg, slug):
+    """The building's chosen track (music: <name>), else a steady rotation by building."""
+    lib = sorted((ROOT / 'assets' / 'music').glob('*.mp3'))
+    if not lib:
+        return None
+    want = cfg.get('music')
+    if want:
+        m = [f for f in lib if want in f.stem]
+        if m:
+            print('music:', m[0].stem, flush=True)
+            return m[0]
+        print('WARNING: music not found:', want, flush=True)
+    pick = lib[sum(map(ord, slug)) % len(lib)]
+    print('music:', pick.stem, flush=True)
+    return pick
+
+
+def get_music():
+    lib = yaml.safe_load((ROOT / 'music.yaml').read_text())['tracks']
+    d = ROOT / 'assets' / 'music'
+    d.mkdir(parents=True, exist_ok=True)
+    for t in lib:
+        f = d / f"{t['name']}.mp3"
+        if f.exists() or not t.get('url'):
+            print('have', f.name)
+            continue
+        r = requests.get(t['url'], timeout=300, headers={'User-Agent': 'Mozilla/5.0'})
+        if r.ok and len(r.content) > 100000:
+            f.write_bytes(r.content)
+            print('got', f.name, len(r.content) // 1024, 'KB', round(probe_dur(f)), 's')
+        else:
+            print('FAILED', t['name'], r.status_code)
+
+
 def check():
     ok = True
     for k in ('ELEVENLABS_API_KEY', 'IMAGEKIT_PRIVATE_KEY'):
@@ -1062,7 +1097,7 @@ def check():
 if __name__ == '__main__':
     load_env()
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2', 'setthumb', 'retake', 'list'])
+    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2', 'setthumb', 'retake', 'list', 'getmusic'])
     ap.add_argument('slug', nargs='?')
     ap.add_argument('--upload', action='store_true')
     ap.add_argument('--force', action='store_true', help='upload: upload again even if already posted')
@@ -1075,6 +1110,8 @@ if __name__ == '__main__':
         yt_auth_desktop()
     elif a.cmd == 'yt-auth':
         yt_auth()
+    elif a.cmd == 'getmusic':
+        get_music()
     elif a.cmd == 'list':
         # list ImageKit folders/files; slug = comma-separated folder paths ('/' = top level)
         for folder in (a.slug or '/').split(','):

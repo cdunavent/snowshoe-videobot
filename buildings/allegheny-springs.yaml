@@ -1,6 +1,7 @@
 name: Allegheny Springs
 imagekit_folder: /Allegheny-Springs/EDITED
 voice: Chris 1
+music: acoustic-guitar-warm
 # Approved take (ElevenLabs history id). Leave blank to generate a new take.
 history_item_id:
 youtube:
