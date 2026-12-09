@@ -1098,6 +1098,30 @@ def get_music():
             print('FAILED', t['name'], r.status_code)
 
 
+def contact_sheet(folder):
+    """One labeled grid of every photo in an ImageKit folder, for picking shots quickly."""
+    files = sorted(ik_list(folder), key=lambda f: f['name'])
+    cols, tw, th = 6, 320, 213
+    rows = (len(files) + cols - 1) // cols
+    sheet = Image.new('RGB', (cols * tw, rows * (th + 26)), (25, 25, 25))
+    d = ImageDraw.Draw(sheet)
+    for i, f in enumerate(files):
+        try:
+            r = requests.get(f['url'] + '?tr=w-320,h-213,c-at_max', timeout=60)
+            im = Image.open(__import__('io').BytesIO(r.content)).convert('RGB')
+            im = cover(im, tw, th)
+        except Exception:
+            im = Image.new('RGB', (tw, th), (60, 0, 0))
+        x, y = (i % cols) * tw, (i // cols) * (th + 26)
+        sheet.paste(im, (x, y))
+        name = re.sub(r'^[a-z]+-[a-z]+-', '', f['name'].rsplit('.', 1)[0])[:30]
+        d.text((x + 4, y + th + 4), f'{i + 1}. {name}', font=font(15, 'SemiBold'), fill=(255, 255, 255))
+    out = ROOT / 'out' / 'contact-sheet.jpg'
+    out.parent.mkdir(exist_ok=True)
+    sheet.save(out, quality=80)
+    print('CONTACT', ik_upload(out, '/Videos/drafts').split('?')[0])
+
+
 def check():
     ok = True
     for k in ('ELEVENLABS_API_KEY', 'IMAGEKIT_PRIVATE_KEY'):
@@ -1112,7 +1136,7 @@ def check():
 if __name__ == '__main__':
     load_env()
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2', 'setthumb', 'retake', 'list', 'getmusic'])
+    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2', 'setthumb', 'retake', 'list', 'getmusic', 'contact'])
     ap.add_argument('slug', nargs='?')
     ap.add_argument('--upload', action='store_true')
     ap.add_argument('--force', action='store_true', help='upload: upload again even if already posted')
@@ -1125,6 +1149,8 @@ if __name__ == '__main__':
         yt_auth_desktop()
     elif a.cmd == 'yt-auth':
         yt_auth()
+    elif a.cmd == 'contact':
+        contact_sheet(a.slug)
     elif a.cmd == 'getmusic':
         get_music()
     elif a.cmd == 'list':
