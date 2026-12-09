@@ -1162,6 +1162,29 @@ def contact_sheet(folder):
     print('CONTACT', ik_upload(out, '/Videos/drafts').split('?')[0])
 
 
+def webshot(url, folder, name):
+    """Screenshot a web page (1920x1080) with headless Chromium and save it to ImageKit."""
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        subprocess.run([sys.executable, '-m', 'pip', '-q', 'install', 'playwright'], check=True)
+        from playwright.sync_api import sync_playwright
+    subprocess.run([sys.executable, '-m', 'playwright', 'install', '--with-deps', 'chromium'], check=True,
+                   stdout=subprocess.DEVNULL)
+    out = ROOT / 'out' / name
+    out.parent.mkdir(exist_ok=True)
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        pg = b.new_page(viewport={'width': 1920, 'height': 1080})
+        pg.goto(url, wait_until='networkidle', timeout=90000)
+        pg.wait_for_timeout(4000)
+        png = out.with_suffix('.png')
+        pg.screenshot(path=str(png))
+        b.close()
+    Image.open(png).convert('RGB').save(out, quality=92)
+    print('WEBSHOT', ik_upload(out, folder).split('?')[0])
+
+
 def check():
     ok = True
     for k in ('ELEVENLABS_API_KEY', 'IMAGEKIT_PRIVATE_KEY'):
@@ -1176,7 +1199,7 @@ def check():
 if __name__ == '__main__':
     load_env()
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2', 'setthumb', 'retake', 'list', 'getmusic', 'contact', 'ytdelete', 'mls'])
+    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2', 'setthumb', 'retake', 'list', 'getmusic', 'contact', 'ytdelete', 'mls', 'webshot'])
     ap.add_argument('slug', nargs='?')
     ap.add_argument('--upload', action='store_true')
     ap.add_argument('--force', action='store_true', help='upload: upload again even if already posted')
@@ -1195,6 +1218,9 @@ if __name__ == '__main__':
         build(a.slug, True, mls=True)
     elif a.cmd == 'ytdelete':
         yt_delete(a.slug, a.old)
+    elif a.cmd == 'webshot':
+        # slug = url ; --old = ImageKit folder ; --new = file name
+        webshot(a.slug, a.old or '/Snowshoe/EDITED', a.new or 'website.jpg')
     elif a.cmd == 'contact':
         contact_sheet(a.slug)
     elif a.cmd == 'getmusic':

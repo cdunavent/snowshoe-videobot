@@ -1,0 +1,1 @@
+args: [webshot, "https://www.mountaintopcondos.com/", --old, /Snowshoe/EDITED, --new, mountaintop-condos-website.jpg]

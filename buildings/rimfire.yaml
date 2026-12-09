@@ -102,7 +102,7 @@ sections:
       below. I'm Chris, broker with Snowshoe Premier Realty. Questions? Call me at 301-501-7231.
     photos:
       - rimfire-lobby-lounge-window-view.jpg
-      - {file: "Cozy mountain coffee station.jpg", cue: Mountaintop Condos, label: Mountaintop Condos rentals}
+      - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
       - {file: "Folded guest towels on a blue quilt.jpg", cue: across the resort}
       - {file: rimfire-twilight-aerial-exterior.jpg, cue: actually perform}
       - {file: rimfire-village-and-lift-aerial.jpg, cue: for sale}
