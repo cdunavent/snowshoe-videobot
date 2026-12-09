@@ -464,7 +464,7 @@ def build(slug, upload):
         for p, t in zip(s['photos'], photo_starts(s['photos'], st, en, words, rng, warn)):
             starts.append((pname(p), t + lead))
             if isinstance(p, dict) and p.get('label'):
-                labels.append((p['label'], t + lead + 0.35))
+                labels.append((p['label'], t + lead + 0.35, len(starts) - 1))
     starts[0] = (starts[0][0], hook_len)
     ends = [t for _, t in starts[1:]] + [lead + adur + 0.8]
     plan = [[p, e - t, 'kb'] for (p, t), e in zip(starts, ends)]
@@ -498,10 +498,11 @@ def build(slug, upload):
     tin = lead + 0.2
     tout = tin + cfg['title_card'].get('seconds', 6)
     overlays.append((title, tin, tout, False))
-    for k, (lab, t) in enumerate(labels):
+    for k, (lab, t, pi) in enumerate(labels):
         png = work / f'label{k}.png'
         make_pill(lab.upper(), png)
-        overlays.append((png, t, t + 2.8, 270 if t < tout + 0.3 else 110))  # sit below the title card
+        end = min(t + 2.8, ends[pi] + TD / 2)  # never linger onto the next photo
+        overlays.append((png, t, end, 270 if t < tout + 0.3 else 110))  # sit below the title card
 
     total = sum(d for _, d, _ in clips)
     args = ['ffmpeg', '-y', '-v', 'error']
