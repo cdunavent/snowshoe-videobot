@@ -82,14 +82,16 @@ sections:
       Units range from hotel-style rooms and studios up to one-, two-, and three-bedroom condos, so
       there's a fit for almost any group.
     photos:
-      # TODO: interiors Chris is uploading
-      - allegheny-springs-timber-lounge-leather-sofas.jpg
+      - 5.jpg
+      - {file: 8.jpg, cue: "one-, two-"}
+      - {file: 28.jpg, cue: fit for almost, label: Studios to 3 bedrooms}
   - chapter: "Why renters love it"
     text: >-
       For renters, the central location is unbeatable. Once you arrive, everything Snowshoe offers is
       a short walk away.
     photos:
-      - allegheny-springs-snowy-village-walkway.jpg
+      - {file: 29.jpg, label: Village views}
+      - {file: allegheny-springs-snowy-village-walkway.jpg, cue: Once you arrive}
       - {file: allegheny-springs-winter-village-aerial.jpg, cue: short walk}
   - chapter: "Buying & renting at Allegheny Springs"
     text: >-
