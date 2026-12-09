@@ -48,7 +48,7 @@ sections:
     photos:
       - "Highland House_s finished charcoal roof.png"
       - {file: highland-house-slopeside-entrance.jpg, cue: ski-in, label: Ski-in / ski-out}
-      - {file: "Highland House's charcoal shingle roof.png", cue: Skidder slope, label: Steps to Skidder & Ballhooter}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-village-ski-slope-overlook.jpg, cue: Skidder slope, label: Right beside the Skidder slope}
       - {file: highland-house-village-plaza-aerial.jpg, cue: Shops, label: In Snowshoe Village}
       - {file: /Sunset-Cantina/EDITED/sunset-cantina-snowy-storefront-and-skis.jpg, cue: Sunset Cantina, label: Sunset Cantina inside}
       - {file: /Junction/EDITED/the-junction-ale-house-hanging-sign.jpg, cue: The Junction}
