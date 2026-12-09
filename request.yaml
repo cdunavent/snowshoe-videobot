@@ -1,4 +1,4 @@
 # The server checks this file every minute. To run a job, change args and bump id.
 # args are passed to: videobot.py <args>   (allowed: build, patch, check, upload, thumb)
-id: rimfire-3
-args: [list, "/Foxfire/EDITED,/Snowshoe/EDITED|coffee,/Snowshoe/EDITED|cafe,/Snowshoe/EDITED|hot-tub"]
+id: -2
+args: [build, expedition-station, --upload]

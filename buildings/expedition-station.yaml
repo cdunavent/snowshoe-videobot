@@ -1,0 +1,107 @@
+name: Expedition Station
+imagekit_folder: /Expedition-Station/EDITED
+voice: Chris 1
+music: banjo-romp
+# Approved take (ElevenLabs history id). Leave blank to generate a new take.
+history_item_id:
+youtube:
+  title: "Expedition Station Snowshoe WV Condo Tour | In the Village, on the Beginner Slope"
+  # Community page on snowshoemtnhomes.com (links to the FlexMLS listings). Required before upload.
+  community_url: https://www.snowshoemtnhomes.com/expedition-station/
+  description: |
+    A quick tour of Expedition Station at Snowshoe Mountain, WV: studio, one-bedroom and two-bedroom condos right in Snowshoe Village, on the beginner slope next to the ski school. An on-site rental shop, ski lockers and a workout area, right next to the brand-new Shavers Center.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental management company here on the mountain, so I can tell you how these condos actually rent, not just how they look.
+  faq:
+    - q: Where is Expedition Station at Snowshoe?
+      a: Right in Snowshoe Village, on the beginner slope next to the ski school, and next to the new Shavers Center.
+    - q: What size are the condos at Expedition Station?
+      a: Studios, one-bedroom and two-bedroom condos.
+    - q: Is there a ski rental shop at Expedition Station?
+      a: Yes, there's a rental shop on site, plus ski lockers.
+    - q: What amenities does Expedition Station have?
+      a: An on-site rental shop, ski lockers and a workout area.
+    - q: Is Expedition Station good for families and beginners?
+      a: Yes. It sits on the beginner slope, right next to the ski school.
+  tags: [Expedition Station Snowshoe, Snowshoe WV condos, Snowshoe Village condos, Snowshoe Mountain real estate, Snowshoe condos for sale, Snowshoe ski school, Shavers Center Snowshoe, West Virginia ski condo, Snowshoe Premier Realty, vacation rental investment]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SnowshoeVillage]
+  category: 19   # Travel & Events
+  thumbnail_text: "Expedition\nStation"
+  thumbnail_sub: "In Snowshoe Village · Snowshoe, WV"
+title_card:
+  line1: Expedition Station
+  line2: In Snowshoe Village · Snowshoe, WV
+  seconds: 6
+endcard_photo: expedition-station-winter-building-aerial.jpg
+# Quick-cut opener before the voice starts (about 1 second each)
+hook:
+  shots:
+    - {photo: expedition-station-village-aerial.jpg, text: "Right in\nthe Village.", seconds: 1.1}
+    - {photo: expedition-station-slope-conveyor-view.jpg, text: "On the\nbeginner slope.", seconds: 1.1}
+    - {photo: expedition-station-ski-rental-counter.jpg, text: "Rentals\non site.", seconds: 1.1}
+# Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
+sections:
+  - chapter: "Right in Snowshoe Village"
+    text: >-
+      Want to stay right in the middle of everything? Expedition Station sits right in Snowshoe
+      Village, so restaurants, shops, and après-ski are just steps from your door.
+    photos:
+      - expedition-station-winter-building-aerial.jpg
+      - {file: expedition-station-village-entrance-wide.jpg, cue: right in Snowshoe Village, label: In Snowshoe Village}
+      - {file: 8.jpg, cue: restaurants}
+  - chapter: "Beginner slope & ski school"
+    text: >-
+      It's also right on the beginner slope, next to the ski school, which makes it one of the best
+      buildings on the mountain for families and first-time skiers. Drop the kids off at lessons, and
+      you're on the snow in minutes.
+    photos:
+      - {file: expedition-station-winter-slopeside-end.jpg, label: On the beginner slope}
+      - {file: /Snowshoe/EDITED/snowshoe-ski-school-gathering-with-colored-flags.jpg, cue: ski school, label: Next to the ski school}
+      - {file: /Snowshoe/EDITED/snowshoe-beginner-area-covered-conveyor-winter.jpg, cue: families}
+      - {file: expedition-station-slope-conveyor-view.jpg, cue: Drop the kids}
+  - chapter: "Rental shop & ski lockers"
+    text: >-
+      Skiers love the convenience. There's a rental shop right in the building, plus ski lockers, so
+      you never have to haul your gear through the Village.
+    photos:
+      - expedition-station-winter-rentals-walkway.jpg
+      - {file: expedition-station-ski-rental-counter-v2.jpg, cue: rental shop, label: Rental shop on site}
+      - {file: expedition-station-ski-lockers-entrance.jpg, cue: ski lockers, label: Ski lockers}
+      - {file: expedition-station-ski-locker-room-wide.jpg, cue: haul your gear}
+  - chapter: "Inside the condos"
+    text: >-
+      Inside, you'll find studios, one-bedroom, and two-bedroom condos, a great fit for couples and
+      small families who want to be right where the action is.
+    photos:
+      - {file: 4.jpg, cue: studios, label: Studios, 1 & 2 bedrooms}
+      - Warm lamps, tidy pillows, styled trunk table.jpg
+      - 5.jpg
+      - 2.jpg
+      - {file: 11.jpg, cue: right where the action}
+  - chapter: "Workout area"
+    text: >-
+      The building also has a workout area, so you can squeeze in a session before first chair.
+    photos:
+      - {file: expedition-station-fitness-room-window-view.jpg, label: Workout area}
+      - {file: expedition-station-fitness-room-treadmills.jpg, cue: before first chair}
+  - chapter: "Next to the new Shavers Center"
+    text: >-
+      And Expedition Station sits right next to the brand-new Shavers Center, one of the newest
+      additions to the Village.
+    photos:
+      - {file: /Snowshoe/EDITED/snowshoe-shavers-center-village-paver-walkway.jpg, label: Next to the new Shavers Center}
+      - {file: expedition-station-winter-chairlift.jpg, cue: newest additions}
+  - chapter: "Buying & renting at Expedition Station"
+    text: >-
+      In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
+      rental management company that operates in most of the buildings across the resort, so I can
+      tell you how these condos actually perform. To see what's for sale at Expedition Station, check
+      the link below. I'm Chris, broker with Snowshoe Premier Realty. Questions? Call me at
+      301-501-7231.
+    photos:
+      - expedition-station-elevator-lobby.jpg
+      - {file: 6.jpg, cue: vacation rental}
+      - {file: 9.jpg, cue: across the resort}
+      - {file: expedition-station-winter-slopes-aerial.jpg, cue: actually perform}
+      - {file: expedition-station-summer-village-exterior.jpg, cue: for sale}
+      - {file: expedition-station-entrance-canopy.jpg, cue: broker with}
