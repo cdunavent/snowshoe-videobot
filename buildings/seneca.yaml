@@ -1,0 +1,108 @@
+name: Seneca
+imagekit_folder: /Seneca/EDITED
+voice: Chris 1
+music: travel-vlog-orchestral
+# Approved take (ElevenLabs history id). Leave blank to generate a new take.
+history_item_id:
+youtube:
+  title: "Seneca Snowshoe WV Condo Tour | In the Village, Hot Tub with Sunset Views"
+  # Community page on snowshoemtnhomes.com (links to the FlexMLS listings). Required before upload.
+  community_url: https://www.snowshoemtnhomes.com/seneca/
+  description: |
+    A quick tour of Seneca at Snowshoe Mountain, WV: condos from studios up to four bedrooms in the heart of Snowshoe Village. An outdoor hot tub with sunset views and an outdoor fireplace, a hearth room, sauna, ski and snowboard lockers, a workout area, underground parking, and the free resort shuttle stop next door.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental management company here on the mountain, so I can tell you how these condos actually rent, not just how they look.
+  faq:
+    - q: Where is Seneca at Snowshoe?
+      a: In Snowshoe Village, next to a free resort shuttle stop.
+    - q: What size are the condos at Seneca?
+      a: From studios up to four-bedroom condos.
+    - q: Does Seneca have a hot tub?
+      a: Yes, an outdoor hot tub with sunset views.
+    - q: Does Seneca have parking?
+      a: Yes, underground parking.
+    - q: What amenities does Seneca have?
+      a: An outdoor hot tub with sunset views, an outdoor fireplace, a hearth room, a sauna, ski and snowboard lockers, a workout area and underground parking.
+  tags: [Seneca Snowshoe, Snowshoe WV condos, Snowshoe Village condos, Snowshoe Mountain real estate, Snowshoe condos for sale, Snowshoe hot tub condo, Snowshoe skiing and snowboarding, West Virginia ski condo, Snowshoe Premier Realty, vacation rental investment]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SnowshoeVillage]
+  category: 19   # Travel & Events
+  thumbnail_text: "Seneca"
+  thumbnail_sub: "In Snowshoe Village · Snowshoe, WV"
+title_card:
+  line1: Seneca
+  line2: In Snowshoe Village · Snowshoe, WV
+  seconds: 6
+endcard_photo: seneca-aerial-mountain-sunset.jpg
+# Quick-cut opener before the voice starts (about 1 second each)
+hook:
+  shots:
+    - {photo: seneca-winter-village-aerial.jpg, text: "In the\nVillage.", seconds: 1.1}
+    - {photo: seneca-courtyard-hot-tub-overlook.jpg, text: "Sunset\nhot tub.", seconds: 1.1}
+    - {photo: seneca-underground-parking-garage.jpg, text: "Underground\nparking.", seconds: 1.1}
+# Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
+sections:
+  - chapter: "In the heart of Snowshoe Village"
+    text: >-
+      Looking for a home base in the heart of Snowshoe Village? Seneca puts restaurants, shops, and
+      après-ski just steps from your front door.
+    photos:
+      - seneca-front-exterior-aerial.jpg
+      - {file: seneca-lodge-main-entrance.jpg, cue: Seneca puts, label: In Snowshoe Village}
+      - {file: seneca-aerial-village-daytime.jpg, cue: restaurants}
+      - {file: seneca-lodge-winter-exterior.jpg, cue: après-ski}
+  - chapter: "Outdoor hot tub with sunset views"
+    text: >-
+      The highlight is the outdoor hot tub, set in a courtyard with sunset views over the mountains.
+      Add an outdoor fireplace, and after a long day of skiing or riding, it's hard to beat.
+    photos:
+      - {file: seneca-courtyard-hot-tub-overlook.jpg, label: Outdoor hot tub}
+      - {file: seneca-aerial-mountain-sunset.jpg, cue: sunset views, label: Sunset views}
+      - {file: seneca-courtyard-hot-tub-fireplace.jpg, cue: outdoor fireplace, label: Outdoor fireplace}
+      - {file: seneca-hot-tub-stone-surround.jpg, cue: after a long day}
+  - chapter: "Hearth room, sauna & lockers"
+    text: >-
+      Inside, the hearth room is a cozy place to warm up by the fire, the sauna takes care of tired
+      legs, and the locker room gives you a spot to stash your skis and boards.
+    photos:
+      - {file: seneca-hearthroom-lounge-seating.jpg, label: Hearth room}
+      - {file: seneca-hearthroom-tv-and-sofas.jpg, cue: warm up}
+      - {file: seneca-sauna-red-heater.jpg, cue: the sauna, label: Sauna}
+      - {file: seneca-ski-locker-room.jpg, cue: locker room, label: Ski & board lockers}
+  - chapter: "Underground parking & free shuttle"
+    text: >-
+      Seneca also has underground parking, so your car stays out of the snow all weekend. And the free
+      resort shuttle stops next door, making the whole mountain easy to reach.
+    photos:
+      - {file: seneca-garage-entrance-building-exterior.jpg, label: Underground parking}
+      - {file: seneca-underground-parking-garage.jpg, cue: stays out of the snow}
+      - {file: /Snowshoe/EDITED/snowshoe-village-entrance-shuttle-stop.jpg, cue: free resort shuttle, label: Free shuttle stop next door}
+      - {file: seneca-summer-mountain-village-view.jpg, cue: whole mountain}
+  - chapter: "Studios to four bedrooms"
+    text: >-
+      Units range from studios all the way up to four-bedroom condos, so there's a fit for couples,
+      families, and bigger groups.
+    photos:
+      - {file: seneca-studio-bedroom-kitchenette.jpg, cue: studios, label: Studios to 4 bedrooms}
+      - {file: seneca-living-room-fireplace.jpg, cue: four-bedroom}
+      - {file: seneca-living-room-courtyard-balcony.jpg, cue: couples}
+      - {file: seneca-bathroom-wood-vanity.jpg, cue: bigger groups}
+  - chapter: "Workout area"
+    text: >-
+      Want to stay loose for the slopes? There's a workout area on site, too.
+    photos:
+      - {file: seneca-fitness-room-cardio-equipment.jpg, label: Workout area}
+      - {file: seneca-fitness-room-and-shower.jpg, cue: on site}
+  - chapter: "Buying & renting at Seneca"
+    text: >-
+      In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
+      rental management company that operates in most of the buildings across the resort, so I can
+      tell you how these condos actually perform. To see what's for sale at Seneca, check the link
+      below. I'm Chris, broker with Snowshoe Premier Realty. Questions? Call me at 301-501-7231.
+    photos:
+      - seneca-rooftop-courtyard-aerial.jpg
+      - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg, cue: across the resort}
+      - {file: seneca-living-room-balcony.jpg, cue: actually perform}
+      - {file: seneca-winter-village-aerial.jpg, cue: for sale}
+      - {file: seneca-lodge-entrance-stone-steps.jpg, cue: broker with}
+      - {file: seneca-autumn-mountain-aerial.jpg, cue: Call me}
