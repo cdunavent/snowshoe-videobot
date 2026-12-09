@@ -1,4 +1,4 @@
 # The server checks this file every minute. To run a job, change args and bump id.
 # args are passed to: videobot.py <args>   (allowed: build, patch, check, upload, thumb)
-id: expedition-4
-args: [contact, "/Shavers-Center/EDITED"]
+id: expedition-5
+args: [list, "/Shavers-Center,/Shavers-Center/EDITED,/Shavers-Center/RAW"]
