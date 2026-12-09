@@ -1140,6 +1140,7 @@ if __name__ == '__main__':
     ap.add_argument('slug', nargs='?')
     ap.add_argument('--upload', action='store_true')
     ap.add_argument('--force', action='store_true', help='upload: upload again even if already posted')
+    ap.add_argument('--refetch', action='store_true', help='build: re-download all photos (after replacing one in ImageKit)')
     ap.add_argument('--old', help='patch: sentence to replace (as spoken)')
     ap.add_argument('--new', default='', help='patch: replacement sentence (empty = cut)')
     a = ap.parse_args()
@@ -1190,4 +1191,7 @@ if __name__ == '__main__':
     elif a.cmd == 'patch':
         patch(a.slug, a.old, a.new)
     else:
+        if a.refetch:
+            shutil.rmtree(ROOT / 'work' / a.slug / 'photos', ignore_errors=True)
+            print('photos cleared; re-downloading', flush=True)
         build(a.slug, a.upload)
