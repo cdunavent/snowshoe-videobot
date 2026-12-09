@@ -38,6 +38,7 @@ Building videos: about 90 seconds of narration (about 1:50 with the opener and e
    - no AI label (YouTube exempts cloning your own voice)
    - Check the status report for `privacy: public`.
    - **Embed on the community page** (Sierra, in the browser): client6.sierrainteractivedev.com → Content → Content Pages → the building → Edit. Append to the end of the **top** content area (the one with the H1), so the video sits right above the listings: an `<h2><Building> Video Tour</h2>` plus a responsive 16:9 `youtube.com/embed/<id>` iframe with a descriptive `title`. Save, then check the live page.
+   - **Unbranded MLS copy:** `upload` also builds it automatically: no logo, no contact end card, and the closing (rental/contact) section is cut. Link: `https://ik.imagekit.io/SPR/Videos/mls/<slug>-mls.mp4?tr=orig`. To make one on its own: `args: [mls, <slug>]`. Mark any extra branded section with `branded: true` so it's cut too.
 7. **Later edits to a posted video's text:** `refresh` re-pushes the title, description and captions. `setthumb` redoes the thumbnail.
 
 ## Compliance (WV Real Estate Commission, 174CSR1 §17)

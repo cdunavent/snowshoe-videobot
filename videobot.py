@@ -186,7 +186,7 @@ def shadow_text(d, xy, text, f, fill, anchor='la'):
     d.text(xy, text, font=f, fill=fill, anchor=anchor)
 
 
-def make_title(cfg, out):
+def make_title(cfg, out, logo=True):
     """Transparent lower-third shown over the opening shots."""
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     band = Image.new('RGBA', (W, 260), (0, 0, 0, 0))
@@ -198,11 +198,22 @@ def make_title(cfg, out):
     d.rectangle([90, 70, 98, 190], fill=(255, 151, 31, 255))
     shadow_text(d, (125, 62), cfg['title_card']['line1'], font(78), (255, 255, 255, 255))
     shadow_text(d, (128, 155), cfg['title_card']['line2'].upper(), font(34, 'SemiBold'), (255, 151, 31, 255))
-    lg = logo_img()
+    lg = logo_img() if logo else None
     if lg:
         lg = lg.resize((300, round(300 * lg.height / lg.width)), Image.LANCZOS)
         im.alpha_composite(lg, (W - 300 - 80, 60))
     im.save(out)
+
+
+def make_endcard_mls(cfg, bg_path, out):
+    """Unbranded end card for MLS: just the building name over the blurred photo."""
+    bg = cover(Image.open(bg_path), W, H).filter(ImageFilter.GaussianBlur(6))
+    im = Image.alpha_composite(bg.convert('RGBA'), Image.new('RGBA', (W, H), (12, 18, 30, 150)))
+    d = ImageDraw.Draw(im)
+    shadow_text(d, (W // 2, 430), cfg['name'], font(110), (255, 255, 255, 255), 'ma')
+    d.rectangle([W // 2 - 70, 580, W // 2 + 70, 588], fill=ORANGE)
+    shadow_text(d, (W // 2, 620), 'SNOWSHOE, WEST VIRGINIA', font(44, 'SemiBold'), (255, 255, 255, 235), 'ma')
+    im.convert('RGB').save(out, quality=95)
 
 
 CONTACT = {
@@ -433,7 +444,9 @@ def make_whoosh(out):
              '-ar', '44100', '-ac', '2', out])
 
 
-def build(slug, upload):
+def build(slug, upload, mls=False):
+    """mls=True makes the unbranded MLS version: no logo, no contact end card, and the closing
+    section(s) (marked `branded: true`, default the last one) are cut from the voice."""
     cfg = yaml.safe_load((ROOT / 'buildings' / f'{slug}.yaml').read_text())
     work = ROOT / 'work' / slug
     work.mkdir(parents=True, exist_ok=True)
@@ -445,6 +458,17 @@ def build(slug, upload):
     get_audio(cfg, text, audio)
     words = get_alignment(text, audio, work / 'alignment.json')
     adur = probe_dur(audio)
+    if mls:
+        flagged = [i for i, x in enumerate(sections) if x.get('branded')]
+        k = min(flagged) if flagged else len(sections) - 1
+        cut = section_times(paras, words, adur)[k][0]
+        short = work / 'voice-mls.mp3'
+        run(['ffmpeg', '-y', '-v', 'error', '-i', audio, '-t', f'{cut + 0.25:.3f}',
+             '-af', f'afade=t=out:st={cut - 0.05:.3f}:d=0.3', '-b:a', '192k', short])
+        audio, sections, paras = short, sections[:k], paras[:k]
+        words = [w for w in words if w['start'] < cut]
+        adur = probe_dur(audio)
+        print(f'MLS version: cut at {cut:.1f}s (dropped {len(cfg["sections"]) - k} branded section)', flush=True)
 
     hook = cfg.get('hook') or {}
     hook_shots = hook.get('shots', [])
@@ -482,13 +506,13 @@ def build(slug, upload):
         render_clip(photos / pathlib.Path(p).name, d + TD, move, c)
         clips.append((c, d, kind))
     endcard = work / 'endcard.jpg'
-    make_endcard(cfg, photos / pathlib.Path(cfg['endcard_photo']).name, endcard)
+    (make_endcard_mls if mls else make_endcard)(cfg, photos / pathlib.Path(cfg['endcard_photo']).name, endcard)
     ec = work / 'clip_end.mp4'
     render_clip(endcard, OUTRO, 'in', ec)
     clips.append((ec, OUTRO, 'end'))
 
     title = work / 'title.png'
-    make_title(cfg, title)
+    make_title(cfg, title, logo=not mls)
     ass = work / 'captions.ass'
     make_ass(words, lead, ass)
     overlays = []  # (png, start, end, label y-position or False)
@@ -562,7 +586,7 @@ def build(slug, upload):
         mix.append('[mus]')
     f.append(''.join(mix) + f'amix=inputs={len(mix)}:duration=first:normalize=0,atrim=0:{total:.3f}[aout]')
 
-    out = ROOT / 'out' / f'{slug}.mp4'
+    out = ROOT / 'out' / (f'{slug}-mls.mp4' if mls else f'{slug}.mp4')
     out.parent.mkdir(exist_ok=True)
     args += ['-filter_complex', ';'.join(f), '-map', '[vout]', '-map', '[aout]', '-t', f'{total:.3f}',
              '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-r', FPS,
@@ -570,7 +594,10 @@ def build(slug, upload):
     run(args)
     print(f'DONE {out} ({probe_dur(out):.1f}s)', flush=True)
     if upload:
-        print('DRAFT URL', ik_upload(out, '/Videos/drafts'), flush=True)
+        if mls:
+            print('MLS URL', ik_upload(out, '/Videos/mls').split('?')[0] + '?tr=orig', flush=True)
+        else:
+            print('DRAFT URL', ik_upload(out, '/Videos/drafts'), flush=True)
 
 
 def patch(slug, old, new):
@@ -1149,10 +1176,11 @@ def check():
 if __name__ == '__main__':
     load_env()
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2', 'setthumb', 'retake', 'list', 'getmusic', 'contact', 'ytdelete'])
+    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2', 'setthumb', 'retake', 'list', 'getmusic', 'contact', 'ytdelete', 'mls'])
     ap.add_argument('slug', nargs='?')
     ap.add_argument('--upload', action='store_true')
     ap.add_argument('--force', action='store_true', help='upload: upload again even if already posted')
+    ap.add_argument('--mls', action='store_true', help='build: unbranded MLS version')
     ap.add_argument('--refetch', action='store_true', help='build: re-download all photos (after replacing one in ImageKit)')
     ap.add_argument('--old', help='patch: sentence to replace (as spoken)')
     ap.add_argument('--new', default='', help='patch: replacement sentence (empty = cut)')
@@ -1163,6 +1191,8 @@ if __name__ == '__main__':
         yt_auth_desktop()
     elif a.cmd == 'yt-auth':
         yt_auth()
+    elif a.cmd == 'mls':
+        build(a.slug, True, mls=True)
     elif a.cmd == 'ytdelete':
         yt_delete(a.slug, a.old)
     elif a.cmd == 'contact':
@@ -1200,6 +1230,7 @@ if __name__ == '__main__':
         yt_unlabel(a.slug)
     elif a.cmd == 'upload':
         yt_upload(a.slug, a.force)
+        build(a.slug, True, mls=True)  # unbranded copy for the MLS, from the same approved version
     elif a.cmd == 'thumb':
         cfg = yaml.safe_load((ROOT / 'buildings' / f'{a.slug}.yaml').read_text())
         t = ROOT / 'work' / a.slug / f'{a.slug}-thumbnail.jpg'
@@ -1211,4 +1242,4 @@ if __name__ == '__main__':
         if a.refetch:
             shutil.rmtree(ROOT / 'work' / a.slug / 'photos', ignore_errors=True)
             print('photos cleared; re-downloading', flush=True)
-        build(a.slug, a.upload)
+        build(a.slug, a.upload, a.mls)

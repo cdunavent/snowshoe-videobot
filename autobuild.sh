@@ -75,7 +75,7 @@ for JOB in "${JOBS[@]}"; do
   venv/bin/python - "$ARGS" > /tmp/vb-build.log 2>&1 <<'EOF'
 import json, os, sys
 args = json.loads(sys.argv[1])
-if not args or args[0] not in ('build', 'patch', 'check', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'setthumb', 'retake', 'list', 'getmusic', 'contact', 'ytdelete'):
+if not args or args[0] not in ('build', 'patch', 'check', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'setthumb', 'retake', 'list', 'getmusic', 'contact', 'ytdelete', 'mls'):
     sys.exit(f'refused: {args}')
 os.execv('venv/bin/python', ['venv/bin/python', 'videobot.py', *args])
 EOF
