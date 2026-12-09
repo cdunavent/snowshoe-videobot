@@ -698,6 +698,37 @@ def yt_auth():
             sys.exit(f"YouTube auth failed: {t}")
 
 
+def yt_auth_desktop():
+    """One-time sign-in with a 'Desktop app' OAuth client. Grants caption access too
+    (the TV/device sign-in can't). Put that client's ID/secret in YT_CLIENT_ID/YT_CLIENT_SECRET."""
+    import base64, hashlib, secrets, urllib.parse
+    cid = os.environ['YT_CLIENT_ID']
+    verifier = secrets.token_urlsafe(48)
+    challenge = base64.urlsafe_b64encode(hashlib.sha256(verifier.encode()).digest()).rstrip(b'=').decode()
+    redirect = 'http://localhost:8765/'
+    url = 'https://accounts.google.com/o/oauth2/v2/auth?' + urllib.parse.urlencode({
+        'client_id': cid, 'redirect_uri': redirect, 'response_type': 'code',
+        'scope': 'https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.force-ssl',
+        'access_type': 'offline', 'prompt': 'consent',
+        'code_challenge': challenge, 'code_challenge_method': 'S256'})
+    print(f"\n  1. Open this link in your browser:\n\n{url}\n\n"
+          "  2. Pick the Snowshoe Premier Realty channel and allow.\n"
+          "  3. Your browser will then show an error page (that's expected).\n"
+          "     Copy the whole address from the address bar and paste it here.\n", flush=True)
+    back = input('  Paste the address: ').strip()
+    code = urllib.parse.parse_qs(urllib.parse.urlparse(back).query).get('code', [back])[0]
+    t = requests.post(GOOG_TOKEN, timeout=60, data={
+        'client_id': cid, 'client_secret': os.environ['YT_CLIENT_SECRET'], 'code': code,
+        'code_verifier': verifier, 'grant_type': 'authorization_code', 'redirect_uri': redirect}).json()
+    if 'refresh_token' not in t:
+        sys.exit(f'YouTube auth failed: {t}')
+    YT_TOKEN_FILE.write_text(json.dumps({'refresh_token': t['refresh_token']}))
+    YT_TOKEN_FILE.chmod(0o600)
+    ch = requests.get(f'{YT}/channels', params={'part': 'snippet', 'mine': 'true'},
+                      headers={'Authorization': f"Bearer {t['access_token']}"}, timeout=60).json()
+    print('YOUTUBE CONNECTED (with captions):', ', '.join(i['snippet']['title'] for i in ch.get('items', [])))
+
+
 def yth():
     tok = json.loads(YT_TOKEN_FILE.read_text())
     r = requests.post(GOOG_TOKEN, timeout=60, data={
@@ -1015,7 +1046,7 @@ def check():
 if __name__ == '__main__':
     load_env()
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh'])
+    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2'])
     ap.add_argument('slug', nargs='?')
     ap.add_argument('--upload', action='store_true')
     ap.add_argument('--force', action='store_true', help='upload: upload again even if already posted')
@@ -1024,6 +1055,8 @@ if __name__ == '__main__':
     a = ap.parse_args()
     if a.cmd == 'check':
         check()
+    elif a.cmd == 'yt-auth2':
+        yt_auth_desktop()
     elif a.cmd == 'yt-auth':
         yt_auth()
     elif a.cmd == 'refresh':
