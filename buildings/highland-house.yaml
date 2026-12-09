@@ -79,7 +79,8 @@ sections:
       then step out the Village exit for dinner, all without moving the car.
     photos:
       - highland-house-winter-village-exterior.jpg
-      - {file: highland-house-ski-boot-dryers.jpg, cue: grab your skis}
+      - {file: highland-house-ski-lockers.jpg, cue: grab your skis}
+      - {file: highland-house-slopeside-entrance.jpg, cue: straight to the slopes}
       - {file: highland-house-village-entrance.jpg, cue: Village exit, label: Exit right into the Village}
       - {file: highland-house-village-courtyard-view.jpg, cue: dinner}
   - chapter: "Buying & renting at Highland House"
