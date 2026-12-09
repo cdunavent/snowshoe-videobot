@@ -1,0 +1,87 @@
+name: Highland House
+imagekit_folder: /Highland-House/EDITED
+voice: Chris 1
+music: fried-taters-bluegrass
+history_item_id:
+youtube:
+  title: "Highland House Snowshoe WV Condo Tour | Ski-In/Ski-Out in Snowshoe Village"
+  community_url: https://www.snowshoemtnhomes.com/highland-house/
+  description: |
+    A quick tour of Highland House at Snowshoe Mountain, WV: ski-in/ski-out condos beside the Skidder slope in the center of Snowshoe Village, steps from the Skidder and Ballhooter lifts. Air-conditioned units from junior studios to three bedrooms, a Hearth Room overlooking the slopes, an outdoor hot tub, sauna, fitness room, ski lockers, bike storage and elevator access.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty. I also own Mountaintop Condos, a vacation rental company here on the mountain, so I can tell you how these condos actually rent, not just how they look.
+  faq:
+    - q: Is Highland House ski-in/ski-out?
+      a: Yes. It sits beside the Skidder slope in the center of Snowshoe Village, steps from the Skidder and Ballhooter lifts.
+    - q: How many units are in Highland House?
+      a: 78 condos on five floors, from junior studios to spacious three-bedroom units.
+    - q: Do Highland House condos have air conditioning?
+      a: Yes, every unit is air-conditioned.
+    - q: What amenities does Highland House have?
+      a: A Hearth Room with a fireplace overlooking the slopes, an outdoor hot tub, sauna, fitness room, ski lockers, bike storage, shared laundry and elevator access.
+    - q: How close is Highland House to the Village?
+      a: It's in the center of Snowshoe Village, with an exit right into the Village, so shops and restaurants are steps away.
+  tags: [Highland House Snowshoe, Snowshoe WV condos, Snowshoe Village condos, Snowshoe Mountain real estate, ski in ski out condo West Virginia, Snowshoe condos for sale, Skidder slope, Ballhooter, Snowshoe Premier Realty, vacation rental investment]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiInSkiOut]
+  category: 19   # Travel & Events
+  thumbnail_photo: highland-house-village-sunset-aerial.jpg
+  thumbnail_text: "Highland\nHouse"
+  thumbnail_sub: "Ski-in / Ski-out · Snowshoe Village"
+title_card:
+  line1: Highland House
+  line2: In Snowshoe Village · Snowshoe, WV
+  seconds: 6
+endcard_photo: highland-house-village-sunset-aerial.jpg
+hook:
+  shots:
+    - {photo: highland-house-village-sunset-aerial.jpg, text: "Ski-in.\nSki-out.", seconds: 1.1}
+    - {photo: highland-house-outdoor-hot-tub.jpg, text: "Outdoor\nhot tub.", seconds: 1.1}
+    - {photo: highland-house-lobby-fireplace.jpg, text: "Hearth Room\nover the slopes.", seconds: 1.1}
+# Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
+sections:
+  - chapter: "Ski-in/ski-out in the Village"
+    text: >-
+      Want to ski right from the heart of the Village? Highland House is ski-in, ski-out, right beside
+      the Skidder slope in the center of Snowshoe Village, steps from both the Skidder and Ballhooter
+      lifts. Shops and restaurants are right outside the door.
+    photos:
+      - highland-house-aerial-rooftop-and-village.jpg
+      - {file: highland-house-slopeside-entrance.jpg, cue: ski-in, label: Ski-in / ski-out}
+      - {file: highland-house-aerial-slopeside-summer.jpg, cue: Skidder slope, label: Steps to Skidder & Ballhooter}
+      - {file: highland-house-village-plaza-aerial.jpg, cue: Shops, label: In Snowshoe Village}
+  - chapter: "Inside the condos"
+    text: >-
+      Units range from cozy junior studios to spacious three-bedroom condos, and every one is
+      air-conditioned, a real plus on summer weekends.
+    photos:
+      - highland-house-living-room-sofa.jpg
+      - {file: highland-house-living-dining.jpg, cue: spacious, label: Studios to 3 bedrooms}
+      - {file: highland-house-fireplace-kitchen.jpg, cue: air-conditioned, label: Every unit air-conditioned}
+  - chapter: "Hearth Room & amenities"
+    text: >-
+      The Hearth Room is a favorite, with its fireplace and views right over the slopes. You'll also
+      find an outdoor hot tub, a sauna, a fitness room, ski lockers, bike storage, and elevator access.
+    photos:
+      - {file: highland-house-lobby-fireplace.jpg, label: Hearth Room over the slopes}
+      - {file: highland-house-outdoor-hot-tub.jpg, cue: hot tub}
+      - {file: highland-house-sauna.jpg, cue: sauna}
+      - {file: highland-house-fitness-room.jpg, cue: fitness room}
+      - {file: highland-house-ski-lockers.jpg, cue: ski lockers}
+      - {file: highland-house-lobby-elevator-hall.jpg, cue: elevator}
+  - chapter: "Why renters love it"
+    text: >-
+      For renters, it's hard to beat: grab your skis from the locker and head straight to the slopes,
+      then step out the Village exit for dinner, all without moving the car.
+    photos:
+      - highland-house-winter-village-exterior.jpg
+      - {file: highland-house-ski-boot-dryers.jpg, cue: grab your skis}
+      - {file: highland-house-village-entrance.jpg, cue: Village exit, label: Exit right into the Village}
+      - {file: highland-house-village-courtyard-view.jpg, cue: dinner}
+  - chapter: "Buying & renting at Highland House"
+    text: >-
+      I also run a vacation rental company here, so I can tell you how these condos actually perform.
+      To see what's for sale at Highland House, check the link below. I'm Chris, broker with Snowshoe
+      Premier Realty. Questions? Call me at 301-501-7231.
+    photos:
+      - highland-house-hot-tub-terrace.jpg
+      - {file: highland-house-village-side-aerial.jpg, cue: for sale}
