@@ -55,8 +55,8 @@ sections:
       air-conditioned, a real plus on summer weekends.
     photos:
       - highland-house-living-room-sofa.jpg
-      - {file: highland-house-living-dining.jpg, cue: cozy junior}
-      - {file: highland-house-bedroom-blue-blanket.jpg, cue: spacious, label: Studios to 3 bedrooms}
+      - {file: highland-house-bedroom-blue-blanket.jpg, cue: cozy junior}
+      - {file: highland-house-living-dining.jpg, cue: spacious, label: Studios to 3 bedrooms}
       - {file: highland-house-fireplace-kitchen.jpg, cue: air-conditioned, label: Every unit air-conditioned}
   - chapter: "Hearth Room & amenities"
     text: >-
