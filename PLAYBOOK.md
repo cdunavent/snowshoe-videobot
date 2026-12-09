@@ -5,9 +5,9 @@ Building videos: about 90 seconds of narration (about 1:50 with the opener and e
 
 ## How it runs (no console needed)
 - Code lives in this repo. The server (`/opt/videobot`) pulls GitHub every minute.
-- To run a job: edit `request.yaml` (bump `id`, set `args`), commit, and push.
+- To run a job: add a new file `queue/<YYYYMMDD-HHMM>-<what>.yaml` containing `args: [...]`, commit, and push. Every queued job runs once, oldest first, so parallel sessions never overwrite each other. (Editing `request.yaml` still works but is single-slot: two sessions can collide.)
 - Allowed jobs: `build`, `retake`, `patch`, `upload`, `refresh`, `setthumb`, `thumb`, `unlabel`, `check`, `list` (ImageKit folders, comma-separated), `getmusic`, `avatars`, `banners`.
-- Result: `https://ik.imagekit.io/SPR/Videos/drafts/status/status-<id>.txt?tr=orig` (fresh name per job, so the CDN never serves a stale copy).
+- Result: `https://ik.imagekit.io/SPR/Videos/drafts/status/status-<id>.txt?tr=orig` (for queue jobs, `<id>` is the file name without `.yaml`) (fresh name per job, so the CDN never serves a stale copy).
   Read it in the browser with `fetch()`. Strip `?...` query strings from the output, because the browser tool blocks them.
 - Draft video: `https://ik.imagekit.io/SPR/Videos/drafts/<slug>.mp4?tr=orig&v=<n>`. Always use `?tr=orig`, because the free ImageKit plan's video transformation limit is used up.
 
