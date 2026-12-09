@@ -50,6 +50,9 @@ sections:
       - {file: highland-house-slopeside-entrance.jpg, cue: ski-in, label: Ski-in / ski-out}
       - {file: "Highland House's charcoal shingle roof.png", cue: Skidder slope, label: Steps to Skidder & Ballhooter}
       - {file: highland-house-village-plaza-aerial.jpg, cue: Shops, label: In Snowshoe Village}
+      - {file: /Sunset-Cantina/EDITED/sunset-cantina-snowy-storefront-and-skis.jpg, cue: Sunset Cantina, label: Sunset Cantina inside}
+      - {file: /Junction/EDITED/the-junction-ale-house-hanging-sign.jpg, cue: The Junction}
+      - {file: /Signatures/EDITED/1.jpg, cue: retail shops, label: Shops in the building}
   - chapter: "Inside the condos"
     text: >-
       Units range from cozy junior studios to spacious three-bedroom condos, and every one is
