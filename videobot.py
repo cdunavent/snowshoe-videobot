@@ -761,7 +761,9 @@ def yt_description(cfg, spans=None):
 
 def make_thumbnail(cfg, work, out):
     y = cfg.get('youtube') or {}
-    photo = work / 'photos' / pathlib.Path(y.get('thumbnail_photo') or cfg['endcard_photo']).name
+    want = y.get('thumbnail_photo') or cfg['endcard_photo']
+    fetch_photos(cfg['imagekit_folder'], [want], work / 'photos')  # may not be in the video itself
+    photo = work / 'photos' / pathlib.Path(want).name
     im = cover(Image.open(photo), 1280, 720).convert('RGBA')
     shade = Image.new('RGBA', (1280, 720), (0, 0, 0, 0))
     sd = ImageDraw.Draw(shade)
@@ -838,11 +840,14 @@ def yt_upload(slug, force=False):
     yt_captions(vid, make_srt(words, lead), yth())
     work = ROOT / 'work' / slug
     thumb = work / 'thumbnail.jpg'
-    make_thumbnail(cfg, work, thumb)
-    with open(thumb, 'rb') as f:
-        t = requests.post('https://www.googleapis.com/upload/youtube/v3/thumbnails/set', params={'videoId': vid}, timeout=300,
-                          headers={**yth(), 'Content-Type': 'image/jpeg'}, data=f)
-    print('thumbnail:', 'set' if t.ok else f'NOT SET ({t.status_code}: {t.text[:200]})', flush=True)
+    try:
+        make_thumbnail(cfg, work, thumb)
+        with open(thumb, 'rb') as f:
+            t = requests.post('https://www.googleapis.com/upload/youtube/v3/thumbnails/set', params={'videoId': vid}, timeout=300,
+                              headers={**yth(), 'Content-Type': 'image/jpeg'}, data=f)
+        print('thumbnail:', 'set' if t.ok else f'NOT SET ({t.status_code}: {t.text[:200]})', flush=True)
+    except Exception as e:
+        print('thumbnail: NOT SET', e, flush=True)
     try:
         h = yth()
         requests.post(f'{YT}/playlistItems', headers=h, timeout=60, params={'part': 'snippet'},
@@ -903,6 +908,16 @@ def yt_set_thumbnail(slug):
                           params={'videoId': vid}, timeout=300,
                           headers={**yth(), 'Content-Type': 'image/jpeg'}, data=f)
     print('thumbnail:', 'SET' if t.ok else f'NOT SET ({t.status_code}: {t.text[:200]})', flush=True)
+    h = yth()
+    pl = yt_playlist(h)
+    have = requests.get(f'{YT}/playlistItems', headers=h, timeout=60,
+                        params={'part': 'snippet', 'playlistId': pl, 'videoId': vid}).json().get('items')
+    if not have:
+        r = requests.post(f'{YT}/playlistItems', headers=h, timeout=60, params={'part': 'snippet'},
+                          json={'snippet': {'playlistId': pl, 'resourceId': {'kind': 'youtube#video', 'videoId': vid}}})
+        print('playlist:', 'added' if r.ok else f'NOT ADDED ({r.status_code})', flush=True)
+    else:
+        print('playlist: already in it', flush=True)
     print('THUMB', ik_upload(thumb, '/Videos/drafts').split('?')[0])
 
 
