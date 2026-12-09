@@ -1,4 +1,4 @@
 # The server checks this file every minute. To run a job, change args and bump id.
 # args are passed to: videobot.py <args>   (allowed: build, patch, check, upload, thumb)
-id: 45
-args: [list, "/Rimfire/EDITED"]
+id: 46
+args: [list, "/Snowshoe/EDITED|shaver,/Snowshoe/EDITED|school,/Snowshoe/EDITED|basin,/Snowshoe/EDITED|beginner,/Snowshoe/EDITED|village-aerial"]

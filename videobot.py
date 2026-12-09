@@ -1172,10 +1172,12 @@ if __name__ == '__main__':
     elif a.cmd == 'list':
         # list ImageKit folders/files; slug = comma-separated folder paths ('/' = top level)
         for folder in (a.slug or '/').split(','):
+            folder, _, pat = folder.partition('|')   # optional '|word' filter, e.g. /Snowshoe/EDITED|shavers
             r = requests.get(f'{IK}/files', auth=ika(), timeout=60,
                              params={'path': folder, 'limit': 1000, 'type': 'all'})
             print(f'== {folder} ({r.status_code})')
             items = r.json() if r.ok else []
+            items = [f for f in items if pat.lower() in f.get('name', '').lower()]
             for f in sorted(items, key=lambda f: (f.get('type') != 'folder', f.get('name', ''))):
                 print(('[DIR] ' if f.get('type') == 'folder' else '  ') + f.get('name', ''))
     elif a.cmd == 'retake':
