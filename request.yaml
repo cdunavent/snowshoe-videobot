@@ -1,4 +1,4 @@
 # The server checks this file every minute. To run a job, change args and bump id.
 # args are passed to: videobot.py <args>   (allowed: build, patch, check, upload, thumb)
-id: 40
-args: [build, highland-house, --upload]
+id: 41
+args: [list, "/,/Expedition-Station/EDITED,/Snowshoe/EDITED"]
