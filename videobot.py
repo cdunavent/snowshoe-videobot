@@ -889,6 +889,21 @@ def yt_refresh(slug):
     print('CHAPTERS', ' | '.join(f'{fmt_ts(t)} {x}' for t, x in chapters(cfg, spans)) or 'none')
 
 
+def yt_set_thumbnail(slug):
+    """Make and set the custom thumbnail on an already-posted video."""
+    cfg = yaml.safe_load((ROOT / 'buildings' / f'{slug}.yaml').read_text())
+    vid = json.loads((ROOT / 'out' / f'{slug}.youtube.json').read_text())['id']
+    work = ROOT / 'work' / slug
+    thumb = work / 'thumbnail.jpg'
+    make_thumbnail(cfg, work, thumb)
+    with open(thumb, 'rb') as f:
+        t = requests.post('https://www.googleapis.com/upload/youtube/v3/thumbnails/set',
+                          params={'videoId': vid}, timeout=300,
+                          headers={**yth(), 'Content-Type': 'image/jpeg'}, data=f)
+    print('thumbnail:', 'SET' if t.ok else f'NOT SET ({t.status_code}: {t.text[:200]})', flush=True)
+    print('THUMB', ik_upload(thumb, '/Videos/drafts').split('?')[0])
+
+
 def yt_unlabel(slug):
     """Turn off the AI/altered-content label on an already-uploaded video."""
     vid = json.loads((ROOT / 'out' / f'{slug}.youtube.json').read_text())['id']
@@ -1046,7 +1061,7 @@ def check():
 if __name__ == '__main__':
     load_env()
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2'])
+    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2', 'setthumb'])
     ap.add_argument('slug', nargs='?')
     ap.add_argument('--upload', action='store_true')
     ap.add_argument('--force', action='store_true', help='upload: upload again even if already posted')
@@ -1059,6 +1074,8 @@ if __name__ == '__main__':
         yt_auth_desktop()
     elif a.cmd == 'yt-auth':
         yt_auth()
+    elif a.cmd == 'setthumb':
+        yt_set_thumbnail(a.slug)
     elif a.cmd == 'refresh':
         yt_refresh(a.slug)
     elif a.cmd == 'banners':
