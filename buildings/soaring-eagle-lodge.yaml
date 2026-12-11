@@ -1,0 +1,106 @@
+name: Soaring Eagle Lodge
+imagekit_folder: /Soaring-Eagle/EDITED
+voice: Chris 1
+music: inspiring-piano-cinematic
+# Approved take (ElevenLabs history id). Leave blank to generate a new take.
+history_item_id:
+youtube:
+  title: "Soaring Eagle Lodge Snowshoe WV Condo Tour | Next to Soaring Eagle Express, 10 Prime On Site"
+  # Community page on snowshoemtnhomes.com (links to the FlexMLS listings). Required before upload.
+  community_url: https://www.snowshoemtnhomes.com/soaring-eagle-lodge/
+  description: |
+    A quick tour of Soaring Eagle Lodge at Snowshoe Mountain, WV: arguably the nicest complex on the mountain and one of the newer buildings at Snowshoe, next to the Soaring Eagle Express lift. A beautiful hearth room, courtyard hot tubs, underground parking, elevators and a workout area, with 10 Prime and Elk River's seasonal ski and snowboard rental shop in the building. Condos range from one to six bedrooms. The free shuttle stops next door, and EV chargers are across the street.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental management company here on the mountain, so I can tell you how these condos perform as rentals and what kind of rental income they can generate.
+  faq:
+    - q: Where is Soaring Eagle Lodge at Snowshoe?
+      a: Next to the Soaring Eagle Express lift. The free shuttle stops next door.
+    - q: What size are the condos at Soaring Eagle Lodge?
+      a: From one bedroom up to six bedrooms.
+    - q: What amenities does Soaring Eagle Lodge have?
+      a: A hearth room, courtyard hot tubs, underground parking, elevators and a workout area, plus 10 Prime and Elk River's seasonal ski and snowboard rental shop in the building.
+    - q: Is Soaring Eagle Lodge a newer building?
+      a: Yes, it's one of the newer buildings on the mountain.
+  tags: [Soaring Eagle Lodge Snowshoe, Snowshoe WV condos, Soaring Eagle Express, 10 Prime Snowshoe, Snowshoe condos for sale, Snowshoe luxury condo, Snowshoe Mountain real estate, Snowshoe skiing and snowboarding, Snowshoe Premier Realty, vacation rental investment]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiCondo]
+  category: 19   # Travel & Events
+  thumbnail_text: "Soaring Eagle\nLodge"
+  thumbnail_sub: "At Soaring Eagle Express · Snowshoe, WV"
+title_card:
+  line1: Soaring Eagle Lodge
+  line2: Next to Soaring Eagle Express · Snowshoe, WV
+  seconds: 6
+endcard_photo: soaring-eagle-winter-lodge-aerial.jpg
+# Quick-cut opener before the voice starts (about 1 second each)
+hook:
+  shots:
+    - {photo: soaring-eagle-lodge-tower-and-winter-lift.jpg, text: "Next to\nSoaring Eagle.", seconds: 1.1}
+    - {photo: soaring-eagle-winter-hot-tub-terrace.jpg, text: "Courtyard\nhot tubs.", seconds: 1.1}
+    - {photo: /10-Prime/EDITED/10-prime-steak-with-herb-butter.jpg, text: "10 Prime\non site.", seconds: 1.1}
+# Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
+sections:
+  - chapter: "Next to Soaring Eagle Express"
+    text: >-
+      Soaring Eagle Lodge is arguably the nicest complex on the mountain, and one of the newer
+      buildings at Snowshoe. It sits next to the Soaring Eagle Express lift.
+    photos:
+      - soaring-eagle-winter-lodge-aerial.jpg
+      - {file: soaring-eagle-covered-lodge-entrance.jpg, cue: newer, label: One of the newest buildings}
+      - {file: soaring-eagle-lodge-tower-and-winter-lift.jpg, cue: It sits next to, label: Next to Soaring Eagle Express}
+      - {file: soaring-eagle-express-lift-and-winter-valley.jpg, cue: Express lift}
+  - chapter: "Hearth room & courtyard hot tubs"
+    text: >-
+      Walk in and you'll find a beautiful hearth room, then head out to the courtyard and its hot tubs
+      after a day of skiing or riding.
+    photos:
+      - soaring-eagle-lobby-sign-seating-wide.jpg
+      - {file: soaring-eagle-hearth-room-vaulted-ceiling.jpg, cue: hearth room, label: Hearth room}
+      - {file: soaring-eagle-hearth-room-fireplace-gathering.jpg, cue: then head out}
+      - {file: soaring-eagle-winter-hot-tub-terrace.jpg, cue: courtyard, label: Courtyard hot tubs}
+      - {file: soaring-eagle-courtyard-hot-tubs-close-view.jpg, cue: after a day}
+  - chapter: "10 Prime & Elk River rentals"
+    text: >-
+      10 Prime is on site for dinner, and Elk River's seasonal ski and snowboard rental shop is in the
+      building, too.
+    photos:
+      - {file: /10-Prime/EDITED/10-prime-exterior-sign.jpg, label: 10 Prime on site}
+      - {file: /10-Prime/EDITED/10-prime-steak-with-herb-butter.jpg, cue: for dinner}
+      - {file: /Snowshoe/EDITED/snowshoe-elk-river-ski-and-snowboard-rental-entrance.jpg, cue: Elk River, label: Elk River rentals (seasonal)}
+  - chapter: "Parking, elevators & workout area"
+    text: >-
+      Underground parking keeps your car out of the snow, elevators take you up to your condo, and
+      there's a workout area to stay loose for the slopes.
+    photos:
+      - {file: soaring-eagle-covered-parking-garage.jpg, label: Underground parking}
+      - {file: soaring-eagle-elevator-lobby.jpg, cue: elevators, label: Elevators}
+      - {file: soaring-eagle-fitness-center-cardio.jpg, cue: workout area, label: Workout area}
+  - chapter: "One to six bedrooms"
+    text: >-
+      Condos range from one bedroom all the way up to six bedrooms, so there's room for everyone from
+      couples to big groups.
+    photos:
+      - {file: Bright living room with fireplace and TV-1.jpg, label: 1 to 6 bedrooms}
+      - {file: Bright vacation rental with fireplace and coffee-9.jpg, cue: six bedrooms}
+      - {file: Naturally bright vacation rental interior-6.jpg, cue: room for everyone}
+      - {file: Steaming coffee on a winter sunrise balcony.jpg, cue: big groups}
+  - chapter: "Free shuttle & EV charging"
+    text: >-
+      The free shuttle stops next door, and EV chargers are across the street.
+    photos:
+      - {file: /Timbers/EDITED/timbers-bus-stop-shelter.jpg, label: Free shuttle stop next door}
+      - {file: /Snowcrest/EDITED/snowcrest-area-ev-charging-station-winter.jpg, cue: EV chargers, label: EV chargers across the street}
+  - chapter: "Buying & renting at Soaring Eagle Lodge"
+    text: >-
+      In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
+      rental management company that operates in most of the buildings across the resort, so I can
+      tell you how these condos perform as rentals and what kind of rental income they can generate.
+      To see what's for sale at Soaring Eagle Lodge, check the link below. I'm Chris, broker with
+      Snowshoe Premier Realty. Questions? Call me at 301-501-7231.
+    photos:
+      - soaring-eagle-hearth-room-window-and-fireplace-lounge.jpg
+      - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg, cue: across the resort}
+      - {file: Brightened vacation rental living room-2.jpg, cue: perform as rentals}
+      - {file: soaring-eagle-winter-balcony-sunset.jpg, cue: for sale}
+      - {file: soaring-eagle-winter-forest-and-mountain-home-view.jpg, cue: broker with}
+      - {file: soaring-eagle-winter-lodge-aerial.jpg, cue: Call me}
