@@ -1,0 +1,95 @@
+name: Top of the World
+imagekit_folder: /Top-of-the-World/EDITED
+voice: Chris 1
+music: country-boy-with-his-banjo
+# Approved take (ElevenLabs history id). Leave blank to generate a new take.
+history_item_id:
+youtube:
+  title: "Top of the World Snowshoe WV Condo Tour | Ski-In/Ski-Out at Soaring Eagle, Hoots On Site"
+  # Community page on snowshoemtnhomes.com (links to the FlexMLS listings). Required before upload.
+  community_url: https://www.snowshoemtnhomes.com/top-of-the-world/
+  description: |
+    A quick tour of Top of the World at Snowshoe Mountain, WV: ski-in/ski-out condos at the top of the Soaring Eagle Express lift, with access to green, blue and black trails. Hoots Bar and Grill is on site with an outdoor deck, plus a rental shop, a retail shop, lockers for rent, elevators, an indoor hot tub, and Snowshoe's seasonal Mountaintop Check-In desk. Most condos are one-bedroom units, and some owners have combined units into two- and three-bedroom condos.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental management company here on the mountain, so I can tell you how these condos perform as rentals and what kind of rental income they can generate.
+  faq:
+    - q: Is Top of the World ski-in/ski-out?
+      a: Yes. It sits at the top of the Soaring Eagle Express lift, with ski-in/ski-out access to green, blue and black trails.
+    - q: What size are the condos at Top of the World?
+      a: Most are one-bedroom units. Some owners have combined units into two- and three-bedroom condos.
+    - q: What's in the Top of the World building?
+      a: Hoots Bar and Grill with an outdoor deck, a rental shop, a retail shop, lockers for rent, elevators, an indoor hot tub, and Snowshoe's seasonal Mountaintop Check-In desk.
+  tags: [Top of the World Snowshoe, Snowshoe WV condos, Soaring Eagle Express, ski in ski out condo West Virginia, Snowshoe condos for sale, Hoots Snowshoe, Snowshoe Mountain real estate, Snowshoe skiing and snowboarding, Snowshoe Premier Realty, vacation rental investment]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiInSkiOut]
+  category: 19   # Travel & Events
+  thumbnail_text: "Top of\nthe World"
+  thumbnail_sub: "Ski-in / Ski-out · Snowshoe, WV"
+title_card:
+  line1: Top of the World
+  line2: At Soaring Eagle Express · Snowshoe, WV
+  seconds: 6
+endcard_photo: top-of-the-world-soaring-eagle-express-winter-aerial.jpg
+# Quick-cut opener before the voice starts (about 1 second each)
+hook:
+  shots:
+    - {photo: top-of-the-world-soaring-eagle-express-winter-skiers.jpg, text: "Ski-in.\nSki-out.", seconds: 1.1}
+    - {photo: top-of-the-world-hoots-deck-and-soaring-eagle-lift.jpg, text: "Hoots\non site.", seconds: 1.1}
+    - {photo: top-of-the-world-indoor-hot-tub.jpg, text: "Indoor\nhot tub.", seconds: 1.1}
+# Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
+sections:
+  - chapter: "Ski-in/ski-out at Soaring Eagle"
+    text: >-
+      Want to ski or ride from your door? Top of the World sits at the top of the Soaring Eagle Express
+      lift, with ski-in, ski-out access to green, blue, and black trails.
+    photos:
+      - top-of-the-world-aerial-exterior.jpg
+      - {file: top-of-the-world-building-and-ski-access-summer-aerial.jpg, cue: Top of the World sits}
+      - {file: top-of-the-world-soaring-eagle-lift-terminal.jpg, cue: Soaring Eagle Express, label: At Soaring Eagle Express}
+      - {file: top-of-the-world-snowmaking-and-slope-access.jpg, cue: ski-in, label: Ski-in / ski-out}
+      - {file: top-of-the-world-winter-chairlift.jpg, cue: "green, blue"}
+  - chapter: "Hoots Bar and Grill"
+    text: >-
+      Hoots Bar and Grill is on site, with an outdoor deck, so lunch is just steps from the snow.
+    photos:
+      - {file: top-of-the-world-hoots-welcome-sign.jpg, label: Hoots on site}
+      - {file: top-of-the-world-hoots-deck-and-soaring-eagle-lift.jpg, cue: outdoor deck, label: Outdoor deck}
+      - {file: top-of-the-world-hoots-dining-room-with-guests.jpg, cue: lunch}
+  - chapter: "Rental shop, retail & lockers"
+    text: >-
+      Need gear? There's a rental shop and a retail shop in the building, plus lockers for rent.
+    photos:
+      - top-of-the-world-ski-rental-entrance.jpg
+      - {file: top-of-the-world-ski-rental-fitting-area.jpg, cue: rental shop, label: Rental shop}
+      - {file: top-of-the-world-ski-shop-apparel-and-accessories.jpg, cue: retail shop, label: Retail shop}
+      - {file: top-of-the-world-guest-locker-hallway.jpg, cue: lockers, label: Lockers for rent}
+  - chapter: "Condos"
+    text: >-
+      Most condos here are one-bedroom units, and some owners have combined units into two- and
+      three-bedroom condos.
+    photos:
+      - {file: top-of-the-world-soaring-eagle-express-spring-view.jpg, label: Mostly 1-bedroom condos}
+      - {file: top-of-the-world-summer-aerial-location-guide.jpg, cue: combined}
+  - chapter: "Check-in, elevators & hot tub"
+    text: >-
+      Snowshoe's seasonal Mountaintop Check-In desk is here, elevators make move-in easy, and the
+      indoor hot tub is a great way to end the day.
+    photos:
+      - top-of-the-world-guest-luggage-carts.jpg
+      - {file: top-of-the-world-lobby-elevator-and-lockers.jpg, cue: elevators, label: Elevators}
+      - {file: top-of-the-world-indoor-hot-tub.jpg, cue: indoor hot tub, label: Indoor hot tub}
+      - {file: top-of-the-world-two-hot-tub-room.jpg, cue: end the day}
+  - chapter: "Buying & renting at Top of the World"
+    text: >-
+      In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
+      rental management company that operates in most of the buildings across the resort, so I can
+      tell you how these condos perform as rentals and what kind of rental income they can generate.
+      To see what's for sale at Top of the World, check the link below. I'm Chris, broker with
+      Snowshoe Premier Realty. Questions? Call me at 301-501-7231.
+    photos:
+      - top-of-the-world-soaring-eagle-express-winter-aerial.jpg
+      - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg, cue: across the resort}
+      - {file: top-of-the-world-hoots-bar-stone-arches.jpg, cue: perform as rentals}
+      - {file: top-of-the-world-aerial-exterior.jpg, cue: for sale}
+      - {file: top-of-the-world-hoots-deck-and-rental-entrance-exterior.jpg, cue: broker with}
+      - {file: top-of-the-world-soaring-eagle-express-winter-skiers.jpg, cue: Call me}
