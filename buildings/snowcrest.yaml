@@ -48,7 +48,7 @@ sections:
       parking lot.
     photos:
       - snowcrest-wooden-entrance-sign.jpg
-      - {file: snowcrest-neighborhood-aerial-and-mountain-view.jpg, cue: across from, label: Across from Soaring Eagle Lodge}
+      - {file: snowcrest-aerial-both-wings-and-autumn-ridges.jpg, cue: across from, label: Across from Soaring Eagle Lodge}
       - {file: /Top-of-the-World/EDITED/top-of-the-world-soaring-eagle-express-winter-skiers.jpg, cue: five-minute walk, label: 5-min walk to Soaring Eagle Express}
       - {file: snowcrest-condo-exterior-and-parking.jpg, cue: private, label: Private parking lot}
   - chapter: "New siding & elevators"
