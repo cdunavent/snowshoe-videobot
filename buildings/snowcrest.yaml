@@ -61,8 +61,8 @@ sections:
       - {file: snowcrest-lobby-elevator-and-seating.jpg, cue: your gear, label: Elevators}
   - chapter: "One- & two-bedroom condos with sunrooms"
     text: >-
-      Choose from one- and two-bedroom condos, and most have a sunroom, a bright spot for morning
-      coffee with a mountain view.
+      Choose from one- and two-bedroom condos, and most have a sunroom, a bright spot for your
+      morning coffee.
     photos:
       - {file: snowcrest-living-room-fireplace-and-breakfast-bar.jpg, label: 1 & 2 bedrooms}
       - {file: snowcrest-living-dining-room-balcony-and-fireplace.jpg, cue: two-bedroom}
