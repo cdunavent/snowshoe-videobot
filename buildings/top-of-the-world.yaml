@@ -67,8 +67,10 @@ sections:
       Most condos here are one-bedroom units, and some owners have combined units into two- and
       three-bedroom condos.
     photos:
-      - {file: top-of-the-world-soaring-eagle-express-spring-view.jpg, label: Mostly 1-bedroom condos}
-      - {file: top-of-the-world-summer-aerial-location-guide.jpg, cue: combined}
+      - {file: top-of-the-world-214-living-room-vintage-ski-decor.jpg, label: Mostly 1-bedroom condos}
+      - {file: top-of-the-world-213-breakfast-bar-and-kitchen.jpg, cue: one-bedroom units}
+      - {file: top-of-the-world-214-bedroom-red-quilt.jpg, cue: combined}
+      - {file: top-of-the-world-324-winter-slope-and-lift-view.jpg, cue: three-bedroom}
   - chapter: "Check-in, elevators & hot tub"
     text: >-
       Snowshoe's seasonal Mountaintop Check-In desk is here, elevators make move-in easy, and the
@@ -89,7 +91,7 @@ sections:
       - top-of-the-world-soaring-eagle-express-winter-aerial.jpg
       - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
       - {file: /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg, cue: across the resort}
-      - {file: top-of-the-world-hoots-bar-stone-arches.jpg, cue: perform as rentals}
+      - {file: top-of-the-world-324-living-room-breakfast-bar.jpg, cue: perform as rentals}
       - {file: top-of-the-world-aerial-exterior.jpg, cue: for sale}
       - {file: top-of-the-world-hoots-deck-and-rental-entrance-exterior.jpg, cue: broker with}
       - {file: top-of-the-world-soaring-eagle-express-winter-skiers.jpg, cue: Call me}
