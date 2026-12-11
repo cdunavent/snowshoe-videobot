@@ -98,13 +98,13 @@ sections:
     text: >-
       In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
       rental management company that operates in most of the buildings across the resort, so I can
-      tell you how these condos actually perform. To see what's for sale at Snowcrest, check the link
+      tell you how these condos perform as rentals and what kind of rental income they can generate. To see what's for sale at Snowcrest, check the link
       below. I'm Chris, broker with Snowshoe Premier Realty. Questions? Call me at 301-501-7231.
     photos:
       - snowcrest-dining-room-breakfast-bar-and-fireplace.jpg
       - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
       - {file: /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg, cue: across the resort}
-      - {file: snowcrest-atrium-seating-area.jpg, cue: actually perform}
+      - {file: snowcrest-atrium-seating-area.jpg, cue: perform as rentals}
       - {file: snowcrest-aerial-exterior-and-mountain-view.jpg, cue: for sale}
       - {file: snowcrest-entry-and-covered-ramp.jpg, cue: broker with}
       - {file: snowcrest-built-in-hallway-bunk-beds.jpg, cue: Call me}
