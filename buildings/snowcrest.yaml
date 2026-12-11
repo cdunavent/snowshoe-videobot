@@ -1,0 +1,110 @@
+name: Snowcrest
+imagekit_folder: /Snowcrest/EDITED
+voice: Chris 1
+music: fried-taters-bluegrass
+# Approved take (ElevenLabs history id). Leave blank to generate a new take.
+history_item_id:
+youtube:
+  title: "Snowcrest Snowshoe WV Condo Tour | Sunrooms, 4 Indoor Hot Tubs, 5-Min Walk to Soaring Eagle"
+  # Community page on snowshoemtnhomes.com (links to the FlexMLS listings). Required before upload.
+  community_url: https://www.snowshoemtnhomes.com/snowcrest/
+  description: |
+    A quick tour of Snowcrest at Snowshoe Mountain, WV: one- and two-bedroom condos across from Soaring Eagle Lodge, about a five-minute walk from the Soaring Eagle Express lift. Most condos have a sunroom. New siding in 2024, a private parking lot, elevators, four indoor hot tubs, a community game room, a laundromat on every floor, an outdoor picnic area and fire pit, and easy access to backcountry mountain bike trails. The free shuttle stops next door, public parking is next door, and EV chargers are across the street.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental management company here on the mountain, so I can tell you how these condos actually rent, not just how they look.
+  faq:
+    - q: Where is Snowcrest at Snowshoe?
+      a: Across from Soaring Eagle Lodge, about a five-minute walk from the Soaring Eagle Express lift. The free shuttle stops next door.
+    - q: What size are the condos at Snowcrest?
+      a: One- and two-bedroom condos, and most have a sunroom.
+    - q: Does Snowcrest have parking?
+      a: Yes, a private parking lot, with public parking next door for overflow and EV chargers across the street.
+    - q: What amenities does Snowcrest have?
+      a: Four indoor hot tubs, a community game room, elevators, a laundromat on every floor, an outdoor picnic area and a fire pit.
+    - q: Was Snowcrest updated recently?
+      a: The building got new siding in 2024. Condos are individually owned, so interiors vary by unit.
+  tags: [Snowcrest Snowshoe, Snowshoe WV condos, Snowshoe Mountain real estate, Soaring Eagle Express, Soaring Eagle Lodge, Snowshoe condos for sale, Snowshoe hot tub condo, Snowshoe mountain biking, Snowshoe Premier Realty, vacation rental investment]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiCondo]
+  category: 19   # Travel & Events
+  thumbnail_text: "Snowcrest"
+  thumbnail_sub: "Near Soaring Eagle · Snowshoe, WV"
+title_card:
+  line1: Snowcrest
+  line2: Across from Soaring Eagle Lodge · Snowshoe, WV
+  seconds: 6
+endcard_photo: snowcrest-aerial-both-wings-and-autumn-ridges.jpg
+# Quick-cut opener before the voice starts (about 1 second each)
+hook:
+  shots:
+    - {photo: snowcrest-aerial-exterior-and-mountain-view.jpg, text: "Across from\nSoaring Eagle.", seconds: 1.1}
+    - {photo: snowcrest-indoor-hot-tub-with-guests.jpg, text: "4 indoor\nhot tubs.", seconds: 1.1}
+    - {photo: snowcrest-winter-fireside-gathering.jpg, text: "Fire pit\nnights.", seconds: 1.1}
+# Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
+sections:
+  - chapter: "Location & private parking"
+    text: >-
+      Looking for a mountain home base with room to breathe? Snowcrest sits across from Soaring Eagle
+      Lodge, about a five-minute walk from the Soaring Eagle Express lift, and has its own private
+      parking lot.
+    photos:
+      - snowcrest-wooden-entrance-sign.jpg
+      - {file: snowcrest-neighborhood-aerial-and-mountain-view.jpg, cue: across from, label: Across from Soaring Eagle Lodge}
+      - {file: /Top-of-the-World/EDITED/top-of-the-world-soaring-eagle-express-winter-skiers.jpg, cue: five-minute walk, label: 5-min walk to Soaring Eagle Express}
+      - {file: snowcrest-condo-exterior-and-parking.jpg, cue: private, label: Private parking lot}
+  - chapter: "New siding & elevators"
+    text: >-
+      The building got new siding in 2024, and elevators make it easy to get your gear from the car to
+      the condo.
+    photos:
+      - {file: snowcrest-aerial-exterior-and-mountain-view.jpg, label: New siding (2024)}
+      - {file: snowcrest-covered-main-entrance.jpg, cue: elevators}
+      - {file: snowcrest-lobby-elevator-and-seating.jpg, cue: your gear, label: Elevators}
+  - chapter: "One- & two-bedroom condos with sunrooms"
+    text: >-
+      Choose from one- and two-bedroom condos, and most have a sunroom, a bright spot for morning
+      coffee with a mountain view.
+    photos:
+      - {file: snowcrest-living-room-fireplace-and-breakfast-bar.jpg, label: 1 & 2 bedrooms}
+      - {file: snowcrest-living-dining-room-balcony-and-fireplace.jpg, cue: two-bedroom}
+      - {file: snowcrest-enclosed-balcony-cabin-view.jpg, cue: sunroom, label: Sunrooms}
+      - {file: snowcrest-window-seating-nook.jpg, cue: morning coffee}
+  - chapter: "Hot tubs, game room & laundry"
+    text: >-
+      After a day of skiing or riding, soak in one of four indoor hot tubs, or round up the crew in the
+      community game room. There's a laundromat on every floor, too, which makes longer stays easy.
+    photos:
+      - {file: snowcrest-indoor-hot-tub-with-guests.jpg, label: 4 indoor hot tubs}
+      - {file: snowcrest-game-room-billiards-and-arcade.jpg, cue: game room, label: Game room}
+      - {file: snowcrest-shared-laundry-room.jpg, cue: laundromat, label: Laundry on every floor}
+      - {file: snowcrest-living-room-sofa-and-kitchen-view.jpg, cue: longer stays}
+  - chapter: "Shuttle, parking & EV charging"
+    text: >-
+      The free shuttle stops next door, there's public parking next door for overflow, and EV chargers
+      are across the street.
+    photos:
+      - {file: timbers-bus-stop-11-shelter.jpg, label: Free shuttle stop next door}
+      - {file: snowcrest-aerial-overview-with-shavers-lake.jpg, cue: public parking, label: Overflow parking next door}
+      - {file: snowcrest-area-ev-charging-station-winter.jpg, cue: EV chargers, label: EV chargers across the street}
+  - chapter: "Fire pit, picnics & mountain biking"
+    text: >-
+      There's an outdoor picnic area and a fire pit for evenings with friends. And when the snow melts,
+      you've got easy access to backcountry mountain bike trails.
+    photos:
+      - {file: snowcrest-picnic-patio-and-grill.jpg, label: Picnic area}
+      - {file: snowcrest-winter-fireside-gathering.jpg, cue: fire pit, label: Fire pit}
+      - {file: snowcrest-aerial-exterior-and-picnic-pavilion.jpg, cue: snow melts}
+      - {file: snowcrest-aerial-both-wings-and-autumn-ridges.jpg, cue: mountain bike, label: Backcountry bike trails nearby}
+  - chapter: "Buying & renting at Snowcrest"
+    text: >-
+      In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
+      rental management company that operates in most of the buildings across the resort, so I can
+      tell you how these condos actually perform. To see what's for sale at Snowcrest, check the link
+      below. I'm Chris, broker with Snowshoe Premier Realty. Questions? Call me at 301-501-7231.
+    photos:
+      - snowcrest-dining-room-breakfast-bar-and-fireplace.jpg
+      - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg, cue: across the resort}
+      - {file: snowcrest-atrium-seating-area.jpg, cue: actually perform}
+      - {file: snowcrest-aerial-exterior-and-mountain-view.jpg, cue: for sale}
+      - {file: snowcrest-entry-and-covered-ramp.jpg, cue: broker with}
+      - {file: snowcrest-built-in-hallway-bunk-beds.jpg, cue: Call me}
