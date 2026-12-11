@@ -65,7 +65,7 @@ sections:
     photos:
       - {file: /10-Prime/EDITED/10-prime-exterior-sign.jpg, label: 10 Prime on site}
       - {file: /10-Prime/EDITED/10-prime-steak-with-herb-butter.jpg, cue: for dinner}
-      - {file: /Snowshoe/EDITED/snowshoe-elk-river-ski-and-snowboard-rental-entrance.jpg, cue: Elk River, label: Elk River rentals (seasonal)}
+      - {file: /Snowshoe/EDITED/snowshoe-elk-river-ski-and-snowboard-rental-entrance.jpg, cue: seasonal ski, label: Elk River rentals (seasonal)}
   - chapter: "Parking, elevators & workout area"
     text: >-
       Underground parking keeps your car out of the snow, elevators take you up to your condo, and
