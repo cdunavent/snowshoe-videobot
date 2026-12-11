@@ -33,7 +33,7 @@ endcard_photo: top-of-the-world-soaring-eagle-express-winter-aerial.jpg
 hook:
   shots:
     - {photo: top-of-the-world-soaring-eagle-express-winter-skiers.jpg, text: "Ski-in.\nSki-out.", seconds: 1.1}
-    - {photo: top-of-the-world-hoots-deck-and-soaring-eagle-lift.jpg, text: "Hoots\non site.", seconds: 1.1}
+    - {photo: top-of-the-world-hoots-dining-room-with-guests.jpg, text: "Hoots\non site.", seconds: 1.1}
     - {photo: top-of-the-world-indoor-hot-tub.jpg, text: "Indoor\nhot tub.", seconds: 1.1}
 # Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
 sections:
@@ -42,17 +42,17 @@ sections:
       Want to ski or ride from your door? Top of the World sits at the top of the Soaring Eagle Express
       lift, with ski-in, ski-out access to green, blue, and black trails.
     photos:
-      - top-of-the-world-aerial-exterior.jpg
-      - {file: top-of-the-world-building-and-ski-access-summer-aerial.jpg, cue: Top of the World sits}
-      - {file: top-of-the-world-soaring-eagle-lift-terminal.jpg, cue: Soaring Eagle Express, label: At Soaring Eagle Express}
-      - {file: top-of-the-world-snowmaking-and-slope-access.jpg, cue: ski-in, label: Ski-in / ski-out}
+      - top-of-the-world-soaring-eagle-express-winter-aerial.jpg
+      - {file: top-of-the-world-213-winter-parking-view.jpg, cue: Top of the World sits}
+      - {file: /Snowshoe/EDITED/snowshoe-soaring-eagle-express-skiers-and-snowboarders.jpg, cue: Soaring Eagle Express, label: At Soaring Eagle Express}
+      - {file: top-of-the-world-soaring-eagle-express-winter-skiers.jpg, cue: ski-in, label: Ski-in / ski-out}
       - {file: top-of-the-world-winter-chairlift.jpg, cue: "green, blue"}
   - chapter: "Hoots Bar and Grill"
     text: >-
       Hoots Bar and Grill is on site, with an outdoor deck, so lunch is just steps from the snow.
     photos:
       - {file: top-of-the-world-hoots-welcome-sign.jpg, label: Hoots on site}
-      - {file: top-of-the-world-hoots-deck-and-soaring-eagle-lift.jpg, cue: outdoor deck, label: Outdoor deck}
+      - {file: top-of-the-world-hoots-bar-and-televisions.jpg, cue: outdoor deck}
       - {file: top-of-the-world-hoots-dining-room-with-guests.jpg, cue: lunch}
   - chapter: "Rental shop, retail & lockers"
     text: >-
@@ -70,7 +70,7 @@ sections:
       - {file: top-of-the-world-214-living-room-vintage-ski-decor.jpg, label: Mostly 1-bedroom condos}
       - {file: top-of-the-world-213-breakfast-bar-and-kitchen.jpg, cue: one-bedroom units}
       - {file: top-of-the-world-214-bedroom-red-quilt.jpg, cue: combined}
-      - {file: top-of-the-world-324-winter-slope-and-lift-view.jpg, cue: three-bedroom}
+      - {file: top-of-the-world-214-living-room-two-futons.jpg, cue: three-bedroom}
   - chapter: "Check-in, elevators & hot tub"
     text: >-
       Snowshoe's seasonal Mountaintop Check-In desk is here, elevators make move-in easy, and the
@@ -92,6 +92,6 @@ sections:
       - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
       - {file: /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg, cue: across the resort}
       - {file: top-of-the-world-324-living-room-breakfast-bar.jpg, cue: perform as rentals}
-      - {file: top-of-the-world-aerial-exterior.jpg, cue: for sale}
-      - {file: top-of-the-world-hoots-deck-and-rental-entrance-exterior.jpg, cue: broker with}
+      - {file: top-of-the-world-324-winter-slope-and-lift-view.jpg, cue: for sale}
+      - {file: /Snowshoe/EDITED/snowshoe-snow-groomer-at-soaring-eagle-express.jpg, cue: broker with}
       - {file: top-of-the-world-soaring-eagle-express-winter-skiers.jpg, cue: Call me}
