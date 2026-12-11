@@ -73,8 +73,9 @@ sections:
       Skiers and riders can walk to the lift in about five minutes, and two rental shops next door make
       gearing up easy.
     photos:
-      - /Snowshoe/EDITED/snowshoe-soaring-eagle-express-skiers-and-snowboarders.jpg
-      - {file: /Snowshoe/EDITED/snowshoe-ballhooter-and-soaring-eagle-trail-signs.jpg, cue: two rental shops, label: Rental shops next door}
+      - /Top-of-the-World/EDITED/top-of-the-world-soaring-eagle-express-winter-skiers.jpg
+      - {file: /Top-of-the-World/EDITED/top-of-the-world-ski-rental-entrance.jpg, cue: two rental shops, label: Rental shops next door}
+      - {file: /Top-of-the-World/EDITED/top-of-the-world-ski-rental-fitting-area.jpg, cue: gearing up}
   - chapter: "10 Prime & Hoots"
     text: >-
       When the day's done, 10 Prime and Hoots are next door, too, so dinner is a short stroll away.
