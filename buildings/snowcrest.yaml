@@ -57,8 +57,7 @@ sections:
       the condo.
     photos:
       - {file: snowcrest-aerial-exterior-and-mountain-view.jpg, label: New siding (2024)}
-      - {file: snowcrest-covered-main-entrance.jpg, cue: elevators}
-      - {file: snowcrest-lobby-elevator-and-seating.jpg, cue: your gear, label: Elevators}
+      - {file: snowcrest-lobby-elevator-and-seating.jpg, cue: elevators, label: Elevators}
   - chapter: "One- & two-bedroom condos with sunrooms"
     text: >-
       Choose from one- and two-bedroom condos, and most have a sunroom, a bright spot for your
