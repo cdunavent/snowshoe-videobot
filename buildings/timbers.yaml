@@ -1,0 +1,107 @@
+name: Timbers
+imagekit_folder: /Timbers/EDITED
+voice: Chris 1
+music: acoustic-guitar-warm
+# Approved take (ElevenLabs history id). Leave blank to generate a new take.
+history_item_id:
+youtube:
+  title: "Timbers Snowshoe WV Log Homes Tour | 5-Minute Walk to Soaring Eagle Express, Garage & Deck"
+  # Community page on snowshoemtnhomes.com (links to the FlexMLS listings). Required before upload.
+  community_url: https://www.snowshoemtnhomes.com/timbers/
+  description: |
+    A quick tour of Timbers at Snowshoe Mountain, WV: single-family log homes on the south end of the mountain, about a five-minute walk from the Soaring Eagle Express lift. Every home has a private driveway, a garage and a private deck. Two rental shops and two restaurants, 10 Prime and Hoots, are next door, the free resort shuttle stops at Timbers, and a public parking lot next door handles overflow parking.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental management company here on the mountain, so I can tell you how these homes actually rent, not just how they look.
+  faq:
+    - q: What is Timbers at Snowshoe?
+      a: A community of single-family log homes on the south end of Snowshoe Mountain.
+    - q: How far is Timbers from the lifts?
+      a: About a five-minute walk to the Soaring Eagle Express lift.
+    - q: Do Timbers homes have garages?
+      a: Yes. Every home has a private driveway, a garage and a private deck.
+    - q: What's near Timbers?
+      a: Two ski and snowboard rental shops and two restaurants, 10 Prime and Hoots, are next door.
+    - q: Is there parking and shuttle service at Timbers?
+      a: Yes. The free resort shuttle stops at Timbers, and a public parking lot next door is available for overflow parking.
+  tags: [Timbers Snowshoe, Snowshoe WV log homes, Snowshoe Mountain homes for sale, Soaring Eagle Express, Snowshoe single family homes, Snowshoe cabins for sale, 10 Prime Snowshoe, Hoots Snowshoe, Snowshoe Premier Realty, vacation rental investment]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, LogHome]
+  category: 19   # Travel & Events
+  thumbnail_text: "Timbers"
+  thumbnail_sub: "Log Homes · Snowshoe, WV"
+title_card:
+  line1: Timbers
+  line2: Log Homes · Snowshoe Mountain, WV
+  seconds: 6
+endcard_photo: timbers-rooftops-mountain-panorama.jpg
+# Quick-cut opener before the voice starts (about 1 second each)
+hook:
+  shots:
+    - {photo: timbers-aerial-green-roofs.jpg, text: "Mountain\nlog homes.", seconds: 1.1}
+    - {photo: /Snowshoe/EDITED/snowshoe-soaring-eagle-express-skiers-and-snowboarders.jpg, text: "5-min walk to\nSoaring Eagle.", seconds: 1.1}
+    - {photo: timbers-front-balconies-garage.jpg, text: "Garage +\nprivate deck.", seconds: 1.1}
+# Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
+sections:
+  - chapter: "Log homes on the south end"
+    text: >-
+      Want the feel of a mountain cabin without giving up easy access to the slopes? Timbers is a
+      collection of single-family log homes on the south end of Snowshoe Mountain, about a five-minute
+      walk from the Soaring Eagle Express lift.
+    photos:
+      - timbers-entrance-sign.jpg
+      - {file: timbers-aerial-courtyard.jpg, cue: Timbers is, label: Single-family log homes}
+      - {file: timbers-aerial-resort-overlook.jpg, cue: south end}
+      - {file: /Snowshoe/EDITED/snowshoe-snow-groomer-at-soaring-eagle-express.jpg, cue: five-minute, label: 5-min walk to Soaring Eagle Express}
+  - chapter: "Driveway, garage & private deck"
+    text: >-
+      Each home is truly your own, with a private driveway, a garage, and a private deck. That's a
+      rare find on a mountain full of condos.
+    photos:
+      - timbers-log-home-driveway-view.jpg
+      - {file: timbers-front-balconies-garage.jpg, cue: a garage, label: Driveway & garage}
+      - {file: timbers-covered-deck-and-view.jpg, cue: private deck, label: Private deck}
+      - {file: timbers-log-home-and-covered-porch.jpg, cue: rare find}
+  - chapter: "Inside the homes"
+    text: >-
+      Inside, it's all warm wood, big windows, and mountain views.
+    photos:
+      - Sunlit winter cabin with snowy views.png
+      - {file: Sunlit winter cabin dining view.png, cue: warm wood}
+      - {file: Sunny winter cabin view through glass.png, cue: big windows}
+      - {file: Sunlit Winter Cabin with Snowy Views (1).png, cue: mountain views}
+  - chapter: "Skiing & riding"
+    text: >-
+      Skiers and riders can walk to the lift in about five minutes, and two rental shops next door make
+      gearing up easy.
+    photos:
+      - /Snowshoe/EDITED/snowshoe-soaring-eagle-express-skiers-and-snowboarders.jpg
+      - {file: /Snowshoe/EDITED/snowshoe-ballhooter-and-soaring-eagle-trail-signs.jpg, cue: two rental shops, label: Rental shops next door}
+  - chapter: "10 Prime & Hoots"
+    text: >-
+      When the day's done, 10 Prime and Hoots are next door, too, so dinner is a short stroll away.
+    photos:
+      - {file: /10-Prime/EDITED/10-prime-exterior-sign.jpg, label: 10 Prime next door}
+      - {file: /10-Prime/EDITED/10-prime-steak-with-herb-butter.jpg, cue: and Hoots}
+      - {file: /Hoots/EDITED/hoots-deck-and-soaring-eagle-lift.jpg, cue: "next door, too", label: Hoots next door}
+      - {file: /Hoots/EDITED/hoots-dining-room-with-guests.jpg, cue: short stroll}
+  - chapter: "Free shuttle & parking"
+    text: >-
+      Want to explore the rest of the resort? The free shuttle stops next to Timbers, and a public
+      parking lot next door gives you plenty of overflow parking for friends and family.
+    photos:
+      - timbers-aerial-view.jpg
+      - {file: timbers-bus-stop-shelter.jpg, cue: free shuttle, label: Free shuttle stop}
+      - {file: timbers-aerial-arrival-and-parking.jpg, cue: public, label: Overflow parking next door}
+  - chapter: "Buying & renting at Timbers"
+    text: >-
+      In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
+      rental management company that operates in most of the buildings across the resort, so I can
+      tell you how these homes actually perform. To see what's for sale at Timbers, check the link
+      below. I'm Chris, broker with Snowshoe Premier Realty. Questions? Call me at 301-501-7231.
+    photos:
+      - timbers-aerial-green-roofs.jpg
+      - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg, cue: across the resort}
+      - {file: Sunlit winter cabin with snowy views.png, cue: actually perform}
+      - {file: timbers-front-exterior-elevated.jpg, cue: for sale}
+      - {file: timbers-entrance-sign-aerial.jpg, cue: broker with}
+      - {file: timbers-covered-porch-exterior.jpg, cue: Call me}
