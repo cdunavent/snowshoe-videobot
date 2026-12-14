@@ -1,0 +1,99 @@
+name: Wabasso
+imagekit_folder: /Wabasso/EDITED
+voice: Chris 1
+music: blue-ridge-mountain
+history_item_id:
+youtube:
+  title: "Wabasso Snowshoe WV Condo Tour | Gated Townhome-Style Condos Near Upper Flume"
+  community_url: https://www.snowshoemtnhomes.com/wabasso/
+  description: |
+    A quick tour of Wabasso at Snowshoe Mountain, WV: a gated community of 24 townhome-style condos on South Mountain, tucked into the forest near Upper Flume and Flume Shack. Two- and three-bedroom homes, each with its own deck and covered parking underneath, plus a community fire pit and a bike wash rack. The slopes are a short walk away, and the Wabasso shuttle stop connects you to the Village.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental management company here on the mountain, so I can tell you how these condos perform as rentals and what kind of rental income they can generate.
+  faq:
+    - q: How many homes are in Wabasso?
+      a: Wabasso is a gated community of 24 townhome-style condos on South Mountain.
+    - q: How many bedrooms do Wabasso condos have?
+      a: Two and three bedrooms.
+    - q: Is Wabasso close to the slopes?
+      a: Yes. The slopes are a short walk away, near Upper Flume and Flume Shack.
+    - q: Is there parking at Wabasso?
+      a: Each home has covered parking right underneath, plus its own deck.
+    - q: How do you get to the Village from Wabasso?
+      a: Walk over, or take the resort shuttle from the Wabasso stop.
+  tags: [Wabasso Snowshoe, Wabasso condos, Snowshoe WV condos, Snowshoe townhomes, Snowshoe condos for sale, South Mountain Snowshoe, Upper Flume, Flume Shack, Snowshoe Premier Realty, vacation rental investment]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiTrip]
+  category: 19   # Travel & Events
+  thumbnail_photo: wabasso-winter-townhomes-aerial.jpg
+  thumbnail_text: "Wabasso"
+  thumbnail_sub: "Gated Condos in the Trees"
+title_card:
+  line1: Wabasso
+  line2: South Mountain · Snowshoe, WV
+  seconds: 6
+endcard_photo: /Snowshoe/EDITED/snowshoe-basin-winter-aerial.jpg
+hook:
+  shots:
+    - {photo: Snowy Wabasso Forest Entrance.jpg, text: "Tucked in\nthe trees.", seconds: 1.1}
+    - {photo: Snowy Apres-Ski by the Firepit.jpg, text: "Fire pit\nnights.", seconds: 1.1}
+    - {photo: /Snowshoe/EDITED/snowshoe-snowy-chairlift-slopes-homes-aerial.jpg, text: "Near the\nslopes.", seconds: 1.1}
+# Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
+sections:
+  - chapter: "A hideaway in the trees"
+    text: >-
+      Looking for a quiet spot in the trees, close to the action? Wabasso is a gated community of
+      twenty-four townhome-style condos on South Mountain, tucked into the forest near Upper Flume and
+      Flume Shack.
+    photos:
+      - wabasso-winter-townhomes-aerial.jpg
+      - {file: Snowy Ski Resort Entrance.jpg, cue: gated, label: Gated community}
+      - {file: wabasso-winter-neighborhood-aerial.jpg, cue: twenty-four, label: 24 townhome-style condos}
+      - {file: Mountain Cabins Along a Forest Road.jpg, cue: tucked into}
+      - {file: /Flume-Shack/EDITED/flume-shack-snowy-slope-side-view.jpg, cue: Upper Flume}
+  - chapter: "Two- and three-bedroom homes"
+    text: >-
+      The homes have two and three bedrooms, and many feature warm wood finishes, stone fireplaces,
+      and kitchens with granite counters, with room for the whole family.
+    photos:
+      - {file: wabasso-bedroom-iron-bed-balcony.jpg, label: 2 & 3 bedrooms}
+      - {file: wabasso-dining-table-and-fireplace.jpg, cue: warm wood}
+      - {file: wabasso-living-room-stone-fireplace.jpg, cue: stone fireplaces}
+      - {file: wabasso-kitchen-range-and-granite-counters.jpg, cue: granite}
+  - chapter: "Decks & covered parking"
+    text: >-
+      Each home has its own deck, plus covered parking right underneath, so unloading skis and
+      groceries is easy, even on a snowy day.
+    photos:
+      - {file: wabasso-exterior-stairs-and-raised-deck.jpg, label: Private decks}
+      - {file: wabasso-exterior-deck-covered-parking.jpg, cue: covered parking, label: Covered parking}
+  - chapter: "Fire pit & bike wash"
+    text: >-
+      The community fire pit is a great place to gather after a day on the mountain, and in summer,
+      mountain bikers can use the bike wash rack.
+    photos:
+      - {file: firepit_original_subtle_enhancement.jpg, label: Community fire pit}
+      - {file: Forest Bike Wash Rack with Mountain Bike.jpg, cue: mountain bikers, label: Bike wash rack}
+  - chapter: "Getting around"
+    text: >-
+      The slopes are a short walk away, with Flume Shack close by. For the Village, walk over or hop on
+      the shuttle at the Wabasso stop.
+    photos:
+      - wabasso-snowshoe-resort-aerial.jpg
+      - {file: /Flume-Shack/EDITED/flume-shack-skiers-at-outdoor-bar.jpg, cue: Flume Shack}
+      - {file: /Snowshoe/EDITED/snowshoe-village-winter-courtyard-aerial.jpg, cue: Village}
+      - {file: Snowy Wabasso Bus Stop Gathering.jpg, cue: shuttle, label: Wabasso shuttle stop}
+  - chapter: "Buying & renting at Wabasso"
+    text: >-
+      In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
+      rental management company that operates in most of the buildings across the resort, so I can
+      tell you how these condos perform as rentals and what kind of rental income they can generate.
+      To see what's for sale at Wabasso, check the link below. I'm Chris, broker with Snowshoe
+      Premier Realty. Questions? Call me at 301-501-7231.
+    photos:
+      - /Snowshoe/EDITED/snowshoe-village-winter-aerial.jpg
+      - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg, cue: across the resort}
+      - {file: wabasso-pine-bathroom-glass-tub.jpg, cue: perform as rentals}
+      - {file: wabasso-winter-townhome-balcony.jpg, cue: for sale}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-village-ridge-ski-trails-aerial.jpg, cue: broker with}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-mountain-valley-aerial.jpg, cue: Call me}
