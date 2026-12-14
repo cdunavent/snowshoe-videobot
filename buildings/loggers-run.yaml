@@ -1,0 +1,101 @@
+name: Loggers Run
+imagekit_folder: /Loggers-Run/EDITED
+voice: Chris 1
+music: banjo-romp
+history_item_id:
+youtube:
+  title: "Loggers Run Snowshoe WV Townhome Tour | Ski-In/Ski-Out Log Homes on Upper Flume"
+  community_url: https://www.snowshoemtnhomes.com/loggers-run/
+  description: |
+    A quick tour of Loggers Run at Snowshoe Mountain, WV: 24 ski-in/ski-out log townhomes on South Mountain, beside Upper Flume, a green run served by the Soaring Eagle Express lift. Four- and five-bedroom homes (some with six), single-car garages, private decks and hot tubs, and a community fire pit. The Village is a short walk away, the Wabasso shuttle stop is near the north entrance, and Flume Shack is just down the trail.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental management company here on the mountain, so I can tell you how these homes perform as rentals and what kind of rental income they can generate.
+  faq:
+    - q: Is Loggers Run ski-in/ski-out?
+      a: Yes. The townhomes sit beside Upper Flume, a green run served by the Soaring Eagle Express lift.
+    - q: How big are the Loggers Run townhomes?
+      a: Four and five bedrooms, with some marketed as six bedrooms, plus single-car garages.
+    - q: Do Loggers Run townhomes have hot tubs?
+      a: Yes, each home has a private deck and hot tub, and the community has its own fire pit.
+    - q: How do you get to the Village from Loggers Run?
+      a: The Village is a short walk away, and the Wabasso shuttle stop is near the north entrance.
+    - q: What's near Loggers Run?
+      a: Flume Shack is just down the trail, and the Soaring Eagle Express lift serves Upper Flume.
+  tags: [Loggers Run Snowshoe, Snowshoe WV townhomes, Snowshoe log homes, ski in ski out townhome West Virginia, Snowshoe townhomes for sale, Upper Flume, Soaring Eagle Express, Flume Shack, Snowshoe Premier Realty, vacation rental investment]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiInSkiOut]
+  category: 19   # Travel & Events
+  thumbnail_photo: loggers-run-snowy-townhomes.jpg
+  thumbnail_text: "Loggers\nRun"
+  thumbnail_sub: "Ski-in / Ski-out Log Townhomes"
+title_card:
+  line1: Loggers Run
+  line2: South Mountain · Snowshoe, WV
+  seconds: 6
+endcard_photo: loggers-run-aerial-townhomes-and-lake.jpg
+hook:
+  shots:
+    - {photo: loggers-run-snowy-townhomes.jpg, text: "Ski-in.\nSki-out.", seconds: 1.1}
+    - {photo: loggers-run-king-bedroom.jpg, text: "Up to six\nbedrooms.", seconds: 1.1}
+    - {photo: loggers-run-woodland-fire-pit.jpg, text: "Hot tubs &\na fire pit.", seconds: 1.1}
+# Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
+sections:
+  - chapter: "Ski-in/ski-out log townhomes"
+    text: >-
+      Looking for room to spread out, right on the slopes? Loggers Run is a community of twenty-four
+      ski-in, ski-out log townhomes on South Mountain, beside Upper Flume, a green run served by the
+      Soaring Eagle Express lift.
+    photos:
+      - loggers-run-aerial-slope-and-townhomes.jpg
+      - {file: loggers-run-aerial-townhomes-and-lake.jpg, cue: twenty-four, label: 24 log townhomes}
+      - {file: loggers-run-ski-trail-and-stairs.jpg, cue: ski-in, label: Ski-in / ski-out}
+      - {file: loggers-run-aerial-ski-trails.jpg, cue: Upper Flume}
+      - {file: /Soaring-Eagle/EDITED/soaring-eagle-lodge-tower-and-winter-lift.jpg, cue: Soaring Eagle Express}
+  - chapter: "Space for big groups"
+    text: >-
+      These are big homes, with four and five bedrooms, and some with six, plus single-car garages,
+      so they're a natural fit for large families and groups.
+    photos:
+      - loggers-run-king-bedroom.jpg
+      - {file: loggers-run-playroom-and-arcade.jpg, cue: some with six, label: Four to six bedrooms}
+      - {file: loggers-run-snowy-townhomes.jpg, cue: garages, label: Single-car garages}
+      - {file: loggers-run-townhomes-and-sign.jpg, cue: large families}
+  - chapter: "Decks, hot tubs & fire pit"
+    text: >-
+      Each home has a private deck and hot tub, and the community has its own fire pit, with mountain
+      trails close by for summer.
+    photos:
+      - {file: loggers-run-townhomes-trailside.jpg, label: Private decks & hot tubs}
+      - {file: loggers-run-woodland-fire-pit.jpg, cue: fire pit}
+      - {file: loggers-run-entrance-sign.jpg, cue: mountain trails}
+  - chapter: "Getting around"
+    text: >-
+      The Village is a short walk away, and the Wabasso shuttle stop is near the north entrance. When
+      skiers and riders need a break, Flume Shack is just down the trail.
+    photos:
+      - /Snowshoe/EDITED/snowshoe-village-winter-walkway-to-slopes.jpg
+      - {file: "/Wabasso/EDITED/Snowy Wabasso Bus Stop Gathering.jpg", cue: Wabasso, label: Wabasso shuttle stop}
+      - {file: /Flume-Shack/EDITED/flume-shack-skiers-at-outdoor-bar.jpg, cue: need a break, label: Flume Shack down the trail}
+      - {file: /Flume-Shack/EDITED/flume-shack-snowy-slope-side-view.jpg, cue: just down}
+  - chapter: "Why renters love it"
+    text: >-
+      For renters, it's the best of both worlds: the space and privacy of a mountain home, with skiing
+      and riding right outside the door.
+    photos:
+      - loggers-run-townhomes-trailside.jpg
+      - {file: loggers-run-playroom-and-arcade.jpg, cue: space and privacy}
+      - {file: loggers-run-ski-trail-and-stairs.jpg, cue: skiing and riding}
+  - chapter: "Buying & renting at Loggers Run"
+    text: >-
+      In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
+      rental management company that operates in most of the buildings across the resort, so I can
+      tell you how these homes perform as rentals and what kind of rental income they can generate.
+      To see what's for sale at Loggers Run, check the link below. I'm Chris, broker with Snowshoe
+      Premier Realty. Questions? Call me at 301-501-7231.
+    photos:
+      - loggers-run-townhomes-and-sign.jpg
+      - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg, cue: across the resort}
+      - {file: loggers-run-king-bedroom.jpg, cue: perform as rentals}
+      - {file: loggers-run-aerial-townhomes-and-lake.jpg, cue: for sale}
+      - {file: loggers-run-entrance-sign.jpg, cue: broker with}
+      - {file: loggers-run-snowy-townhomes.jpg, cue: Call me}
