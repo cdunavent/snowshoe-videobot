@@ -31,12 +31,15 @@ title_card:
   line1: Loggers Run
   line2: South Mountain · Snowshoe, WV
   seconds: 6
-endcard_photo: loggers-run-aerial-townhomes-and-lake.jpg
+endcard_photo: /Snowshoe/EDITED/snowshoe-frosted-mountain-ridges-aerial.jpg
 hook:
   shots:
-    - {photo: loggers-run-snowy-townhomes.jpg, text: "Ski-in.\nSki-out.", seconds: 1.1}
-    - {photo: loggers-run-king-bedroom.jpg, text: "Four & five\nbedrooms.", seconds: 1.1}
-    - {photo: loggers-run-woodland-fire-pit.jpg, text: "Decks &\na fire pit.", seconds: 1.1}
+    - {photo: /Snowshoe/EDITED/snowshoe-snowy-lift-line-and-trails-aerial.jpg, text: "Ski-in.
+Ski-out.", seconds: 1.1}
+    - {photo: /Snowshoe/EDITED/snowshoe-winter-townhomes-village-ski-runs-aerial.jpg, text: "Room for
+the whole crew.", seconds: 1.1}
+    - {photo: /Flume-Shack/EDITED/flume-shack-outdoor-bar-seating.jpg, text: "Steps from
+Flume Shack.", seconds: 1.1}
 # Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
 sections:
   - chapter: "Ski-in/ski-out townhomes"
@@ -45,8 +48,8 @@ sections:
       ski-in, ski-out townhomes on South Mountain, beside Upper Flume, a green run served by the
       Soaring Eagle Express lift.
     photos:
-      - loggers-run-aerial-slope-and-townhomes.jpg
-      - {file: loggers-run-aerial-townhomes-and-lake.jpg, cue: twenty-four, label: 24 townhomes}
+      - /Snowshoe/EDITED/snowshoe-slope-side-homes-and-skiers-winter-aerial.jpg
+      - {file: loggers-run-aerial-slope-and-townhomes.jpg, cue: twenty-four, label: 24 townhomes}
       - {file: loggers-run-ski-trail-and-stairs.jpg, cue: ski-in, label: Ski-in / ski-out}
       - {file: loggers-run-aerial-ski-trails.jpg, cue: Upper Flume}
       - {file: /Soaring-Eagle/EDITED/soaring-eagle-lodge-tower-and-winter-lift.jpg, cue: Soaring Eagle Express}
@@ -66,24 +69,24 @@ sections:
     photos:
       - {file: loggers-run-townhomes-trailside.jpg, label: Private decks}
       - {file: loggers-run-woodland-fire-pit.jpg, cue: fire pit}
-      - {file: loggers-run-entrance-sign.jpg, cue: mountain trails}
+      - {file: /Snowshoe/EDITED/snowshoe-summer-ski-trails-forested-mountain-aerial.jpg, cue: mountain trails}
   - chapter: "Getting around"
     text: >-
       The Village is a short walk away, and the Wabasso shuttle stop is near the north entrance. When
       skiers and riders need a break, Flume Shack is just down the trail.
     photos:
-      - /Snowshoe/EDITED/snowshoe-village-winter-walkway-to-slopes.jpg
+      - /Snowshoe/EDITED/snowshoe-village-winter-courtyard-aerial.jpg
       - {file: "/Wabasso/EDITED/Snowy Wabasso Bus Stop Gathering.jpg", cue: Wabasso, label: Wabasso shuttle stop}
       - {file: /Flume-Shack/EDITED/flume-shack-skiers-at-outdoor-bar.jpg, cue: need a break, label: Flume Shack down the trail}
-      - {file: /Flume-Shack/EDITED/flume-shack-snowy-slope-side-view.jpg, cue: just down}
+      - {file: /Flume-Shack/EDITED/flume-shack-skiers-at-service-window.jpg, cue: just down}
   - chapter: "Why renters love it"
     text: >-
       For renters, it's the best of both worlds: the space and privacy of a mountain home, with skiing
       and riding right outside the door.
     photos:
-      - loggers-run-townhomes-trailside.jpg
-      - {file: loggers-run-playroom-and-arcade.jpg, cue: space and privacy}
-      - {file: loggers-run-ski-trail-and-stairs.jpg, cue: skiing and riding}
+      - /Snowshoe/EDITED/snowshoe-winter-chalets-and-mountain-valley-aerial.jpg
+      - {file: loggers-run-entrance-sign.jpg, cue: space and privacy}
+      - {file: /Snowshoe/EDITED/snowshoe-snowy-chairlift-slopes-homes-aerial.jpg, cue: skiing and riding}
   - chapter: "Buying & renting at Loggers Run"
     text: >-
       In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
@@ -92,10 +95,10 @@ sections:
       To see what's for sale at Loggers Run, check the link below. I'm Chris, broker with Snowshoe
       Premier Realty. Questions? Call me at 301-501-7231.
     photos:
-      - loggers-run-townhomes-and-sign.jpg
+      - /Snowshoe/EDITED/snowshoe-village-winter-aerial.jpg
       - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
       - {file: /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg, cue: across the resort}
-      - {file: loggers-run-king-bedroom.jpg, cue: perform as rentals}
+      - {file: /Snowshoe/EDITED/snowshoe-snowmaking-and-slopeside-homes-aerial.jpg, cue: perform as rentals}
       - {file: loggers-run-aerial-townhomes-and-lake.jpg, cue: for sale}
-      - {file: loggers-run-entrance-sign.jpg, cue: broker with}
-      - {file: loggers-run-snowy-townhomes.jpg, cue: Call me}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-village-ridge-ski-trails-aerial.jpg, cue: broker with}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-mountain-valley-aerial.jpg, cue: Call me}
