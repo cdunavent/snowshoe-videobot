@@ -24,3 +24,28 @@ tracks:
     by: Caffeine_Creek_Band
     mood: fast, cheerful banjo
     url: https://cdn.pixabay.com/download/audio/2022/04/16/audio_89496d5892.mp3
+  # Batch 2 (2026-12-14): same checks: Pixabay page shows no "Content ID Registered", no AI-generated label
+  - name: blue-ridge-mountain
+    by: Acousticeg
+    mood: guitar and fiddle, Appalachian
+    url: https://cdn.pixabay.com/download/audio/2024/01/03/audio_51c3fcf50a.mp3
+  - name: folk-guitar-optimistic
+    by: 331music
+    mood: bright, optimistic folk guitar
+    url: https://cdn.pixabay.com/download/audio/2026/08/11/audio_5b39c7aa21.mp3
+  - name: autumn-acoustic-guitar
+    by: YuraSoop
+    mood: gentle, adventurous acoustic
+    url: https://cdn.pixabay.com/download/audio/2026/08/29/audio_6a30e4095f.mp3
+  - name: wanderlust-indie-folk
+    by: 331music
+    mood: upbeat road-trip indie folk
+    url: https://cdn.pixabay.com/download/audio/2026/08/12/audio_b53bb9a3ce.mp3
+  - name: piano-and-strings
+    by: Pixabay (modern classical)
+    mood: elegant piano and strings
+    url: https://cdn.pixabay.com/download/audio/2026/10/23/audio_638a664a8e.mp3
+  - name: folk-acoustic-guitar
+    by: YuraSoop
+    mood: warm, beautiful folk guitar
+    url: https://cdn.pixabay.com/download/audio/2025/09/29/audio_85ebb0324e.mp3
