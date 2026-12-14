@@ -48,8 +48,8 @@ sections:
       ski-in, ski-out townhomes on South Mountain, beside Upper Flume, a green run served by the
       Soaring Eagle Express lift.
     photos:
-      - /Snowshoe/EDITED/snowshoe-slope-side-homes-and-skiers-winter-aerial.jpg
-      - {file: loggers-run-aerial-slope-and-townhomes.jpg, cue: twenty-four, label: 24 townhomes}
+      - loggers-run-aerial-slope-and-townhomes.jpg
+      - {file: loggers-run-aerial-townhomes-and-lake.jpg, cue: twenty-four, label: 24 townhomes}
       - {file: loggers-run-ski-trail-and-stairs.jpg, cue: ski-in, label: Ski-in / ski-out}
       - {file: loggers-run-aerial-ski-trails.jpg, cue: Upper Flume}
       - {file: /Soaring-Eagle/EDITED/soaring-eagle-lodge-tower-and-winter-lift.jpg, cue: Soaring Eagle Express}
@@ -58,16 +58,17 @@ sections:
       These are big homes, with four and five bedrooms, plus single-car garages,
       so they're a natural fit for large families and groups.
     photos:
-      - loggers-run-king-bedroom.jpg
-      - {file: loggers-run-playroom-and-arcade.jpg, cue: five bedrooms, label: 4 & 5 bedrooms}
-      - {file: loggers-run-snowy-townhomes.jpg, cue: garages, label: Single-car garages}
-      - {file: loggers-run-townhomes-and-sign.jpg, cue: large families}
+      - loggers-run-dining-table-stone-fireplace.jpg
+      - {file: loggers-run-king-bedroom.jpg, cue: four and five, label: 4 & 5 bedrooms}
+      - {file: loggers-run-garage-wall-racks.jpg, cue: garages, label: Single-car garages}
+      - {file: loggers-run-playroom-and-arcade.jpg, cue: large families}
   - chapter: "Decks & fire pit"
     text: >-
       Each home has a private deck, many with hot tubs, and the community has its own fire pit, with mountain
       trails close by for summer.
     photos:
       - {file: loggers-run-townhomes-trailside.jpg, label: Private decks}
+      - {file: loggers-run-steaming-hot-tub-snowy-deck.jpg, cue: hot tubs}
       - {file: loggers-run-woodland-fire-pit.jpg, cue: fire pit}
       - {file: /Snowshoe/EDITED/snowshoe-summer-ski-trails-forested-mountain-aerial.jpg, cue: mountain trails}
   - chapter: "Getting around"
@@ -84,8 +85,8 @@ sections:
       For renters, it's the best of both worlds: the space and privacy of a mountain home, with skiing
       and riding right outside the door.
     photos:
-      - /Snowshoe/EDITED/snowshoe-winter-chalets-and-mountain-valley-aerial.jpg
-      - {file: loggers-run-entrance-sign.jpg, cue: space and privacy}
+      - loggers-run-bathroom-jetted-tub-granite-vanity.jpg
+      - {file: loggers-run-pine-bedroom-black-sleigh-bed.jpg, cue: space and privacy}
       - {file: /Snowshoe/EDITED/snowshoe-snowy-chairlift-slopes-homes-aerial.jpg, cue: skiing and riding}
   - chapter: "Buying & renting at Loggers Run"
     text: >-
@@ -95,10 +96,10 @@ sections:
       To see what's for sale at Loggers Run, check the link below. I'm Chris, broker with Snowshoe
       Premier Realty. Questions? Call me at 301-501-7231.
     photos:
-      - /Snowshoe/EDITED/snowshoe-village-winter-aerial.jpg
+      - loggers-run-entrance-sign.jpg
       - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
       - {file: /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg, cue: across the resort}
-      - {file: /Snowshoe/EDITED/snowshoe-snowmaking-and-slopeside-homes-aerial.jpg, cue: perform as rentals}
-      - {file: loggers-run-aerial-townhomes-and-lake.jpg, cue: for sale}
+      - {file: loggers-run-townhomes-and-sign.jpg, cue: perform as rentals}
+      - {file: loggers-run-snowy-townhomes.jpg, cue: for sale}
       - {file: /Snowshoe/EDITED/snowshoe-winter-village-ridge-ski-trails-aerial.jpg, cue: broker with}
       - {file: /Snowshoe/EDITED/snowshoe-winter-mountain-valley-aerial.jpg, cue: Call me}
