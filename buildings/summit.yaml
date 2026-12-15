@@ -86,11 +86,11 @@ sections:
       To see what's for sale at Summit, check the link below. I'm Chris, broker with Snowshoe
       Premier Realty. Questions? Call me at 301-501-7231.
     photos:
-      - summit-condos-aerial-mountain-view.jpg
+      - /Snowshoe/EDITED/snowshoe-village-winter-aerial.jpg
       - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
       - {file: /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg, cue: across the resort}
       - {file: summit-winter-aerial.jpg, cue: perform as rentals}
       - {file: summit-bathroom-tub-striped-curtain.jpg, cue: rental income}
       - {file: summit-dining-room-window-and-tree.jpg, cue: for sale}
-      - {file: summit-summer-building-mountain-view.jpg, cue: broker with}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-village-ridge-ski-trails-aerial.jpg, cue: broker with}
       - {file: summit-stone-seating-firewood.jpg, cue: Call me}
