@@ -77,8 +77,7 @@ sections:
       For families and groups, Summit means plenty of room and an easy walk to dinner in the Village.
     photos:
       - summit-living-room-blue-sofa.jpg
-      - {file: summit-aerial-rooftops-valley-view.jpg, cue: easy walk}
-      - {file: /Snowshoe/EDITED/snowshoe-village-winter-courtyard-aerial.jpg, cue: dinner in}
+      - {file: /Snowshoe/EDITED/snowshoe-village-winter-courtyard-aerial.jpg, cue: easy walk}
   - chapter: "Buying & renting at Summit"
     text: >-
       In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
