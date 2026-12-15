@@ -7,14 +7,14 @@ youtube:
   title: "Treetop Snowshoe WV Townhome Tour | Gated Townhomes a Short Walk to the Village"
   community_url: https://www.snowshoemtnhomes.com/treetop/
   description: |
-    A quick tour of Treetop at Snowshoe Mountain, WV: a gated community of townhomes tucked into the trees, a short walk from Snowshoe Village and the slopes. Mostly two- and three-bedroom homes, many with decks looking out into the forest. The community has a fire pit with grills and seating, a basketball court, a picnic area with a vintage chairlift bench, its own shuttle stop and access to the mountaintop walking path, with Wildcat Provisions and Flume Shack close by.
+    A quick tour of Treetop at Snowshoe Mountain, WV: a gated community of townhomes tucked into the trees, a short walk from Snowshoe Village and the slopes. Mostly two- and three-bedroom homes; many have decks, and most units have wooded views. The community has a fire pit with grills and seating, a basketball court, a picnic area with a vintage chairlift bench, its own shuttle stop and access to the mountaintop walking path, with Wildcat Provisions and Flume Shack close by.
 
     I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental management company here on the mountain, so I can tell you how these homes perform as rentals and what kind of rental income they can generate.
   faq:
     - q: Is Treetop gated?
       a: Yes. Treetop is a gated community of townhomes tucked into the trees.
     - q: How many bedrooms do Treetop townhomes have?
-      a: Most homes have two or three bedrooms, many with decks looking out into the forest.
+      a: Most homes have two or three bedrooms. Many have decks, and most units have wooded views.
     - q: How far is Treetop from the Village?
       a: A short walk to Snowshoe Village and the slopes, and Treetop has its own shuttle stop.
     - q: What amenities does Treetop have?
@@ -48,15 +48,15 @@ sections:
       - {file: treetop-resort-location-aerial.jpg, cue: short walk}
   - chapter: "Two- and three-bedroom townhomes"
     text: >-
-      Most homes have two or three bedrooms, with cozy living rooms, kitchens made for family meals,
-      and many with decks looking out into the forest.
+      Most homes have two or three bedrooms, with cozy living rooms and kitchens made for family meals.
+      Many have decks, and most units have wooded views.
     photos:
       - {file: treetop-blue-bedroom-wood-bed.jpg, label: 2 & 3 bedrooms}
       - {file: treetop-living-room-ski-art.jpg, cue: cozy living}
       - {file: treetop-green-kitchen-stainless-range.jpg, cue: kitchens}
       - {file: treetop-kitchen-and-dining-table.jpg, cue: family meals}
-      - {file: treetop-sunny-deck-blue-chairs-grill.jpg, cue: decks, label: Decks in the trees}
-      - {file: treetop-aerial-townhome-decks.jpg, cue: forest}
+      - {file: treetop-sunny-deck-blue-chairs-grill.jpg, cue: Many have decks, label: Private decks}
+      - {file: treetop-aerial-townhome-decks.jpg, cue: wooded views, label: Wooded views}
   - chapter: "Fire pit, grills & basketball"
     text: >-
       The community has a fire pit with grills and plenty of seating, a basketball court, and a picnic
