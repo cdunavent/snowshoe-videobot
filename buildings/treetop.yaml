@@ -34,7 +34,7 @@ hook:
   shots:
     - {photo: treetop-snowy-firepit-seating.jpg, text: "Fire pit\nnights.", seconds: 1.1}
     - {photo: treetop-living-room-stone-fireplace.jpg, text: "Cozy\nnights in.", seconds: 1.1}
-    - {photo: treetop-aerial-valley-view.jpg, text: "Near the\nVillage.", seconds: 1.1}
+    - {photo: /Snowshoe/EDITED/snowshoe-village-winter-courtyard-aerial.jpg, text: "Near the\nVillage.", seconds: 1.1}
 # Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
 sections:
   - chapter: "A gated hideaway near the Village"
