@@ -4,10 +4,10 @@ voice: Chris 1
 music: wanderlust-indie-folk
 history_item_id:
 youtube:
-  title: "Summit Snowshoe WV Condo Tour | 3-Bedroom Condos with Mountain Views Near the Village"
+  title: "Summit Snowshoe WV Condo Tour | 3-Bedroom Condos Near the Village"
   community_url: https://www.snowshoemtnhomes.com/the-summit/
   description: |
-    A quick tour of Summit at Snowshoe Mountain, WV: three-bedroom condos just across Snowshoe Drive, within walking distance of the Village and the slopes. Private balconies or decks, every unit facing west with big mountain views (top-floor units can enjoy great sunset views), plus a fire pit area, a picnic area with mountain views, and a bike wash station for summer riders. Every unit has a fireplace, a mudroom for ski gear, and its own washer and dryer.
+    A quick tour of Summit at Snowshoe Mountain, WV: three-bedroom condos just across Snowshoe Drive, within walking distance of the Village and the slopes. Every unit has a private balcony or deck facing west (some top-floor units enjoy big mountain views), plus a fire pit area, a picnic area with mountain views, and a bike wash station for summer riders. Every unit has a fireplace, a mudroom for ski gear, and its own washer and dryer.
 
     I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental management company here on the mountain, so I can tell you how these condos perform as rentals and what kind of rental income they can generate.
   faq:
@@ -16,7 +16,7 @@ youtube:
     - q: How far is Summit from the Village?
       a: Summit is just across Snowshoe Drive, within walking distance of the Village and the slopes.
     - q: Do Summit condos have balconies?
-      a: Units have private balconies or decks, and every unit faces west with big mountain views. Top-floor units can enjoy great sunset views.
+      a: Every unit has a private balcony or deck facing west, and some top-floor units enjoy big mountain views.
     - q: What amenities does Summit have?
       a: A fire pit area, a picnic area with mountain views, and a bike wash station.
   tags: [Summit Snowshoe, The Summit Snowshoe WV, Snowshoe condos, 3 bedroom condo Snowshoe, Snowshoe condos for sale, Snowshoe Village, Snowshoe real estate, Snowshoe Premier Realty, vacation rental investment]
@@ -24,7 +24,7 @@ youtube:
   category: 19   # Travel & Events
   thumbnail_photo: summit-snowy-deck-mountain-sunset.jpg
   thumbnail_text: "Summit"
-  thumbnail_sub: "3 Bedrooms & Big Views"
+  thumbnail_sub: "3 Bedrooms Near the Village"
 title_card:
   line1: Summit
   line2: Near the Village · Snowshoe, WV
@@ -32,14 +32,14 @@ title_card:
 endcard_photo: /Snowshoe/EDITED/snowshoe-frosted-mountain-ridges-aerial.jpg
 hook:
   shots:
-    - {photo: summit-condos-aerial-mountain-view.jpg, text: "Big mountain\nviews.", seconds: 1.1}
+    - {photo: summit-condos-aerial-mountain-view.jpg, text: "Room to\nspread out.", seconds: 1.1}
     - {photo: summit-living-room-stone-fireplace.jpg, text: "Room for\nthe crew.", seconds: 1.1}
     - {photo: summit-winter-aerial-village.jpg, text: "Near the\nVillage.", seconds: 1.1}
 # Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
 sections:
   - chapter: "Room and views near the Village"
     text: >-
-      Looking for space and big mountain views, close to the Village? Summit offers three-bedroom condos
+      Looking for space, close to the Village? Summit offers three-bedroom condos
       just across Snowshoe Drive, within walking distance of the Village and the slopes.
     photos:
       - summit-summer-building-mountain-view.jpg
@@ -58,12 +58,12 @@ sections:
       - {file: summit-laundry-closet-washer-dryer.jpg, cue: washer and dryer, label: In-unit laundry}
   - chapter: "Balconies & sunsets"
     text: >-
-      Units have private balconies or decks, and every unit faces west, with big mountain views. Top-floor
-      units can enjoy great sunset views.
+      Every unit has a private balcony or deck facing west, and some top-floor units enjoy big mountain
+      views.
     photos:
       - {file: summit-walkway-guests-balconies.jpg, label: Private balconies}
-      - {file: summit-stone-fireplace-balcony-view.jpg, cue: faces west, label: West-facing views}
-      - {file: summit-snowy-deck-mountain-sunset.jpg, cue: Top-floor, label: Top-floor sunsets}
+      - {file: summit-stone-fireplace-balcony-view.jpg, cue: facing west, label: West-facing decks}
+      - {file: summit-snowy-deck-mountain-sunset.jpg, cue: top-floor, label: Top-floor views}
   - chapter: "Fire pit & bike wash"
     text: >-
       Outside, there's a fire pit area, a picnic area with mountain views, and a bike wash station for
@@ -74,11 +74,10 @@ sections:
       - {file: summit-bike-wash-cyclist.jpg, cue: bike wash, label: Bike wash station}
   - chapter: "Why renters love it"
     text: >-
-      For families and groups, Summit means plenty of room, big views, and an easy walk to dinner in
-      the Village.
+      For families and groups, Summit means plenty of room and an easy walk to dinner in the Village.
     photos:
       - summit-living-room-blue-sofa.jpg
-      - {file: summit-aerial-rooftops-valley-view.jpg, cue: big views}
+      - {file: summit-aerial-rooftops-valley-view.jpg, cue: easy walk}
       - {file: /Snowshoe/EDITED/snowshoe-village-winter-courtyard-aerial.jpg, cue: dinner in}
   - chapter: "Buying & renting at Summit"
     text: >-
