@@ -45,7 +45,7 @@ sections:
       - summit-summer-building-mountain-view.jpg
       - {file: summit-winter-aerial-mountain-view.jpg, cue: three-bedroom, label: 3-bedroom condos}
       - {file: summit-summer-aerial-parking-mountain-view.jpg, cue: Snowshoe Drive}
-      - {file: summit-condos-balconies-walkway.jpg, cue: walking distance, label: Walk to the Village}
+      - {file: /Snowshoe/EDITED/snowshoe-village-winter-walkway-to-slopes.jpg, cue: walking distance, label: Walk to the slopes}
   - chapter: "Three-bedroom condos"
     text: >-
       With three bedrooms, there's room for family and friends, and some units have stone fireplaces and
