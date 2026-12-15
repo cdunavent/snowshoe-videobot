@@ -22,14 +22,14 @@ youtube:
   tags: [Treetop Snowshoe, Treetop townhomes, Snowshoe WV townhomes, Snowshoe condos for sale, Snowshoe Village, Wildcat Provisions, Flume Shack, Snowshoe Premier Realty, vacation rental investment]
   hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiTrip]
   category: 19   # Travel & Events
-  thumbnail_photo: treetop-aerial-rooflines-mountain-backdrop.jpg
+  thumbnail_photo: treetop-winter-townhomes-with-deer.jpg
   thumbnail_text: "Treetop"
   thumbnail_sub: "Gated Townhomes in the Woods"
 title_card:
   line1: Treetop
   line2: Near the Village · Snowshoe, WV
   seconds: 6
-endcard_photo: treetop-overhead-townhomes-parking.jpg
+endcard_photo: treetop-winter-common-area-overview.jpg
 hook:
   shots:
     - {photo: treetop-snowy-firepit-seating.jpg, text: "Fire pit\nnights.", seconds: 1.1}
@@ -42,7 +42,7 @@ sections:
       Want a wooded retreat that's still close to everything? Treetop is a gated community of townhomes
       tucked into the trees, just a short walk from Snowshoe Village and the slopes.
     photos:
-      - treetop-aerial-rooflines-mountain-backdrop.jpg
+      - treetop-overhead-townhomes-parking.jpg
       - {file: "Snowy Treetop Gate, SUV with Skis.png", cue: gated, label: Gated community}
       - {file: treetop-frosted-forest-sign.jpg, cue: tucked into}
       - {file: treetop-resort-location-aerial.jpg, cue: short walk}
