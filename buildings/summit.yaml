@@ -32,9 +32,9 @@ title_card:
 endcard_photo: /Snowshoe/EDITED/snowshoe-frosted-mountain-ridges-aerial.jpg
 hook:
   shots:
-    - {photo: summit-bike-wash-platform-cyclist.jpg, text: "Ride all\nsummer.", seconds: 1.1}
-    - {photo: summit-living-room-stone-fireplace.jpg, text: "Room for\nthe crew.", seconds: 1.1}
-    - {photo: summit-winter-aerial-village.jpg, text: "Near the\nVillage.", seconds: 1.1}
+    - {photo: summit-kitchen-island-and-living-area.jpg, text: "Room for\nthe whole crew.", seconds: 1.1}
+    - {photo: summit-living-room-stone-fireplace.jpg, text: "A fireplace\nin every unit.", seconds: 1.1}
+    - {photo: summit-winter-aerial-village.jpg, text: "Walk to\nthe Village.", seconds: 1.1}
 # Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
 sections:
   - chapter: "Room near the Village"
@@ -89,7 +89,7 @@ sections:
       - summit-condos-aerial-mountain-view.jpg
       - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
       - {file: /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg, cue: across the resort}
-      - {file: summit-kitchen-island-and-living-area.jpg, cue: perform as rentals}
+      - {file: summit-winter-aerial.jpg, cue: perform as rentals}
       - {file: summit-bathroom-tub-striped-curtain.jpg, cue: rental income}
       - {file: summit-dining-room-window-and-tree.jpg, cue: for sale}
       - {file: summit-summer-building-mountain-view.jpg, cue: broker with}
