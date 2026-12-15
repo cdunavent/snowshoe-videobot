@@ -63,7 +63,7 @@ sections:
     photos:
       - {file: summit-stone-fireplace-balcony-view.jpg, label: Private balconies}
       - {file: summit-winter-aerial-mountain-view.jpg, cue: facing west, label: West-facing decks}
-      - {file: summit-snowy-deck-mountain-sunset.jpg, cue: top-floor, label: Top-floor views}
+      - {file: summit-aerial-rooftops-valley-view.jpg, cue: top-floor, label: Top-floor views}
   - chapter: "Fire pit & bike wash"
     text: >-
       Outside, there's a fire pit area, a picnic area with mountain views, and a bike wash station for
@@ -92,4 +92,4 @@ sections:
       - {file: summit-bathroom-tub-striped-curtain.jpg, cue: perform as rentals}
       - {file: summit-dining-room-window-and-tree.jpg, cue: for sale}
       - {file: /Snowshoe/EDITED/snowshoe-winter-village-ridge-ski-trails-aerial.jpg, cue: broker with}
-      - {file: summit-stone-seating-firewood.jpg, cue: Call me}
+      - {file: summit-snowy-deck-mountain-sunset.jpg, cue: Call me}
