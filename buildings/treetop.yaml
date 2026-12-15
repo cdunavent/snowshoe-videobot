@@ -1,0 +1,100 @@
+name: Treetop
+imagekit_folder: /Treetop/EDITED
+voice: Chris 1
+music: autumn-acoustic-guitar
+history_item_id:
+youtube:
+  title: "Treetop Snowshoe WV Townhome Tour | Gated Townhomes a Short Walk to the Village"
+  community_url: https://www.snowshoemtnhomes.com/treetop/
+  description: |
+    A quick tour of Treetop at Snowshoe Mountain, WV: a gated community of townhomes tucked into the trees, a short walk from Snowshoe Village and the slopes. Mostly two- and three-bedroom homes, many with decks looking out into the forest. The community has a fire pit with grills and seating, a basketball court, a picnic area with a vintage chairlift bench, its own shuttle stop and access to the mountaintop walking path, with Wildcat Provisions and Flume Shack close by.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental management company here on the mountain, so I can tell you how these homes perform as rentals and what kind of rental income they can generate.
+  faq:
+    - q: Is Treetop gated?
+      a: Yes. Treetop is a gated community of townhomes tucked into the trees.
+    - q: How many bedrooms do Treetop townhomes have?
+      a: Most homes have two or three bedrooms, many with decks looking out into the forest.
+    - q: How far is Treetop from the Village?
+      a: A short walk to Snowshoe Village and the slopes, and Treetop has its own shuttle stop.
+    - q: What amenities does Treetop have?
+      a: A fire pit with grills and seating, a basketball court, a picnic area with a vintage chairlift bench, and access to the mountaintop walking path.
+  tags: [Treetop Snowshoe, Treetop townhomes, Snowshoe WV townhomes, Snowshoe condos for sale, Snowshoe Village, Wildcat Provisions, Flume Shack, Snowshoe Premier Realty, vacation rental investment]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiTrip]
+  category: 19   # Travel & Events
+  thumbnail_photo: treetop-aerial-rooflines-mountain-backdrop.jpg
+  thumbnail_text: "Treetop"
+  thumbnail_sub: "Gated Townhomes in the Woods"
+title_card:
+  line1: Treetop
+  line2: Near the Village · Snowshoe, WV
+  seconds: 6
+endcard_photo: treetop-overhead-townhomes-parking.jpg
+hook:
+  shots:
+    - {photo: treetop-snowy-firepit-seating.jpg, text: "Fire pit\nnights.", seconds: 1.1}
+    - {photo: treetop-living-room-stone-fireplace.jpg, text: "Cozy\nnights in.", seconds: 1.1}
+    - {photo: treetop-aerial-valley-view.jpg, text: "Near the\nVillage.", seconds: 1.1}
+# Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
+sections:
+  - chapter: "A gated hideaway near the Village"
+    text: >-
+      Want a wooded retreat that's still close to everything? Treetop is a gated community of townhomes
+      tucked into the trees, just a short walk from Snowshoe Village and the slopes.
+    photos:
+      - treetop-aerial-rooflines-mountain-backdrop.jpg
+      - {file: "Snowy Treetop Gate, SUV with Skis.png", cue: gated, label: Gated community}
+      - {file: treetop-frosted-forest-sign.jpg, cue: tucked into}
+      - {file: treetop-resort-location-aerial.jpg, cue: short walk}
+  - chapter: "Two- and three-bedroom townhomes"
+    text: >-
+      Most homes have two or three bedrooms, with cozy living rooms, kitchens made for family meals,
+      and many with decks looking out into the forest.
+    photos:
+      - {file: treetop-blue-bedroom-wood-bed.jpg, label: 2 & 3 bedrooms}
+      - {file: treetop-living-room-ski-art.jpg, cue: cozy living}
+      - {file: treetop-green-kitchen-stainless-range.jpg, cue: kitchens}
+      - {file: treetop-kitchen-and-dining-table.jpg, cue: family meals}
+      - {file: treetop-sunny-deck-blue-chairs-grill.jpg, cue: decks, label: Decks in the trees}
+      - {file: treetop-aerial-townhome-decks.jpg, cue: forest}
+  - chapter: "Fire pit, grills & basketball"
+    text: >-
+      The community has a fire pit with grills and plenty of seating, a basketball court, and a picnic
+      area with a vintage chairlift bench.
+    photos:
+      - {file: treetop-firepit-grill-seating.jpg, label: Fire pit & grills}
+      - {file: treetop-apres-ski-firepit.jpg, cue: plenty of seating}
+      - {file: treetop-basketball-summer.jpg, cue: basketball, label: Basketball court}
+      - {file: treetop-vintage-chairlift-bench.jpg, cue: picnic, label: Chairlift bench picnic area}
+  - chapter: "Getting around"
+    text: >-
+      Treetop has its own shuttle stop and access to the mountaintop walking path, and Wildcat
+      Provisions and Flume Shack are close by.
+    photos:
+      - {file: treetop-snowy-shuttle-stop.jpg, label: Own shuttle stop}
+      - {file: /Snowshoe/EDITED/snowshoe-village-winter-walkway-to-slopes.jpg, cue: walking path}
+      - {file: /Snowshoe/EDITED/snowshoe-wildcat-grocery-winter-aerial.jpg, cue: Wildcat}
+      - {file: /Flume-Shack/EDITED/flume-shack-skiers-at-service-window.jpg, cue: Flume Shack}
+  - chapter: "Why renters love it"
+    text: >-
+      For families and groups, Treetop means quiet nights in the woods, with the Village and the slopes
+      just minutes away.
+    photos:
+      - treetop-double-bunk-room.jpg
+      - {file: treetop-winter-townhomes-with-deer.jpg, cue: quiet nights}
+      - {file: /Snowshoe/EDITED/snowshoe-village-winter-aerial.jpg, cue: minutes away}
+  - chapter: "Buying & renting at Treetop"
+    text: >-
+      In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
+      rental management company that operates in most of the buildings across the resort, so I can
+      tell you how these homes perform as rentals and what kind of rental income they can generate.
+      To see what's for sale at Treetop, check the link below. I'm Chris, broker with Snowshoe
+      Premier Realty. Questions? Call me at 301-501-7231.
+    photos:
+      - treetop-snow-covered-entrance.jpg
+      - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg, cue: across the resort}
+      - {file: treetop-coffee-bar-breakfast.jpg, cue: perform as rentals}
+      - {file: treetop-stacked-decks-grill.jpg, cue: for sale}
+      - {file: treetop-dining-room-window-and-door.jpg, cue: broker with}
+      - {file: treetop-snowshoe-wall-decor.jpg, cue: Call me}
