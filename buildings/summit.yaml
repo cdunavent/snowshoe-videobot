@@ -37,7 +37,7 @@ hook:
     - {photo: summit-winter-aerial-village.jpg, text: "Near the\nVillage.", seconds: 1.1}
 # Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
 sections:
-  - chapter: "Room and views near the Village"
+  - chapter: "Room near the Village"
     text: >-
       Looking for space, close to the Village? Summit offers three-bedroom condos
       just across Snowshoe Drive, within walking distance of the Village and the slopes.
@@ -56,7 +56,7 @@ sections:
       - {file: summit-living-room-fireplace-and-kitchen.jpg, cue: a fireplace, label: Fireplace in every unit}
       - {file: summit-entry-ski-storage-cubbies.jpg, cue: mudroom, label: Mudroom for ski gear}
       - {file: summit-laundry-closet-washer-dryer.jpg, cue: washer and dryer, label: In-unit laundry}
-  - chapter: "Balconies & sunsets"
+  - chapter: "West-facing balconies"
     text: >-
       Every unit has a private balcony or deck facing west, and some top-floor units enjoy big mountain
       views.
