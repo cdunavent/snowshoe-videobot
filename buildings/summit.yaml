@@ -61,8 +61,8 @@ sections:
       Every unit has a private balcony or deck facing west, and some top-floor units enjoy big mountain
       views.
     photos:
-      - {file: summit-walkway-guests-balconies.jpg, label: Private balconies}
-      - {file: summit-stone-fireplace-balcony-view.jpg, cue: facing west, label: West-facing decks}
+      - {file: summit-stone-fireplace-balcony-view.jpg, label: Private balconies}
+      - {file: summit-winter-aerial-mountain-view.jpg, cue: facing west, label: West-facing decks}
       - {file: summit-snowy-deck-mountain-sunset.jpg, cue: top-floor, label: Top-floor views}
   - chapter: "Fire pit & bike wash"
     text: >-
