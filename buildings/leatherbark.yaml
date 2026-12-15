@@ -1,0 +1,97 @@
+name: Leatherbark
+imagekit_folder: /Leatherbark/EDITED
+voice: Chris 1
+music: folk-guitar-optimistic
+history_item_id:
+youtube:
+  title: "Leatherbark Snowshoe WV Condo Tour | Spacious Condos a Short Walk to the Village"
+  community_url: https://www.snowshoemtnhomes.com/leatherbark/
+  description: |
+    A quick tour of Leatherbark at Snowshoe Mountain, WV: 48 condos in a quiet, wooded setting just south of Snowshoe Village, a short walk away. Two- and three-bedroom floor plans, with lofts and skylights in upper-level layouts, decks in many units, a big grassy lawn, a community fire pit and picnic area, private gated parking, and its own shuttle stop.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental management company here on the mountain, so I can tell you how these condos perform as rentals and what kind of rental income they can generate.
+  faq:
+    - q: How many condos are in Leatherbark?
+      a: Leatherbark has 48 condos, just south of Snowshoe Village.
+    - q: How many bedrooms do Leatherbark condos have?
+      a: Two and three bedrooms, and upper-level layouts can feature lofts and skylights.
+    - q: How far is Leatherbark from the Village?
+      a: The Village is a short walk away, and Leatherbark has its own shuttle stop.
+    - q: What amenities does Leatherbark have?
+      a: A big grassy lawn, a community fire pit and picnic area, private gated parking, and decks in many units.
+  tags: [Leatherbark Snowshoe, Leatherbark condos, Snowshoe WV condos, Snowshoe condos for sale, Snowshoe Village, Snowshoe real estate, Snowshoe Premier Realty, vacation rental investment, West Virginia ski condo]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiTrip]
+  category: 19   # Travel & Events
+  thumbnail_photo: leatherbark-winter-sunset-aerial.jpg
+  thumbnail_text: "Leatherbark"
+  thumbnail_sub: "Room to Spread Out"
+title_card:
+  line1: Leatherbark
+  line2: Next to the Village · Snowshoe, WV
+  seconds: 6
+endcard_photo: leatherbark-evening-overhead-aerial.jpg
+hook:
+  shots:
+    - {photo: leatherbark-winter-sunset-aerial.jpg, text: "Room to\nspread out.", seconds: 1.1}
+    - {photo: leatherbark-coffee-bar-close-up.jpg, text: "Mountain\nmornings.", seconds: 1.1}
+    - {photo: leatherbark-winter-village-overlook.jpg, text: "Near the\nVillage.", seconds: 1.1}
+# Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
+sections:
+  - chapter: "Room near the Village"
+    text: >-
+      Want more space, with the Village just a short walk away? Leatherbark is a community of
+      forty-eight condos in a quiet, wooded setting just south of Snowshoe Village.
+    photos:
+      - leatherbark-winter-aerial.jpg
+      - {file: leatherbark-evening-exterior-aerial.jpg, cue: forty-eight, label: 48 condos}
+      - {file: leatherbark-winter-forest-aerial.jpg, cue: wooded setting}
+      - {file: leatherbark-village-and-lake-aerial.jpg, cue: south of Snowshoe Village}
+  - chapter: "Two- and three-bedroom condos"
+    text: >-
+      Floor plans include two- and three-bedroom condos, and upper-level layouts can feature lofts and
+      skylights. Inside, you'll find cozy touches like stone fireplaces and kitchens made for gathering.
+    photos:
+      - {file: leatherbark-bedroom-wood-storage-bed.jpg, label: 2 & 3 bedrooms}
+      - {file: leatherbark-sectional-and-window-daybed.jpg, cue: upper-level, label: Lofts & skylights}
+      - {file: leatherbark-living-room-stone-fireplace.jpg, cue: stone fireplaces}
+      - {file: leatherbark-kitchen-peninsula-and-wine-rack.jpg, cue: kitchens made}
+      - {file: leatherbark-dining-table-and-coffee-station.jpg, cue: gathering}
+  - chapter: "Decks, lawn & fire pit"
+    text: >-
+      Many units have decks looking out into the trees, and out back there's a big grassy lawn, plus a
+      community fire pit and picnic area.
+    photos:
+      - {file: leatherbark-deck-wooded-view.jpg, label: Decks in many units}
+      - {file: leatherbark-deck-bistro-table-evergreens.jpg, cue: into the trees}
+      - {file: leatherbark-sunny-rear-lawn.jpg, cue: grassy lawn, label: Big grassy lawn}
+      - {file: leatherbark-firepit-picnic-area.jpg, cue: fire pit, label: Fire pit & picnic area}
+  - chapter: "Getting around"
+    text: >-
+      Parking is private and gated, and Leatherbark has its own shuttle stop, so getting to the slopes,
+      shops, and restaurants is easy.
+    photos:
+      - {file: leatherbark-guest-parking-sign.jpg, label: Private gated parking}
+      - {file: leatherbark-bus-shelter-roadside.jpg, cue: shuttle stop, label: Own shuttle stop}
+      - {file: /Snowshoe/EDITED/snowshoe-village-winter-walkway-to-slopes.jpg, cue: slopes}
+  - chapter: "Why renters love it"
+    text: >-
+      For families and groups, it's a great mix of space, quiet, and convenience, in winter or summer.
+    photos:
+      - leatherbark-rear-exterior-skylights.jpg
+      - {file: leatherbark-rear-lawn-and-steps.jpg, cue: quiet}
+      - {file: leatherbark-summer-rear-exterior-aerial.jpg, cue: winter or summer}
+  - chapter: "Buying & renting at Leatherbark"
+    text: >-
+      In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
+      rental management company that operates in most of the buildings across the resort, so I can
+      tell you how these condos perform as rentals and what kind of rental income they can generate.
+      To see what's for sale at Leatherbark, check the link below. I'm Chris, broker with Snowshoe
+      Premier Realty. Questions? Call me at 301-501-7231.
+    photos:
+      - leatherbark-snowy-entrance-walkway.jpg
+      - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg, cue: across the resort}
+      - {file: leatherbark-bathroom-glass-shower.jpg, cue: perform as rentals}
+      - {file: leatherbark-108a-deck-exterior.jpg, cue: for sale}
+      - {file: leatherbark-building-b-winter-entrance.jpg, cue: broker with}
+      - {file: leatherbark-autumn-aerial.jpg, cue: Call me}
