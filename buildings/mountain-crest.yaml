@@ -49,8 +49,8 @@ sections:
       entrance.
     photos:
       - {file: mountain-crest-snowshoe-ridgeline-aerial.jpg, label: Highland Ridge · North Mountain}
-      - {file: mountain-crest-entrance-sign.jpg, cue: three-story}
-      - {file: mountain-crest-bear-emblem-entrance.jpg, cue: private outdoor, label: Private outdoor entrances}
+      - {file: mountain-crest-entrance-sign.jpg, cue: quiet spot}
+      - {file: mountain-crest-bear-emblem-entrance.jpg, cue: every condo, label: Private outdoor entrances}
   - chapter: "Walk to Powderidge Lift"
     text: >-
       Skiers and riders can walk about 125 yards to the slopes and Powderidge Lift, which carries you
@@ -88,8 +88,8 @@ sections:
       the lift.
     photos:
       - mountain-crest-porch-view-of-lawn.jpg
-      - {file: mountain-crest-balcony-wooded-view.jpg, cue: wooded views, label: Wooded views}
-      - {file: /Powderidge/EDITED/powderidge-skiers-beside-lift-station.jpg, cue: out the door}
+      - {file: mountain-crest-balcony-wooded-view.jpg, cue: Mountain Crest is a great, label: Wooded views}
+      - {file: /Powderidge/EDITED/powderidge-skiers-beside-lift-station.jpg, cue: Wake up}
   - chapter: "Buying & renting at Mountain Crest"
     text: >-
       In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
