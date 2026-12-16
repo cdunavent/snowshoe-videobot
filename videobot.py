@@ -1233,7 +1233,7 @@ def check():
 if __name__ == '__main__':
     load_env()
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2', 'setthumb', 'retake', 'list', 'getmusic', 'contact', 'ytdelete', 'mls', 'webshot'])
+    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2', 'setthumb', 'retake', 'list', 'getmusic', 'contact', 'ytdelete', 'mls', 'webshot', 'fbcopy'])
     ap.add_argument('slug', nargs='?')
     ap.add_argument('--upload', action='store_true')
     ap.add_argument('--force', action='store_true', help='upload: upload again even if already posted')
@@ -1270,6 +1270,22 @@ if __name__ == '__main__':
             items = [f for f in items if pat.lower() in f.get('name', '').lower()]
             for f in sorted(items, key=lambda f: (f.get('type') != 'folder', f.get('name', ''))):
                 print(('[DIR] ' if f.get('type') == 'folder' else '  ') + f.get('name', ''))
+    elif a.cmd == 'fbcopy':
+        # Small (~3.3 MB) 720x1280 copies of finished Shorts for Facebook Reels: slug = comma-separated slugs
+        for sl in a.slug.split(','):
+            src = ROOT / 'out' / f'{sl}.mp4'
+            if not src.exists():
+                print('MISSING', src, flush=True)
+                continue
+            dst = ROOT / 'out' / f'{sl}-fb.mp4'
+            d = probe_dur(src)
+            vb = int(3.3 * 8 * 1000 * 1000 / d - 96000)
+            common = ['-vf', 'scale=720:1280', '-c:v', 'libx264', '-preset', 'veryfast', '-b:v', vb,
+                      '-maxrate', vb, '-bufsize', vb * 2, '-passlogfile', str(ROOT / 'work' / 'fbpass')]
+            run(['ffmpeg', '-y', '-v', 'error', '-i', src] + common + ['-pass', 1, '-an', '-f', 'null', '/dev/null'])
+            run(['ffmpeg', '-y', '-v', 'error', '-i', src] + common + ['-pass', 2, '-c:a', 'aac', '-b:a', '96k',
+                 '-movflags', '+faststart', dst])
+            print('FB', sl, dst.stat().st_size, ik_upload(dst, '/Videos/fb').split('?')[0], flush=True)
     elif a.cmd == 'retake':
         # Fresh voiceover from the current script (old take kept as a backup), then rebuild + upload draft
         w = ROOT / 'work' / a.slug
