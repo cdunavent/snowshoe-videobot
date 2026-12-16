@@ -13,6 +13,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = pathlib.Path(__file__).resolve().parent
 W, H, FPS = 1920, 1080, 30
+SHORT = False  # vertical 1080x1920 Shorts mode (format: short in the building YAML)
 XF = 0.6      # crossfade seconds
 LEAD = 0.6    # silence before voice starts
 OUTRO = 6.0   # end card seconds
@@ -189,16 +190,17 @@ def shadow_text(d, xy, text, f, fill, anchor='la'):
 def make_title(cfg, out, logo=True):
     """Transparent lower-third shown over the opening shots."""
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0))
-    band = Image.new('RGBA', (W, 260), (0, 0, 0, 0))
+    oy = 230 if SHORT else 0          # keep clear of the Shorts top bar
+    band = Image.new('RGBA', (W, 260 + oy), (0, 0, 0, 0))
     bd = ImageDraw.Draw(band)
-    for y in range(260):
-        bd.line([(0, y), (W, y)], fill=(15, 22, 35, int(170 * (1 - y / 260))))
+    for y in range(260 + oy):
+        bd.line([(0, y), (W, y)], fill=(15, 22, 35, int(170 * (1 - y / (260 + oy)))))
     im.alpha_composite(band, (0, 0))
     d = ImageDraw.Draw(im)
-    d.rectangle([90, 70, 98, 190], fill=(255, 151, 31, 255))
-    shadow_text(d, (125, 62), cfg['title_card']['line1'], font(78), (255, 255, 255, 255))
-    shadow_text(d, (128, 155), cfg['title_card']['line2'].upper(), font(34, 'SemiBold'), (255, 151, 31, 255))
-    lg = logo_img() if logo else None
+    d.rectangle([90, 70 + oy, 98, 190 + oy], fill=(255, 151, 31, 255))
+    shadow_text(d, (125, 62 + oy), cfg['title_card']['line1'], font(78), (255, 255, 255, 255))
+    shadow_text(d, (128, 155 + oy), cfg['title_card']['line2'].upper(), font(34, 'SemiBold'), (255, 151, 31, 255))
+    lg = logo_img() if (logo and not SHORT) else None
     if lg:
         lg = lg.resize((300, round(300 * lg.height / lg.width)), Image.LANCZOS)
         im.alpha_composite(lg, (W - 300 - 80, 60))
@@ -232,7 +234,7 @@ def make_endcard(cfg, bg_path, out):
     im.alpha_composite(Image.new('RGBA', (W, H), (15, 22, 35, 150)))
     d = ImageDraw.Draw(im)
     lg = logo_img()
-    y = 90
+    y = 330 if SHORT else 90
     if lg:
         lg = lg.resize((520, round(520 * lg.height / lg.width)), Image.LANCZOS)
         im.alpha_composite(lg, ((W - lg.width) // 2, y))
@@ -247,7 +249,17 @@ def make_endcard(cfg, bg_path, out):
             [(t, font(42, 'SemiBold'), 62) for t in
              (street, town, f"Office: {c['phone']}", c['email'], c['website'])]
     block_h = sum(h for _, _, h in lines)
-    if hs_path.exists():
+    if SHORT:
+        # Vertical: headshot centered above a centered contact block
+        y += 60
+        if hs_path.exists():
+            hs_d = 340
+            x0 = (W - hs_d) // 2
+            d.ellipse([x0 - 8, y - 8, x0 + hs_d + 8, y + hs_d + 8], fill=ORANGE)
+            im.alpha_composite(Image.open(hs_path).convert('RGBA').resize((hs_d, hs_d), Image.LANCZOS), (x0, y))
+            y += hs_d + 70
+        tx, anchor = W // 2, 'ma'
+    elif hs_path.exists():
         # Headshot on the left, contact block left-aligned beside it
         hs_d = 340
         text_w = max(d.textlength(t, font=f) for t, f, _ in lines)
@@ -296,11 +308,14 @@ def make_hook_text(text, out):
         gd.line([(0, y), (W, y)], fill=(10, 15, 25, a))
     im.alpha_composite(g)
     d = ImageDraw.Draw(im)
-    f = font(120, 'ExtraBold')
     lines = text.upper().split('\n')
-    y0 = H // 2 - (len(lines) - 1) * 70
+    sz = 120
+    while sz > 60 and max(font(sz, 'ExtraBold').getbbox(ln)[2] for ln in lines) > W - 120:
+        sz -= 6
+    f = font(sz, 'ExtraBold')
+    y0 = H // 2 - (len(lines) - 1) * sz * 0.58
     for i, ln in enumerate(lines):
-        shadow_text(d, (W // 2, y0 + i * 140), ln, f, (255, 255, 255, 255) if i == 0 else ORANGE, 'mm')
+        shadow_text(d, (W // 2, y0 + i * sz * 1.16), ln, f, (255, 255, 255, 255) if i == 0 else ORANGE, 'mm')
     im.save(out)
 
 
@@ -327,8 +342,8 @@ def make_ass(words, offset, out):
              'Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, '
              'Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, '
              'Shadow, Alignment, MarginL, MarginR, MarginV, Encoding',
-             'Style: Cap,Montserrat ExtraBold,76,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,'
-             '-1,0,0,0,100,100,1,0,1,5,3,2,120,120,95,1', '',
+             'Style: Cap,Montserrat ExtraBold,{},&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,'
+             '-1,0,0,0,100,100,1,0,1,5,3,2,{},{},{},1'.format(*((70, 70, 70, 560) if SHORT else (76, 120, 120, 95))), '',
              '[Events]', 'Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text']
     clean = lambda s: s.replace('{', '(').replace('}', ')').upper()
     for i, c in enumerate(chunks):
@@ -422,6 +437,21 @@ MOVES = ['in', 'pan_r', 'out', 'pan_l']
 def render_clip(img, dur, move, out):
     frames = max(2, round(dur * FPS))
     src = out.with_suffix('.src.jpg')
+    im0 = Image.open(img)
+    if SHORT and im0.width > im0.height * W / H * 1.05:
+        # Wide photo in a vertical frame: slow pan across the middle of it instead of a hard crop
+        hh = round(H * 1.06)
+        ww = round(im0.width * hh / im0.height)
+        im0.convert('RGB').resize((ww, hh), Image.LANCZOS).save(src, quality=93)
+        span = (ww - W) * 0.4            # use the middle 40% of the travel
+        a0 = (ww - W) / 2 - span / 2
+        sgn = -1 if move in ('pan_l', 'out') else 1
+        xs = f'{a0:.1f}+{span:.1f}*t/{dur:.3f}' if sgn > 0 else f'{a0 + span:.1f}-{span:.1f}*t/{dur:.3f}'
+        run(['ffmpeg', '-y', '-v', 'error', '-loop', '1', '-framerate', FPS, '-i', src, '-vf',
+             f"crop={W}:{H}:x='{xs}':y={(hh - H) // 2},format=yuv420p",
+             '-frames:v', frames, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '16', out])
+        src.unlink()
+        return
     cover(Image.open(img), W * 2, H * 2).save(src, quality=93)
     n = frames - 1
     z = {'in': f'1+0.10*on/{n}', 'out': f'1.10-0.10*on/{n}', 'pan_r': '1.10', 'pan_l': '1.10'}[move]
@@ -448,6 +478,9 @@ def build(slug, upload, mls=False):
     """mls=True makes the unbranded MLS version: no logo, no contact end card, and the closing
     section(s) (marked `branded: true`, default the last one) are cut from the voice."""
     cfg = yaml.safe_load((ROOT / 'buildings' / f'{slug}.yaml').read_text())
+    global W, H, SHORT
+    SHORT = cfg.get('format') == 'short'
+    W, H = (1080, 1920) if SHORT else (1920, 1080)
     work = ROOT / 'work' / slug
     work.mkdir(parents=True, exist_ok=True)
     sections = cfg['sections']
@@ -529,7 +562,8 @@ def build(slug, upload, mls=False):
         png = work / f'label{k}.png'
         make_pill(lab.upper(), png)
         end = min(t + 2.8, ends[pi] + TD / 2)  # never linger onto the next photo
-        overlays.append((png, t, end, 270 if t < tout + 0.3 else 110))  # sit below the title card
+        ly = (500 if t < tout + 0.3 else 330) if SHORT else (270 if t < tout + 0.3 else 110)
+        overlays.append((png, t, end, ly))  # sit below the title card
 
     total = sum(d for _, d, _ in clips)
     args = ['ffmpeg', '-y', '-v', 'error']
