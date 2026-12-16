@@ -20,6 +20,7 @@ Building videos: about 90 seconds of narration (about 1:50 with the opener and e
    - Don't lean on one word: read the script aloud and vary repeats (e.g. "right" next to/in/on).
 2. **Photos.** List `/<Building>/EDITED` in ImageKit. Any other ImageKit photo can be used by its full path, e.g. `/Snowshoe/EDITED/...`.
    - Every spoken item needs a matching photo, brought in by a `cue` phrase. No photo should hold longer than about 6 seconds (the build prints `WARNING long hold`), so give the long closing section 5–6 cued photos.
+   - Never reuse a photo (or a near-identical shot) anywhere in the video, hook and end card included, and never put two drone/aerial shots back to back (Chris's rule).
    - Don't overuse aerials of the same lift. If a needed photo is missing, ask Chris to upload it.
 3. **Script and YAML.** Copy `buildings/mountain-lodge.yaml` to `buildings/<slug>.yaml`.
    - Write about 230 words across 6–7 sections, each with a `chapter`.
