@@ -1,0 +1,83 @@
+name: Camp Four
+imagekit_folder: /Camp-Four/EDITED
+voice: Chris 1
+music: banjo-romp
+# Approved take (ElevenLabs history id). Leave blank to generate a new take.
+history_item_id:
+youtube:
+  title: "Camp Four Snowshoe WV Townhome Tour | Quiet North Mountain, Slopeside on the Camp Four Trail"
+  # Community page on snowshoemtnhomes.com (links to the FlexMLS listings). Required before upload.
+  community_url: https://www.snowshoemtnhomes.com/camp-four/
+  description: |
+    A quick tour of Camp Four at Snowshoe Mountain Resort in West Virginia: townhomes on the quiet North Mountain side, tucked behind the green Camp Four trail, which leads to the Powderidge lift. One- to four-bedroom townhomes with room to spread out, many with a gas fireplace, plus a shared hot tub, a picnic area, a parking lot and a free shuttle stop for trips to the Village.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental management company here on the mountain, so I can tell you how these townhomes perform as rentals and what kind of rental income they can generate.
+  faq:
+    - q: Where is Camp Four at Snowshoe?
+      a: On North Mountain, the quieter side of the resort, behind the green Camp Four trail, which leads to the Powderidge lift.
+    - q: What size are the Camp Four townhomes?
+      a: One to four bedrooms. Many have a gas fireplace.
+    - q: What amenities does Camp Four have?
+      a: A shared hot tub, a picnic area and a parking lot, with a free shuttle stop for trips to the Village.
+  tags: [Camp Four Snowshoe, Camp 4 Snowshoe, Snowshoe WV townhomes, Snowshoe North Mountain, Powderidge lift, Snowshoe townhomes for sale, Snowshoe Mountain real estate, Snowshoe skiing and snowboarding, Snowshoe Premier Realty, vacation rental investment]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, Townhome]
+  category: 19   # Travel & Events
+  thumbnail_text: "Camp\nFour"
+  thumbnail_sub: "Quiet North Mountain · Snowshoe, WV"
+title_card:
+  line1: Camp Four
+  line2: North Mountain · Snowshoe, WV
+  seconds: 6
+endcard_photo: camp-four-aerial-over-snowshoe-basin.jpg
+# Quick-cut opener before the voice starts (about 1 second each)
+hook:
+  shots:
+    - {photo: camp-four-entrance-sign-in-winter.jpg, text: "Townhome\nspace.", seconds: 1.1}
+    - {photo: camp-four-forest-view-from-deck.jpg, text: "Quiet North\nMountain.", seconds: 1.1}
+    - {photo: camp-four-raised-deck-picnic-table.jpg, text: "Room to\nspread out.", seconds: 1.1}
+# Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
+# Rule: no photo is used twice, and no two drone shots sit back to back.
+sections:
+  - chapter: "The quiet side of the mountain"
+    text: >-
+      Looking for space on the quiet side of the mountain? Camp Four is a community of townhomes on
+      Snowshoe's North Mountain, tucked behind the green Camp Four trail, which leads to the Powderidge
+      lift.
+    photos:
+      - camp-four-winter-aerial-with-ski-slopes.jpg
+      - {file: camp-four-gated-entrance-and-sign.jpg, cue: Camp Four is, label: Townhomes on North Mountain}
+      - {file: camp-four-townhomes-and-parking-winter-aerial.jpg, cue: tucked behind, label: Behind the Camp Four trail}
+      - {file: camp-four-twin-entrances-stone-columns.jpg, cue: Powderidge}
+  - chapter: "One- to four-bedroom townhomes"
+    text: >-
+      These townhomes have one to four bedrooms, with room to spread out, and many have a gas fireplace
+      for cozy nights in.
+    photos:
+      - {file: camp-four-living-room-red-sofas.jpg, label: 1 to 4 bedrooms}
+      - {file: camp-four-dining-area-living-room.jpg, cue: room to spread out}
+      - {file: camp-four-interior-wood-staircase.jpg, cue: gas fireplace}
+      - {file: camp-four-striped-quilt-bedroom-deck.jpg, cue: cozy nights}
+  - chapter: "Hot tub, picnic area & parking"
+    text: >-
+      There's a shared hot tub and a picnic area, plus a parking lot, and the free shuttle stops nearby
+      for trips to the Village.
+    photos:
+      - {file: camp-four-townhome-and-pavilion-summer-aerial.jpg, label: Shared hot tub}
+      - {file: camp-four-covered-patio-stone-columns.jpg, cue: picnic area, label: Picnic area}
+      - {file: camp-four-32-front-exterior.jpg, cue: parking lot, label: Parking lot}
+      - {file: /Snowshoe/EDITED/snowshoe-village-entrance-shuttle-stop.jpg, cue: free shuttle, label: Free shuttle to the Village}
+  - chapter: "Buying & renting at Camp Four"
+    text: >-
+      In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
+      rental management company that operates in most of the buildings across the resort, so I can
+      tell you how these townhomes perform as rentals and what kind of rental income they can generate.
+      To see what's for sale at Camp Four, check the link below. I'm Chris, broker with Snowshoe Premier
+      Realty. Questions? Call me at 301-501-7231.
+    photos:
+      - camp-four-sunny-deck-woodland-view.jpg
+      - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
+      - {file: camp-four-dining-table-breakfast-bar.jpg, cue: across the resort}
+      - {file: camp-four-paisley-bedroom-corner-windows.jpg, cue: perform as rentals}
+      - {file: camp-four-townhomes-winter-aerial.jpg, cue: for sale}
+      - {file: camp-four-32-deck-with-woodland-view.jpg, cue: broker with}
+      - {file: camp-four-entryway-gear-racks.jpg, cue: Call me}
