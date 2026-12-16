@@ -62,7 +62,7 @@ sections:
       There's a shared hot tub and a picnic area, plus a parking lot, and the free shuttle stops nearby
       for trips to the Village.
     photos:
-      - {file: camp-four-townhome-and-pavilion-summer-aerial.jpg, label: Shared hot tub}
+      - {file: camp-four-camp-4-hot-tub.jpg, label: Shared hot tub}
       - {file: camp-four-picnic-table-and-grill.jpg, cue: picnic area, label: Picnic area}
       - {file: camp-four-32-front-exterior.jpg, cue: parking lot, label: Parking lot}
       - {file: /Snowshoe/EDITED/snowshoe-village-entrance-shuttle-stop.jpg, cue: free shuttle, label: Free shuttle to the Village}
