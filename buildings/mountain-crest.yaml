@@ -1,0 +1,107 @@
+name: Mountain Crest
+imagekit_folder: /Mountain-Crest/EDITED
+voice: Chris 1
+music: fried-taters-bluegrass
+# Approved take (ElevenLabs history id). Leave blank to generate a new take.
+history_item_id:
+youtube:
+  title: "Mountain Crest Snowshoe WV Condo Tour | Walk to Powderidge Lift, Studios & Lofts"
+  community_url: https://www.snowshoemtnhomes.com/mountain-crest/
+  description: |
+    A quick tour of Mountain Crest at Snowshoe Mountain Resort in West Virginia: a quiet three-story condo building on top of Highland Ridge on Snowshoe's North Mountain, a short walk from Powderidge Lift and the Basin. Every condo has its own private outdoor entrance. Choose a studio of about 512 square feet or a studio loft of about 800 square feet that can sleep up to six. Many units have wood-burning fireplaces, there's firewood storage on site, gated parking by the building, high-speed internet, and the resort shuttle stops out front for trips to the Village.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a local vacation rental management company, so I can tell you how these condos actually rent, not just how they look.
+  faq:
+    - q: Where is Mountain Crest at Snowshoe?
+      a: On top of Highland Ridge on Snowshoe's North Mountain, at 52 Mountain Crest Drive, just above Snowshoe Village.
+    - q: How close is Mountain Crest to the slopes?
+      a: About 125 yards. Skiers and riders walk to Powderidge Lift, which leads into the Snowshoe Basin.
+    - q: What size are the condos?
+      a: Studios of about 512 square feet and studio lofts of about 800 square feet. Lofts can sleep up to six.
+    - q: Do Mountain Crest condos have fireplaces?
+      a: Many units have wood-burning fireplaces, and there's firewood storage on site.
+    - q: Does Mountain Crest have parking?
+      a: Yes, a gated parking lot right by the building.
+    - q: How do I get to the Village from Mountain Crest?
+      a: The resort shuttle stops at Mountain Crest, or it's about a 10-minute walk.
+    - q: Is Mountain Crest pet-friendly?
+      a: Owners can bring their pets. Rental guests can't.
+  tags: [Mountain Crest Snowshoe, Mountain Crest Villas, Snowshoe WV condos, Snowshoe Mountain real estate, Powderidge Lift, Snowshoe studio condo, Snowshoe condos for sale, North Mountain Snowshoe, West Virginia ski condo, Snowshoe Premier Realty, vacation rental investment, Snowshoe Mountain, Snowshoe West Virginia, Snowshoe Mountain Resort, Snowshoe ski resort]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiCondo]
+  category: 19   # Travel & Events
+  thumbnail_text: "Mountain\nCrest"
+  thumbnail_sub: "Walk to Powderidge · Snowshoe, WV"
+title_card:
+  line1: Mountain Crest
+  line2: Highland Ridge · Snowshoe, WV
+  seconds: 6
+endcard_photo: mountain-crest-front-aerial-in-fall-sunlight.jpg
+hook:
+  shots:
+    - {photo: mountain-crest-winter-sunset-aerial.jpg, text: "Walk to\nPowderidge.", seconds: 1.1}
+    - {photo: mountain-crest-living-area-stone-fireplace.jpg, text: "Wood-burning\nfireplaces.", seconds: 1.1}
+    - {photo: mountain-crest-winter-shuttle-stop-with-skiers.jpg, text: "Shuttle\nout front.", seconds: 1.1}
+sections:
+  - chapter: "Location on Highland Ridge"
+    text: >-
+      Mountain Crest sits on top of Highland Ridge on Snowshoe's North Mountain, a quiet spot just
+      above the Village. It's one three-story building, and every condo has its own private outdoor
+      entrance.
+    photos:
+      - {file: mountain-crest-snowshoe-ridgeline-aerial.jpg, label: Highland Ridge · North Mountain}
+      - {file: mountain-crest-entrance-sign.jpg, cue: three-story}
+      - {file: mountain-crest-bear-emblem-entrance.jpg, cue: private outdoor, label: Private outdoor entrances}
+  - chapter: "Walk to Powderidge Lift"
+    text: >-
+      Skiers and riders can walk about 125 yards to the slopes and Powderidge Lift, which carries you
+      into the Basin. Heading to the Village for dinner? The resort shuttle stops out front.
+    photos:
+      - {file: /Powderidge/EDITED/powderidge-winter-chairlift-trail-access.jpg, label: About 125 yards to the slopes}
+      - {file: /Powderidge/EDITED/powderidge-skiers-and-snowboarders-at-trail-junction.jpg, cue: into the Basin}
+      - {file: mountain-crest-driveway-and-footpath.jpg, cue: Heading to the Village}
+      - {file: /Snowshoe/EDITED/snowshoe-village-entrance-shuttle-stop.jpg, cue: shuttle stops, label: Shuttle to the Village}
+  - chapter: "Studios & lofts"
+    text: >-
+      Choose a studio of about 512 square feet, or a studio loft of about 800, with a sleeping loft that
+      can fit up to six guests. Many units have wood-burning stone fireplaces, and there's a firewood
+      shed on site.
+    photos:
+      - {file: mountain-crest-studio-bed-and-nightstands.jpg, label: Studios & studio lofts}
+      - {file: mountain-crest-kitchen-sink-and-range.jpg, cue: studio loft}
+      - {file: mountain-crest-dining-table-and-balcony-door.jpg, cue: up to six, label: Lofts sleep up to 6}
+      - {file: mountain-crest-studio-bed-and-fireplace.jpg, cue: stone fireplaces, label: Wood-burning fireplaces}
+      - {file: mountain-crest-firewood-storage.jpg, cue: firewood shed}
+  - chapter: "Parking & amenities"
+    text: >-
+      A gated lot sits beside the building, so it's a short trip from your car to your door. You also
+      get high-speed internet, plus a picnic area for summer evenings, and pets are welcome for owners.
+    photos:
+      - {file: mountain-crest-aerial-front-and-parking.jpg, label: Gated parking}
+      - {file: mountain-crest-winter-entrance-with-ski-loaded-suv.jpg, cue: car to your door}
+      - {file: mountain-crest-kitchen-stove-and-coffee-maker.jpg, cue: high-speed}
+      - {file: mountain-crest-picnic-table-in-autumn.jpg, cue: picnic area, label: Picnic area}
+      - {file: mountain-crest-deer-emblem-entrance.jpg, cue: pets are welcome, label: Pet-friendly for owners}
+  - chapter: "Why owners like it"
+    text: >-
+      For buyers who want a walk-to-lift condo away from the busy Village, Mountain Crest is a great way
+      to start owning at Snowshoe. Wake up to wooded views from the balcony, and head out the door to
+      the lift.
+    photos:
+      - mountain-crest-porch-view-of-lawn.jpg
+      - {file: mountain-crest-balcony-wooded-view.jpg, cue: wooded views, label: Wooded views}
+      - {file: /Powderidge/EDITED/powderidge-skiers-beside-lift-station.jpg, cue: out the door}
+  - chapter: "Buying & renting at Mountain Crest"
+    text: >-
+      In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
+      rental management company that operates in most of the buildings across the resort, so I can
+      tell you how these condos perform as rentals and what kind of rental income they can generate.
+      To see what's for sale at Mountain Crest, check the link below. I'm Chris, broker with Snowshoe
+      Premier Realty. Questions? Call me at 301-501-7231.
+    photos:
+      - mountain-crest-covered-porch-and-woods.jpg
+      - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
+      - {file: mountain-crest-bathroom-vanity-and-mirror.jpg, cue: across the resort}
+      - {file: mountain-crest-kitchen-shelving-and-microwave.jpg, cue: perform as rentals}
+      - {file: mountain-crest-front-entrance-and-balconies.jpg, cue: for sale}
+      - {file: mountain-crest-firewood-shed-exterior.jpg, cue: broker with}
+      - {file: /Powderidge/EDITED/powderidge-winter-skiers-trail-view.jpg, cue: Call me}
