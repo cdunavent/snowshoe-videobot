@@ -63,7 +63,7 @@ sections:
       for trips to the Village.
     photos:
       - {file: camp-four-townhome-and-pavilion-summer-aerial.jpg, label: Shared hot tub}
-      - {file: camp-four-covered-patio-stone-columns.jpg, cue: picnic area, label: Picnic area}
+      - {file: camp-four-picnic-table-and-grill.jpg, cue: picnic area, label: Picnic area}
       - {file: camp-four-32-front-exterior.jpg, cue: parking lot, label: Parking lot}
       - {file: /Snowshoe/EDITED/snowshoe-village-entrance-shuttle-stop.jpg, cue: free shuttle, label: Free shuttle to the Village}
   - chapter: "Buying & renting at Camp Four"
