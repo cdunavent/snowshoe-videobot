@@ -22,14 +22,14 @@ title_card:
   line1: Allegheny Springs
   line2: Snowshoe Village · WV
   seconds: 4
-endcard_photo: allegheny-springs-winter-twilight-entrance-aerial.jpg
+endcard_photo: allegheny-springs-clock-tower-from-village-plaza.jpg
 sections:
   - chapter: "Valet"
     text: >-
       This is the only condo building in Snowshoe Village with valet service.
     photos:
-      - allegheny-springs-winter-sunset-over-ballhooter.jpg
-      - {file: allegheny-springs-winter-main-entrance-driveway.jpg, cue: valet, label: Only Village valet}
+      - {file: allegheny-springs-winter-main-entrance-driveway.jpg, label: Only Village valet}
+      - {file: allegheny-springs-lobby-fireplace-and-striped-armchairs.jpg, cue: valet}
   - chapter: "Ski-in/ski-out & pool"
     text: >-
       Allegheny Springs is ski-in, ski-out, steps from the Ballhooter lift, with a heated outdoor pool
@@ -53,6 +53,6 @@ sections:
       Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at
       301-501-7231.
     photos:
-      - allegheny-springs-courtyard-pools-and-lodge-at-twilight.jpg
-      - {file: allegheny-springs-winter-blue-hour-aerial.jpg, cue: I'm Chris}
-      - {file: allegheny-springs-pool-and-clock-tower-at-sunset.jpg, cue: Call me}
+      - allegheny-springs-courtyard-fire-pit-gathering.jpg
+      - {file: allegheny-springs-timber-lounge-stone-fireplace.jpg, cue: I'm Chris}
+      - {file: allegheny-springs-snowy-village-walkway.jpg, cue: Call me}
