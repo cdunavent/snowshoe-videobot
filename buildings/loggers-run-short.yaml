@@ -1,0 +1,77 @@
+name: Loggers Run
+format: short
+imagekit_folder: /Loggers-Run/EDITED
+voice: Chris 1
+music: acoustic-guitar-warm
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'Ski-In/Ski-Out Snowshoe Townhomes for Big Groups | Loggers Run #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/loggers-run/
+  description: 'Ski-in, ski-out, with room for the whole crew. Loggers Run is twenty-four townhomes beside Upper Flume, with four and five bedrooms, single-car garages, and private decks, many with hot tubs. Flume Shack is just down the trail.
+
+
+    Watch the full Loggers Run tour: https://youtu.be/WnNn_qbgTwk
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - Loggers Run Snowshoe
+  - Upper Flume
+  - Snowshoe WV condos
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe condos for sale
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: Loggers Run
+  line2: South Mountain · WV
+  seconds: 4
+endcard_photo: loggers-run-entrance-sign.jpg
+sections:
+- chapter: Hook
+  text: Ski-in, ski-out, with room for the whole crew.
+  photos:
+  - file: loggers-run-ski-trail-and-stairs.jpg
+    label: Ski-in / ski-out
+  - file: loggers-run-playroom-and-arcade.jpg
+    cue: whole crew
+- chapter: Highlights
+  text: Loggers Run is twenty-four townhomes beside Upper Flume, with four and five bedrooms, single-car garages, and private decks, many with hot tubs. Flume Shack is just down the trail.
+  photos:
+  - file: loggers-run-snowy-townhomes.jpg
+    label: 24 townhomes
+  - file: loggers-run-aerial-ski-trails.jpg
+    cue: Upper Flume
+  - file: loggers-run-king-bedroom.jpg
+    cue: four and five
+    label: 4 & 5 bedrooms
+  - file: loggers-run-garage-wall-racks.jpg
+    cue: garages
+    label: Single-car garages
+  - file: loggers-run-steaming-hot-tub-snowy-deck.jpg
+    cue: hot tubs
+    label: Private decks
+  - file: /Flume-Shack/EDITED/flume-shack-skiers-at-outdoor-bar.jpg
+    cue: Flume Shack
+    label: Flume Shack down the trail
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - loggers-run-dining-table-stone-fireplace.jpg
+  - file: loggers-run-woodland-fire-pit.jpg
+    cue: I'm Chris
+  - file: loggers-run-townhomes-and-sign.jpg
+    cue: Call me

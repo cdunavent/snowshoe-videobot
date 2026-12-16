@@ -1,0 +1,78 @@
+name: Leatherbark
+format: short
+imagekit_folder: /Leatherbark/EDITED
+voice: Chris 1
+music: piano-and-strings
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'Spacious Snowshoe Condos a Short Walk to the Village | Leatherbark #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/leatherbark/
+  description: 'Room to spread out, a short walk from the Village. Leatherbark has forty-eight condos in a quiet, wooded setting, two- and three-bedroom floor plans, some with lofts and skylights, a big grassy lawn, a fire pit, and its own shuttle stop.
+
+
+    Watch the full Leatherbark tour: https://youtu.be/Q2FVqtbWRsI
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - Leatherbark Snowshoe
+  - Snowshoe WV condos
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe condos for sale
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: Leatherbark
+  line2: Near the Village · WV
+  seconds: 4
+endcard_photo: leatherbark-building-b-winter-entrance.jpg
+sections:
+- chapter: Hook
+  text: Room to spread out, a short walk from the Village.
+  photos:
+  - leatherbark-sectional-and-window-daybed.jpg
+  - file: /Snowshoe/EDITED/snowshoe-village-winter-walkway-to-slopes.jpg
+    cue: short walk
+    label: Short walk to the Village
+- chapter: Highlights
+  text: Leatherbark has forty-eight condos in a quiet, wooded setting, two- and three-bedroom floor plans, some with lofts and skylights, a big grassy lawn, a fire pit, and its own shuttle stop.
+  photos:
+  - file: leatherbark-snowy-entrance-walkway.jpg
+    label: 48 condos
+  - file: leatherbark-deck-wooded-view.jpg
+    cue: wooded setting
+  - file: leatherbark-bedroom-wood-storage-bed.jpg
+    cue: two- and three-bedroom
+    label: 2 & 3 bedrooms
+  - file: leatherbark-rear-exterior-skylights.jpg
+    cue: lofts and skylights
+    label: Lofts & skylights
+  - file: leatherbark-sunny-rear-lawn.jpg
+    cue: grassy lawn
+    label: Big grassy lawn
+  - file: leatherbark-firepit-picnic-area.jpg
+    cue: fire pit
+  - file: leatherbark-bus-shelter-roadside.jpg
+    cue: shuttle stop
+    label: Own shuttle stop
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - leatherbark-living-room-stone-fireplace.jpg
+  - file: leatherbark-dining-table-and-coffee-station.jpg
+    cue: I'm Chris
+  - file: leatherbark-108a-deck-exterior.jpg
+    cue: Call me

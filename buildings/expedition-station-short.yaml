@@ -1,0 +1,77 @@
+name: Expedition Station
+format: short
+imagekit_folder: /Expedition-Station/EDITED
+voice: Chris 1
+music: acoustic-guitar-warm
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'Snowshoe Condos Right on the Beginner Slope | Expedition Station #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/expedition-station/
+  description: 'Learning to ski? This building sits right on the beginner slope. Expedition Station is in the heart of Snowshoe Village, next to the ski school and the brand-new Shavers Center, with studios up to three bedrooms, an on-site rental shop, and ski lockers.
+
+
+    Watch the full Expedition Station tour: https://youtu.be/YDocUJr0cEk
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - Expedition Station Snowshoe
+  - learn to ski Snowshoe
+  - Snowshoe WV condos
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe condos for sale
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: Expedition Station
+  line2: Snowshoe Village · WV
+  seconds: 4
+endcard_photo: expedition-station-summer-facade.jpg
+sections:
+- chapter: Hook
+  text: Learning to ski? This building sits right on the beginner slope.
+  photos:
+  - /Snowshoe/EDITED/snowshoe-beginner-area-covered-conveyor-winter.jpg
+  - file: expedition-station-winter-slopeside-end.jpg
+    cue: beginner slope
+    label: On the beginner slope
+- chapter: Highlights
+  text: Expedition Station is in the heart of Snowshoe Village, next to the ski school and the brand-new Shavers Center, with studios up to three bedrooms, an on-site rental shop, and ski lockers.
+  photos:
+  - file: expedition-station-village-entrance-wide.jpg
+    label: In Snowshoe Village
+  - file: /Snowshoe/EDITED/snowshoe-ski-school-gathering-with-colored-flags.jpg
+    cue: ski school
+    label: Next to the ski school
+  - file: /Shavers-Center/EDITED/shavers-center-outdoor-deck.jpg
+    cue: Shavers Center
+    label: New Shavers Center
+  - file: 4.jpg
+    cue: studios
+    label: Studios to 3 bedrooms
+  - file: expedition-station-ski-rental-counter-v2.jpg
+    cue: rental shop
+    label: Rental shop on site
+  - file: expedition-station-ski-lockers-entrance.jpg
+    cue: ski lockers
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - 5.jpg
+  - file: expedition-station-fitness-room-window-view.jpg
+    cue: I'm Chris
+  - file: 11.jpg
+    cue: Call me

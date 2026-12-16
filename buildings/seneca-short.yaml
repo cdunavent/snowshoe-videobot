@@ -1,0 +1,76 @@
+name: Seneca
+format: short
+imagekit_folder: /Seneca/EDITED
+voice: Chris 1
+music: inspiring-piano-cinematic
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'Snowshoe Village Condos Up to Four Bedrooms | Seneca #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/seneca/
+  description: 'Room for the whole family, right in the Village. Seneca has condos from studios up to four bedrooms, an outdoor hot tub with sunset views, an outdoor fireplace, a sauna, underground parking, and the free shuttle stop next door.
+
+
+    Watch the full Seneca tour: https://youtu.be/b7u3JbVF6Ag
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - Seneca Snowshoe
+  - Snowshoe WV condos
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe condos for sale
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: Seneca
+  line2: Snowshoe Village · WV
+  seconds: 4
+endcard_photo: seneca-lodge-winter-exterior.jpg
+sections:
+- chapter: Hook
+  text: Room for the whole family, right in the Village.
+  photos:
+  - file: seneca-lodge-main-entrance.jpg
+    label: In Snowshoe Village
+  - file: seneca-living-room-fireplace.jpg
+    cue: whole family
+- chapter: Highlights
+  text: Seneca has condos from studios up to four bedrooms, an outdoor hot tub with sunset views, an outdoor fireplace, a sauna, underground parking, and the free shuttle stop next door.
+  photos:
+  - file: seneca-studio-bedroom-kitchenette.jpg
+    label: Studios to 4 bedrooms
+  - file: seneca-courtyard-hot-tub-overlook.jpg
+    cue: hot tub
+    label: Sunset hot tub
+  - file: seneca-courtyard-hot-tub-fireplace.jpg
+    cue: outdoor fireplace
+    label: Outdoor fireplace
+  - file: seneca-sauna-red-heater.jpg
+    cue: sauna
+  - file: seneca-underground-parking-garage.jpg
+    cue: underground parking
+    label: Underground parking
+  - file: /Snowshoe/EDITED/snowshoe-village-entrance-shuttle-stop.jpg
+    cue: free shuttle
+    label: Free shuttle next door
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - seneca-hearthroom-lounge-seating.jpg
+  - file: seneca-living-room-courtyard-balcony.jpg
+    cue: I'm Chris
+  - file: seneca-lodge-entrance-stone-steps.jpg
+    cue: Call me

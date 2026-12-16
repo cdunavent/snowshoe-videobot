@@ -1,0 +1,1 @@
+args: [build, snowcrest-short, --upload]

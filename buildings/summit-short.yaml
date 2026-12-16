@@ -1,0 +1,77 @@
+name: Summit
+format: short
+imagekit_folder: /Summit/EDITED
+voice: Chris 1
+music: blue-ridge-mountain
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'Every Unit Has a Fireplace and a Mudroom | Summit Snowshoe #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/the-summit/
+  description: 'Every unit has a fireplace, a mudroom, and its own washer and dryer. Summit''s three-bedroom condos sit just across Snowshoe Drive, a walk from the Village and the slopes, with west-facing balconies, a fire pit, and a picnic area.
+
+
+    Watch the full Summit tour: https://youtu.be/nIFeLxRCd20
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - Summit Snowshoe
+  - The Summit Snowshoe WV
+  - Snowshoe WV condos
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe condos for sale
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: Summit
+  line2: Near the Village · WV
+  seconds: 4
+endcard_photo: summit-dining-room-window-and-tree.jpg
+sections:
+- chapter: Hook
+  text: Every unit has a fireplace, a mudroom, and its own washer and dryer.
+  photos:
+  - file: summit-living-room-stone-fireplace.jpg
+    label: Fireplace in every unit
+  - file: summit-entry-ski-storage-cubbies.jpg
+    cue: mudroom
+    label: Mudroom for ski gear
+  - file: summit-laundry-closet-washer-dryer.jpg
+    cue: washer and dryer
+    label: In-unit laundry
+- chapter: Highlights
+  text: Summit's three-bedroom condos sit just across Snowshoe Drive, a walk from the Village and the slopes, with west-facing balconies, a fire pit, and a picnic area.
+  photos:
+  - file: summit-building-d-entrance.jpg
+    label: 3-bedroom condos
+  - file: /Snowshoe/EDITED/snowshoe-village-winter-walkway-to-slopes.jpg
+    cue: a walk from
+    label: Walk to the slopes
+  - file: summit-stone-fireplace-balcony-view.jpg
+    cue: west-facing
+    label: West-facing balconies
+  - file: summit-firepit-guests-seating.jpg
+    cue: fire pit
+  - file: summit-picnic-area-mountain-view.jpg
+    cue: picnic area
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - summit-kitchen-island-and-living-area.jpg
+  - file: summit-bunk-room-twin-bunks.jpg
+    cue: I'm Chris
+  - file: summit-snowy-deck-mountain-sunset.jpg
+    cue: Call me

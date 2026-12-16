@@ -1,0 +1,77 @@
+name: Mountain Lodge
+format: short
+imagekit_folder: /Mountain-Lodge/EDITED
+voice: Chris 1
+music: wanderlust-indie-folk
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'Ski-In/Ski-Out Snowshoe Condos with a Skating Rink | Mountain Lodge #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/mountain-lodge/
+  description: 'Ski-in, ski-out, with its own skating rink. Mountain Lodge sits right next to Snowshoe Village, steps from the Ballhooter lift, with a renovated lobby, a 24-hour front desk, a gym, a Glice rink, and Al Dente Italian downstairs, plus a gated private parking lot.
+
+
+    Watch the full Mountain Lodge tour: https://youtu.be/WnkEoZZ4If0
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - Mountain Lodge Snowshoe
+  - Snowshoe WV condos
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe condos for sale
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: Mountain Lodge
+  line2: Next to the Village · WV
+  seconds: 4
+endcard_photo: mountain-lodge-winter-main-entrance.jpg
+sections:
+- chapter: Hook
+  text: Ski-in, ski-out, with its own skating rink.
+  photos:
+  - file: mountain-lodge-ballhooter-lift-winter-view.jpg
+    label: Ski-in / ski-out
+  - file: mountain-lodge-atrium-skating-rink.jpg
+    cue: skating rink
+    label: Glice skating rink
+- chapter: Highlights
+  text: Mountain Lodge sits right next to Snowshoe Village, steps from the Ballhooter lift, with a renovated lobby, a 24-hour front desk, a gym, a Glice rink, and Al Dente Italian downstairs, plus a gated private parking lot.
+  photos:
+  - file: mountain-lodge-snowy-exterior-wayfinding-sign.jpg
+    label: Next to Snowshoe Village
+  - file: mountain-lodge-lobby-stone-fireplace.jpg
+    cue: renovated lobby
+    label: Renovated lobby
+  - file: mountain-lodge-front-desk-ski-family.jpg
+    cue: 24-hour
+    label: 24-hour front desk
+  - file: mountain-lodge-fitness-room.jpg
+    cue: gym
+  - file: mountain-lodge-al-dente-restaurant.jpg
+    cue: Al Dente
+    label: Al Dente downstairs
+  - file: mountain-lodge-snowy-parking-courtyard.jpg
+    cue: gated
+    label: Gated parking
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - mountain-lodge-2br-condo-living-room.jpg
+  - file: mountain-lodge-billiards-lounge.jpg
+    cue: I'm Chris
+  - file: mountain-lodge-atrium-fireplace-lounge.jpg
+    cue: Call me

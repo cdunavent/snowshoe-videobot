@@ -1,0 +1,78 @@
+name: Rimfire
+format: short
+imagekit_folder: /Rimfire/EDITED
+voice: Chris 1
+music: country-boy-with-his-banjo
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'A Snowshoe Condo with Starbucks in the Building | Rimfire #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/rimfire/
+  description: 'Starbucks in your building. Rimfire is right in Snowshoe Village, with Starbucks, Foxfire Grille, and shops downstairs, west-facing hot tubs with great sunset views, a cedar sauna, and heated underground parking with EV charging.
+
+
+    Watch the full Rimfire tour: https://youtu.be/JM4KFaa1D14
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - Rimfire Snowshoe
+  - Starbucks Snowshoe
+  - Foxfire Grille
+  - Snowshoe WV condos
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe condos for sale
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: Rimfire
+  line2: Snowshoe Village · WV
+  seconds: 4
+endcard_photo: rimfire-lodge-exterior-main-entrance.jpg
+sections:
+- chapter: Hook
+  text: Starbucks in your building.
+  photos:
+  - file: Snowboarders enjoying coffee at Starbucks.png
+    label: Starbucks on site
+- chapter: Highlights
+  text: Rimfire is right in Snowshoe Village, with Starbucks, Foxfire Grille, and shops downstairs, west-facing hot tubs with great sunset views, a cedar sauna, and heated underground parking with EV charging.
+  photos:
+  - file: rimfire-winter-courtyard-entrance.jpg
+    label: In Snowshoe Village
+  - file: /Foxfire/EDITED/foxfire-grille-main-dining-room.jpg
+    cue: Foxfire Grille
+    label: Foxfire Grille
+  - file: /Snowshoe/EDITED/snowshoe-village-shop-mugs-and-fireplace.jpg
+    cue: shops
+  - file: rimfire-winter-sunset-hot-tubs.jpg
+    cue: west-facing
+    label: Sunset hot tubs
+  - file: rimfire-cedar-sauna.jpg
+    cue: cedar sauna
+  - file: rimfire-parking-garage-entrance.jpg
+    cue: heated
+    label: Heated parking
+  - file: rimfire-garage-ev-charging-stations.jpg
+    cue: EV charging
+    label: EV charging
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - 12.jpg
+  - file: Elegant Four-Setting Table with Candle Centerpiece-2.jpg
+    cue: I'm Chris
+  - file: rimfire-winter-family-arrival.jpg
+    cue: Call me

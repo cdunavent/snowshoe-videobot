@@ -1290,7 +1290,8 @@ if __name__ == '__main__':
         yt_unlabel(a.slug)
     elif a.cmd == 'upload':
         yt_upload(a.slug, a.force)
-        build(a.slug, True, mls=True)  # unbranded copy for the MLS, from the same approved version
+        if yaml.safe_load((ROOT / 'buildings' / f'{a.slug}.yaml').read_text()).get('format') != 'short':
+            build(a.slug, True, mls=True)  # unbranded copy for the MLS, from the same approved version
     elif a.cmd == 'thumb':
         cfg = yaml.safe_load((ROOT / 'buildings' / f'{a.slug}.yaml').read_text())
         t = ROOT / 'work' / a.slug / f'{a.slug}-thumbnail.jpg'

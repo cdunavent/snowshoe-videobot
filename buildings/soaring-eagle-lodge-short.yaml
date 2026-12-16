@@ -1,0 +1,77 @@
+name: Soaring Eagle Lodge
+format: short
+imagekit_folder: /Soaring-Eagle/EDITED
+voice: Chris 1
+music: travel-vlog-orchestral
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'One of the Newest Buildings at Snowshoe | Soaring Eagle Lodge #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/soaring-eagle-lodge/
+  description: 'One of the newest buildings at Snowshoe. Soaring Eagle Lodge sits next to the Soaring Eagle Express, with a beautiful hearth room, courtyard hot tubs, underground parking, and 10 Prime in the building. Condos range from one to six bedrooms.
+
+
+    Watch the full Soaring Eagle Lodge tour: https://youtu.be/7KwaOlS7D0c
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - Soaring Eagle Lodge Snowshoe
+  - 10 Prime
+  - Snowshoe WV condos
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe condos for sale
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: Soaring Eagle Lodge
+  line2: Soaring Eagle · WV
+  seconds: 4
+endcard_photo: soaring-eagle-hearth-room-window-and-fireplace-lounge.jpg
+sections:
+- chapter: Hook
+  text: One of the newest buildings at Snowshoe.
+  photos:
+  - file: soaring-eagle-covered-lodge-entrance.jpg
+    label: One of the newest buildings
+  - file: soaring-eagle-lobby-sign-seating-wide.jpg
+    cue: newest
+- chapter: Highlights
+  text: Soaring Eagle Lodge sits next to the Soaring Eagle Express, with a beautiful hearth room, courtyard hot tubs, underground parking, and 10 Prime in the building. Condos range from one to six bedrooms.
+  photos:
+  - file: soaring-eagle-lodge-tower-and-winter-lift.jpg
+    label: Next to Soaring Eagle Express
+  - file: soaring-eagle-hearth-room-vaulted-ceiling.jpg
+    cue: hearth room
+    label: Hearth room
+  - file: soaring-eagle-winter-hot-tub-terrace.jpg
+    cue: courtyard
+    label: Courtyard hot tubs
+  - file: soaring-eagle-covered-parking-garage.jpg
+    cue: underground parking
+  - file: /10-Prime/EDITED/10-prime-exterior-sign.jpg
+    cue: 10 Prime
+    label: 10 Prime on site
+  - file: Bright living room with fireplace and TV-1.jpg
+    cue: one to six
+    label: 1 to 6 bedrooms
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - Naturally bright vacation rental interior-6.jpg
+  - file: soaring-eagle-hearth-room-fireplace-gathering.jpg
+    cue: I'm Chris
+  - file: soaring-eagle-winter-balcony-sunset.jpg
+    cue: Call me

@@ -1,0 +1,77 @@
+name: Top of the World
+format: short
+imagekit_folder: /Top-of-the-World/EDITED
+voice: Chris 1
+music: banjo-romp
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'Ski Out at the Top of the Lift | Top of the World Snowshoe #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/top-of-the-world/
+  description: 'Ski right out at the top of the lift. Top of the World sits at the top of the Soaring Eagle Express, with green, blue and black trails outside, Hoots Bar and Grill on site, a rental shop, an indoor hot tub, and elevators.
+
+
+    Watch the full Top of the World tour: https://youtu.be/ZJ0MjFDLlAU
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - Top of the World Snowshoe
+  - Soaring Eagle Express
+  - Hoots
+  - Snowshoe WV condos
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe condos for sale
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: Top of the World
+  line2: Soaring Eagle · WV
+  seconds: 4
+endcard_photo: top-of-the-world-guest-luggage-carts.jpg
+sections:
+- chapter: Hook
+  text: Ski right out at the top of the lift.
+  photos:
+  - file: top-of-the-world-soaring-eagle-express-winter-skiers.jpg
+    label: Ski-in / ski-out
+  - file: top-of-the-world-winter-chairlift.jpg
+    cue: top of the lift
+- chapter: Highlights
+  text: Top of the World sits at the top of the Soaring Eagle Express, with green, blue and black trails outside, Hoots Bar and Grill on site, a rental shop, an indoor hot tub, and elevators.
+  photos:
+  - file: top-of-the-world-213-winter-parking-view.jpg
+    label: Top of Soaring Eagle Express
+  - file: /Snowshoe/EDITED/snowshoe-soaring-eagle-express-skiers-and-snowboarders.jpg
+    cue: green, blue
+    label: Green, blue & black trails
+  - file: top-of-the-world-hoots-welcome-sign.jpg
+    cue: Hoots
+    label: Hoots on site
+  - file: top-of-the-world-ski-rental-fitting-area.jpg
+    cue: rental shop
+  - file: top-of-the-world-indoor-hot-tub.jpg
+    cue: indoor hot tub
+    label: Indoor hot tub
+  - file: top-of-the-world-lobby-elevator-and-lockers.jpg
+    cue: elevators
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - top-of-the-world-214-living-room-vintage-ski-decor.jpg
+  - file: top-of-the-world-hoots-dining-room-with-guests.jpg
+    cue: I'm Chris
+  - file: top-of-the-world-324-winter-slope-and-lift-view.jpg
+    cue: Call me

@@ -1,0 +1,77 @@
+name: Treetop
+format: short
+imagekit_folder: /Treetop/EDITED
+voice: Chris 1
+music: wanderlust-indie-folk
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'Gated Snowshoe Townhomes in the Trees | Treetop #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/treetop/
+  description: 'Townhomes tucked into the trees, near the Village. Treetop is a gated community of two- and three-bedroom townhomes, most with wooded views, with a fire pit and grills, a basketball court, and its own shuttle stop. Flume Shack is close by.
+
+
+    Watch the full Treetop tour: https://youtu.be/CPd_nMiTmh4
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - Treetop Snowshoe
+  - Snowshoe WV condos
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe condos for sale
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: Treetop
+  line2: Near the Village · WV
+  seconds: 4
+endcard_photo: treetop-living-room-ski-art.jpg
+sections:
+- chapter: Hook
+  text: Townhomes tucked into the trees, near the Village.
+  photos:
+  - treetop-frosted-forest-sign.jpg
+  - file: treetop-winter-townhomes-with-deer.jpg
+    cue: into the trees
+- chapter: Highlights
+  text: Treetop is a gated community of two- and three-bedroom townhomes, most with wooded views, with a fire pit and grills, a basketball court, and its own shuttle stop. Flume Shack is close by.
+  photos:
+  - file: Snowy Treetop Gate, SUV with Skis.png
+    label: Gated community
+  - file: treetop-blue-bedroom-wood-bed.jpg
+    cue: two- and three-bedroom
+    label: 2 & 3 bedrooms
+  - file: treetop-sunny-deck-blue-chairs-grill.jpg
+    cue: wooded views
+    label: Wooded views
+  - file: treetop-firepit-grill-seating.jpg
+    cue: fire pit
+    label: Fire pit & grills
+  - file: treetop-basketball-summer.jpg
+    cue: basketball
+  - file: treetop-snowy-shuttle-stop.jpg
+    cue: shuttle stop
+    label: Own shuttle stop
+  - file: /Flume-Shack/EDITED/flume-shack-skiers-at-service-window.jpg
+    cue: Flume Shack
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - treetop-living-room-stone-fireplace.jpg
+  - file: treetop-kitchen-and-dining-table.jpg
+    cue: I'm Chris
+  - file: treetop-snow-covered-entrance.jpg
+    cue: Call me

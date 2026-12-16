@@ -1,0 +1,77 @@
+name: Timbers
+format: short
+imagekit_folder: /Timbers/EDITED
+voice: Chris 1
+music: fried-taters-bluegrass
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'Your Own Log Home at Snowshoe, with a Garage | Timbers #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/timbers/
+  description: 'Your own log home at Snowshoe, with a garage. Timbers is a community of single-family log homes, about a five-minute walk from the Soaring Eagle Express. Every home has a private driveway, a garage, and a deck, with 10 Prime and Hoots right next door.
+
+
+    Watch the full Timbers tour: https://youtu.be/TMLcD2YnQoM
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - Timbers Snowshoe
+  - Snowshoe log homes
+  - Snowshoe WV condos
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe condos for sale
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: Timbers
+  line2: Soaring Eagle · WV
+  seconds: 4
+endcard_photo: timbers-front-exterior-elevated.jpg
+sections:
+- chapter: Hook
+  text: Your own log home at Snowshoe, with a garage.
+  photos:
+  - file: timbers-log-home-and-covered-porch.jpg
+    label: Single-family log homes
+  - file: timbers-front-balconies-garage.jpg
+    cue: garage
+    label: Garage & driveway
+- chapter: Highlights
+  text: Timbers is a community of single-family log homes, about a five-minute walk from the Soaring Eagle Express. Every home has a private driveway, a garage, and a deck, with 10 Prime and Hoots right next door.
+  photos:
+  - timbers-entrance-sign.jpg
+  - file: /Snowshoe/EDITED/snowshoe-snow-groomer-at-soaring-eagle-express.jpg
+    cue: five-minute
+    label: 5 min to Soaring Eagle
+  - file: timbers-log-home-driveway-view.jpg
+    cue: private driveway
+  - file: timbers-covered-deck-and-view.jpg
+    cue: a deck
+    label: Private deck
+  - file: /10-Prime/EDITED/10-prime-exterior-sign.jpg
+    cue: 10 Prime
+    label: 10 Prime next door
+  - file: /Hoots/EDITED/hoots-deck-and-soaring-eagle-lift.jpg
+    cue: Hoots
+    label: Hoots next door
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - Sunlit winter cabin dining view.png
+  - file: Sunny winter cabin view through glass.png
+    cue: I'm Chris
+  - file: timbers-covered-porch-exterior.jpg
+    cue: Call me

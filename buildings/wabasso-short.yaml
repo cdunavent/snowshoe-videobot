@@ -1,0 +1,77 @@
+name: Wabasso
+format: short
+imagekit_folder: /Wabasso/EDITED
+voice: Chris 1
+music: folk-guitar-optimistic
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'A Gated Snowshoe Hideaway in the Trees | Wabasso #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/wabasso/
+  description: 'A gated hideaway in the trees. Wabasso is twenty-four townhome-style condos on South Mountain, near Upper Flume and Flume Shack. Every home has its own deck and covered parking underneath, plus a community fire pit and a bike wash rack.
+
+
+    Watch the full Wabasso tour: https://youtu.be/iQ2coNuQIKk
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - Wabasso Snowshoe
+  - Flume Shack
+  - Snowshoe WV condos
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe condos for sale
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: Wabasso
+  line2: South Mountain · WV
+  seconds: 4
+endcard_photo: wabasso-bedroom-iron-bed-balcony.jpg
+sections:
+- chapter: Hook
+  text: A gated hideaway in the trees.
+  photos:
+  - file: Snowy Wabasso Forest Entrance.jpg
+    label: Gated community
+  - file: Mountain Cabins Along a Forest Road.jpg
+    cue: in the trees
+- chapter: Highlights
+  text: Wabasso is twenty-four townhome-style condos on South Mountain, near Upper Flume and Flume Shack. Every home has its own deck and covered parking underneath, plus a community fire pit and a bike wash rack.
+  photos:
+  - file: wabasso-winter-townhomes-aerial.jpg
+    label: 24 townhome-style condos
+  - file: /Flume-Shack/EDITED/flume-shack-snowy-slope-side-view.jpg
+    cue: Upper Flume
+    label: Near Upper Flume
+  - file: wabasso-exterior-stairs-and-raised-deck.jpg
+    cue: own deck
+    label: Private decks
+  - file: wabasso-exterior-deck-covered-parking.jpg
+    cue: covered parking
+    label: Covered parking
+  - file: Snowy Apres-Ski by the Firepit.jpg
+    cue: fire pit
+  - file: Forest Bike Wash Rack with Mountain Bike.jpg
+    cue: bike wash
+    label: Bike wash rack
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - wabasso-living-room-stone-fireplace.jpg
+  - file: wabasso-kitchen-range-and-granite-counters.jpg
+    cue: I'm Chris
+  - file: wabasso-winter-townhome-balcony.jpg
+    cue: Call me

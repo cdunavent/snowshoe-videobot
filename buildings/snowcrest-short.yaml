@@ -1,0 +1,78 @@
+name: Snowcrest
+format: short
+imagekit_folder: /Snowcrest/EDITED
+voice: Chris 1
+music: folk-acoustic-guitar
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'Snowshoe Condos with Sunrooms and Four Hot Tubs | Snowcrest #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/snowcrest/
+  description: 'Most of these condos have a sunroom. Snowcrest is across from Soaring Eagle Lodge, about five minutes on foot from the lift, with four indoor hot tubs, a game room, a laundromat on every floor, a fire pit, and the free shuttle next door.
+
+
+    Watch the full Snowcrest tour: https://youtu.be/N9xfph4kubw
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - Snowcrest Snowshoe
+  - Soaring Eagle
+  - Snowshoe WV condos
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe condos for sale
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: Snowcrest
+  line2: Soaring Eagle · WV
+  seconds: 4
+endcard_photo: snowcrest-condo-exterior-and-parking.jpg
+sections:
+- chapter: Hook
+  text: Most of these condos have a sunroom.
+  photos:
+  - file: snowcrest-enclosed-balcony-cabin-view.jpg
+    label: Sunrooms
+  - file: snowcrest-window-seating-nook.jpg
+    cue: sunroom
+- chapter: Highlights
+  text: Snowcrest is across from Soaring Eagle Lodge, about five minutes on foot from the lift, with four indoor hot tubs, a game room, a laundromat on every floor, a fire pit, and the free shuttle next door.
+  photos:
+  - file: snowcrest-wooden-entrance-sign.jpg
+    label: Across from Soaring Eagle Lodge
+  - file: /Top-of-the-World/EDITED/top-of-the-world-soaring-eagle-express-winter-skiers.jpg
+    cue: five minutes
+    label: 5 min to the lift
+  - file: snowcrest-indoor-hot-tub-with-guests.jpg
+    cue: indoor hot tubs
+    label: 4 indoor hot tubs
+  - file: snowcrest-game-room-billiards-and-arcade.jpg
+    cue: game room
+  - file: snowcrest-shared-laundry-room.jpg
+    cue: laundromat
+    label: Laundry on every floor
+  - file: snowcrest-winter-fireside-gathering.jpg
+    cue: fire pit
+  - file: timbers-bus-stop-11-shelter.jpg
+    cue: free shuttle
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - snowcrest-living-room-fireplace-and-breakfast-bar.jpg
+  - file: snowcrest-lobby-elevator-and-seating.jpg
+    cue: I'm Chris
+  - file: snowcrest-covered-main-entrance.jpg
+    cue: Call me
