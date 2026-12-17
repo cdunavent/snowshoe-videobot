@@ -40,18 +40,18 @@ title_card:
 endcard_photo: powderidge-sunset-mountain-aerial.jpg
 hook:
   shots:
-    - {photo: powderidge-winter-trail-balconies-aerial.jpg, text: "Slopeside on\nNorth Mountain.", seconds: 1.1}
+    - {photo: powderidge-winter-ski-trail-townhomes.jpg, text: "Slopeside on\nNorth Mountain.", seconds: 1.1}
     - {photo: powderidge-skiers-passing-slope-side-condos.jpg, text: "The quiet side\nof the mountain.", seconds: 1.1}
-    - {photo: powderidge-camp-four-shuttle-stop.jpg, text: "Shuttle across\nthe street.", seconds: 1.1}
+    - {photo: powderidge-summer-deck-seating-and-trees.jpg, text: "Fireplaces, mudrooms\n& decks.", seconds: 1.1}
 sections:
   - chapter: "Location on North Mountain"
     text: >-
       Powderidge sits on North Mountain, near the top of the Powderidge lift, on the quiet side of
       the mountain. It's 84 condos spread across 12 buildings, about half a mile from the Village.
     photos:
-      - {file: powderidge-aerial-condo-row-and-mountain-ridges.jpg, label: North Mountain · Snowshoe}
+      - {file: powderidge-snow-covered-townhomes-aerial.jpg, label: North Mountain · Snowshoe}
       - {file: powderidge-winter-ridgeline-from-ski-trail.jpg, cue: quiet side, label: The quiet side of the mountain}
-      - {file: powderidge-snow-covered-townhomes-aerial.jpg, cue: 84 condos, label: 84 units · 12 buildings}
+      - {file: powderidge-winter-townhomes-aerial.jpg, cue: 84 condos, label: 84 units · 12 buildings}
   - chapter: "Slopeside skiing & riding"
     text: >-
       Skiers and riders are slopeside here, with the Powderidge lift and the Basin's northern trails
@@ -66,9 +66,10 @@ sections:
       Choose a one-bedroom condo, a two-bedroom flat, or a two-bedroom townhome-style unit. Many have
       fireplaces for cozy nights after a day on the snow.
     photos:
-      - {file: powderidge-winter-townhomes-aerial.jpg, label: 1BR condos · 2BR flats · 2BR townhomes}
-      - {file: powderidge-summer-townhomes-mountain-panorama.jpg, cue: townhome-style}
-      - {file: powderidge-firewood-gravel-storage.jpg, cue: fireplaces, label: Fireplaces}
+      - {file: powderidge-kitchen-sink-facing-living-room.jpg, label: 1BR condos · 2BR flats · 2BR townhomes}
+      - {file: powderidge-bedroom-bear-quilt-woodland-view.jpg, cue: two-bedroom townhome}
+      - {file: powderidge-kitchen-breakfast-bar-four-stools.jpg, cue: Many have}
+      - {file: powderidge-firewood-storage-building.jpg, cue: cozy nights, label: Fireplaces}
   - chapter: "Built for ski days"
     text: >-
       Mudrooms give you a place to drop wet boots and gear, and private decks look out over the
@@ -76,16 +77,15 @@ sections:
     photos:
       - {file: powderidge-exterior-entrance-stairs.jpg, label: Mudrooms for ski gear}
       - {file: powderidge-winter-condo-decks-and-exterior.jpg, cue: private decks, label: Private decks}
-      - {file: powderidge-summer-rear-balconies-aerial.jpg, cue: over the mountains}
       - {file: powderidge-parking-area.jpg, cue: large parking lot, label: Large parking lot}
   - chapter: "Why owners like it"
     text: >-
       For buyers who want slopeside living without the Village crowds, Powderidge is a great fit, and
       owners can bring their pets.
     photos:
-      - powderidge-winter-ski-trail-townhomes.jpg
-      - {file: powderidge-skiers-beside-lift-station.jpg, cue: great fit}
-      - {file: powderidge-aerial-condos-and-ski-terrain.jpg, cue: pets, label: Pet-friendly for owners}
+      - powderidge-skiers-beside-lift-station.jpg
+      - {file: powderidge-kitchen-range-microwave-and-refrigerator.jpg, cue: great fit}
+      - {file: powderidge-entrances-23-and-18.jpg, cue: pets, label: Pet-friendly for owners}
   - chapter: "Buying & renting at Powderidge"
     text: >-
       In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
@@ -96,5 +96,7 @@ sections:
     photos:
       - powderidge-winter-skiers-trail-view.jpg
       - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
-      - {file: powderidge-skiers-and-snowboarders-at-trail-junction.jpg, cue: across the resort}
-      - {file: powderidge-winter-chairlift-trail-access.jpg, cue: check the link}
+      - {file: powderidge-bedroom-quilt-tv-and-closet.jpg, cue: across the resort}
+      - {file: powderidge-bathroom-oak-vanity-tub.jpg, cue: perform as rentals}
+      - {file: powderidge-skiers-and-snowboarders-at-trail-junction.jpg, cue: check the link}
+      - {file: powderidge-winter-chairlift-trail-access.jpg, cue: Call me}
