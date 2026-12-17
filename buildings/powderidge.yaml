@@ -41,7 +41,7 @@ endcard_photo: powderidge-sunset-mountain-aerial.jpg
 hook:
   shots:
     - {photo: powderidge-winter-ski-trail-townhomes.jpg, text: "Slopeside on\nNorth Mountain.", seconds: 1.1}
-    - {photo: powderidge-skiers-passing-slope-side-condos.jpg, text: "The quiet side\nof the mountain.", seconds: 1.1}
+    - {photo: powderidge-winter-ridgeline-from-ski-trail.jpg, text: "The quiet side\nof the mountain.", seconds: 1.1}
     - {photo: powderidge-summer-deck-seating-and-trees.jpg, text: "Fireplaces, mudrooms\n& decks.", seconds: 1.1}
 sections:
   - chapter: "Location on North Mountain"
@@ -59,7 +59,7 @@ sections:
     photos:
       - {file: powderidge-snowboarder-and-skier-by-trail-sign.jpg, label: Slopeside}
       - {file: powderidge-ski-trail-and-lift-station.jpg, cue: Powderidge lift}
-      - {file: powderidge-skiers-on-wooded-trail.jpg, cue: northern trails, label: The Basin's northern trails}
+      - {file: powderidge-skiers-and-snowboarders-at-trail-junction.jpg, cue: northern trails, label: The Basin's northern trails}
       - {file: powderidge-camp-four-shuttle-stop.jpg, cue: resort shuttle, label: Shuttle across the street}
   - chapter: "Condos & townhomes"
     text: >-
@@ -86,7 +86,7 @@ sections:
       owners can bring their pets.
     photos:
       - powderidge-snowy-entry-lift-view.jpg
-      - {file: powderidge-skiers-beside-lift-station.jpg, cue: without the Village}
+      - {file: powderidge-outdoor-stairway-and-walkway-lights.jpg, cue: without the Village}
       - {file: powderidge-kitchen-sink-facing-living-room.jpg, cue: great fit}
       - {file: powderidge-entrances-23-and-18.jpg, cue: pets, label: Pet-friendly for owners}
   - chapter: "Buying & renting at Powderidge"
@@ -97,9 +97,9 @@ sections:
       To see what's for sale at Powderidge, check the link below. I'm Chris, broker with Snowshoe
       Premier Realty. Questions? Call me at 301-501-7231.
     photos:
-      - powderidge-winter-skiers-trail-view.jpg
+      - powderidge-wooden-entrance-sign.jpg
       - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos, label: Mountaintop Condos rentals}
       - {file: powderidge-bedroom-quilt-tv-and-closet.jpg, cue: across the resort}
       - {file: powderidge-bathroom-oak-vanity-tub.jpg, cue: perform as rentals}
-      - {file: powderidge-skiers-and-snowboarders-at-trail-junction.jpg, cue: check the link}
-      - {file: powderidge-winter-chairlift-trail-access.jpg, cue: Call me}
+      - {file: powderidge-summer-townhomes-lake-panorama.jpg, cue: check the link}
+      - {file: powderidge-exterior-entrance-stairs.jpg, cue: Call me}
