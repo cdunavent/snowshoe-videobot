@@ -50,7 +50,7 @@ sections:
       the mountain. It's 84 condos spread across 12 buildings, about half a mile from the Village.
     photos:
       - {file: powderidge-snow-covered-townhomes-aerial.jpg, label: North Mountain · Snowshoe}
-      - {file: powderidge-winter-ridgeline-from-ski-trail.jpg, cue: quiet side, label: The quiet side of the mountain}
+      - {file: powderidge-winter-sign-and-green-roofs.jpg, cue: quiet side, label: The quiet side of the mountain}
       - {file: powderidge-winter-townhomes-aerial.jpg, cue: 84 condos, label: 84 units · 12 buildings}
   - chapter: "Slopeside skiing & riding"
     text: >-
@@ -66,25 +66,28 @@ sections:
       Choose a one-bedroom condo, a two-bedroom flat, or a two-bedroom townhome-style unit. Many have
       fireplaces for cozy nights after a day on the snow.
     photos:
-      - {file: powderidge-kitchen-sink-facing-living-room.jpg, label: 1BR condos · 2BR flats · 2BR townhomes}
+      - {file: powderidge-living-room-live-edge-table.jpg, label: 1BR condos · 2BR flats · 2BR townhomes}
       - {file: powderidge-bedroom-bear-quilt-woodland-view.jpg, cue: two-bedroom townhome}
       - {file: powderidge-kitchen-breakfast-bar-four-stools.jpg, cue: Many have}
-      - {file: powderidge-firewood-gravel-storage.jpg, cue: cozy nights, label: Fireplaces}
+      - {file: powderidge-fireplace-and-mountain-tv.jpg, cue: cozy nights, label: Fireplaces}
   - chapter: "Built for ski days"
     text: >-
       Mudrooms give you a place to drop wet boots and gear, and private decks look out over the
       mountains. There's also a large parking lot, so finding a spot is easy.
     photos:
-      - {file: powderidge-exterior-entrance-stairs.jpg, label: Mudrooms for ski gear}
-      - {file: powderidge-winter-condo-decks-and-exterior.jpg, cue: private decks, label: Private decks}
+      - {file: powderidge-blue-entryway-wall-rack.jpg, label: Mudrooms for ski gear}
+      - {file: powderidge-entry-bench-and-stairs.jpg, cue: wet boots}
+      - {file: powderidge-deck-grill-mountain-view.jpg, cue: private decks, label: Private decks}
+      - {file: powderidge-winter-condo-decks-and-exterior.jpg, cue: over the mountains}
       - {file: powderidge-parking-area.jpg, cue: large parking lot, label: Large parking lot}
   - chapter: "Why owners like it"
     text: >-
       For buyers who want slopeside living without the Village crowds, Powderidge is a great fit, and
       owners can bring their pets.
     photos:
-      - powderidge-skiers-beside-lift-station.jpg
-      - {file: powderidge-kitchen-range-microwave-and-refrigerator.jpg, cue: great fit}
+      - powderidge-snowy-entry-lift-view.jpg
+      - {file: powderidge-skiers-beside-lift-station.jpg, cue: without the Village}
+      - {file: powderidge-kitchen-sink-facing-living-room.jpg, cue: great fit}
       - {file: powderidge-entrances-23-and-18.jpg, cue: pets, label: Pet-friendly for owners}
   - chapter: "Buying & renting at Powderidge"
     text: >-
