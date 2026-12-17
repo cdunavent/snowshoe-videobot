@@ -1295,7 +1295,16 @@ if __name__ == '__main__':
                 (w / f).rename(w / f'{f}.{stamp}.bak')
         build(a.slug, True)
     elif a.cmd == 'setthumb':
-        yt_set_thumbnail(a.slug)
+        for sl in a.slug.split(','):
+            print('=====', sl, flush=True)
+            try:
+                yt_set_thumbnail(sl)
+                vid = json.loads((ROOT / 'out' / f'{sl}.youtube.json').read_text())['id']
+                st = requests.get(f'{YT}/videos', headers=yth(), timeout=60,
+                                  params={'part': 'status', 'id': vid}).json()['items'][0]['status']
+                print('privacy:', st.get('privacyStatus'), st.get('uploadStatus'), flush=True)
+            except Exception as e:
+                print('ERROR', sl, e, flush=True)
     elif a.cmd == 'refresh':
         yt_refresh(a.slug)
     elif a.cmd == 'banners':
