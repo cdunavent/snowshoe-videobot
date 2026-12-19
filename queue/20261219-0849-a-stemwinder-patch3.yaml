@@ -1,0 +1,1 @@
+args: [patch, stemwinder, --old, "Inside, these multi-level homes offer three, four and five bedrooms, with full kitchens, spacious living areas and wood-burning fireplaces.", --new, "Inside, these multi-level homes range from two to five bedrooms, with full kitchens, spacious living areas and wood-burning fireplaces."]

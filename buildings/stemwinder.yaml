@@ -8,7 +8,7 @@ youtube:
   title: "Stemwinder Snowshoe WV Townhome Tour | Slopeside Homes Next to the Powder Monkey Lift"
   community_url: https://www.snowshoemtnhomes.com/stemwinder/
   description: |
-    A quick tour of Stemwinder at Snowshoe Mountain Resort in West Virginia: slopeside townhomes at the north end of Snowshoe Village, next to the Powder Monkey lift and the Heisler Way beginner trail. Multi-level homes with three, four and five bedrooms, full kitchens, wood-burning fireplaces, private decks with slope, forest and mountain views, mudrooms with ski storage (some with boot dryers), in-unit laundry and outdoor parking close to the homes. A short walk to the Village, close to Shavers Centre, and just across Snowshoe Drive from Western Territory.
+    A quick tour of Stemwinder at Snowshoe Mountain Resort in West Virginia: slopeside townhomes at the north end of Snowshoe Village, next to the Powder Monkey lift and the Heisler Way beginner trail. Multi-level homes with two to five bedrooms, full kitchens, wood-burning fireplaces, private decks with slope, forest and mountain views, mudrooms with ski storage (some with boot dryers), in-unit laundry and outdoor parking close to the homes. A short walk to the Village, close to Shavers Centre, and just across Snowshoe Drive from Western Territory.
 
     I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental company that manages homes at Stemwinder, so I can tell you how these townhomes actually rent, not just how they look.
   faq:
@@ -17,7 +17,7 @@ youtube:
     - q: Is Stemwinder slopeside?
       a: Yes. Stemwinder is a slopeside townhome community, and some homes have direct access to the slopes.
     - q: How many bedrooms do Stemwinder townhomes have?
-      a: The multi-level homes have three, four or five bedrooms.
+      a: The multi-level homes range from two to five bedrooms.
     - q: What features do the townhomes have?
       a: Full kitchens, spacious living areas, wood-burning fireplaces, private decks, mudrooms with ski storage, in-unit laundry and, in some homes, boot dryers.
     - q: Does Stemwinder have parking?
@@ -62,11 +62,11 @@ sections:
       - {file: /Snowshoe/EDITED/snowshoe-western-express-winter-mountain-view.jpg, cue: Western Territory}
   - chapter: "Inside the homes"
     text: >-
-      Inside, these multi-level homes offer three, four and five bedrooms, with full kitchens,
+      Inside, these multi-level homes range from two to five bedrooms, with full kitchens,
       spacious living areas and wood-burning fireplaces. That's plenty of room for families and
       groups of friends.
     photos:
-      - {file: stemwinder-bedroom-blue-quilt.jpg, label: "3, 4 & 5 bedrooms"}
+      - {file: stemwinder-bedroom-blue-quilt.jpg, label: "2 to 5 bedrooms"}
       - {file: stemwinder-kitchen-island-four-stools.jpg, cue: full kitchens}
       - {file: stemwinder-dining-room-deck-view.jpg, cue: spacious living}
       - {file: stemwinder-dining-living-fireplace.jpg, cue: wood-burning, label: Wood-burning fireplaces}
