@@ -1,0 +1,1 @@
+args: [patch, stemwinder, --old, "Outdoor parking sits close to the townhomes, and at Stemwinder II, owners can bring their pets.", --new, "Outdoor parking sits close to the townhomes, and at Stemwinder, owners can bring their pets."]

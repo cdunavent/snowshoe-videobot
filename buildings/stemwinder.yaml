@@ -23,7 +23,7 @@ youtube:
     - q: Does Stemwinder have parking?
       a: Yes, outdoor parking close to the townhomes.
     - q: Is Stemwinder pet-friendly?
-      a: At Stemwinder II, pets are allowed for owners, but not for rental guests.
+      a: At Stemwinder, pets are allowed for owners, but not for rental guests.
   tags: [Stemwinder Snowshoe, Stemwinder townhomes, Stemwinder II, Snowshoe WV townhomes, Snowshoe Mountain real estate, Snowshoe townhomes for sale, slopeside townhome West Virginia, Powder Monkey lift, Heisler Way, Snowshoe Village, Snowshoe Premier Realty, vacation rental investment, Snowshoe Mountain Resort, Snowshoe West Virginia, West Virginia ski home]
   hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiTownhome]
   category: 19   # Travel & Events
@@ -83,14 +83,14 @@ sections:
   - chapter: "Built for ski days"
     text: >-
       Mudrooms with ski storage make getting out the door easy, some homes even have boot dryers,
-      and each home has its own laundry. Outdoor parking sits close to the townhomes, and at Stemwinder II, owners
+      and each home has XX
       can bring their pets.
     photos:
       - stemwinder-entryway-gear-storage.jpg
       - {file: stemwinder-entryway-ski-storage-boot-dryer.jpg, cue: boot dryers, label: Boot dryers in some homes}
       - {file: stemwinder-stacked-washer-dryer.jpg, cue: own laundry, label: In-unit laundry}
       - {file: stemwinder-townhomes-parking-exterior.jpg, cue: Outdoor parking, label: Parking by the homes}
-      - {file: stemwinder-ii-entrance-sign-parking.jpg, cue: Stemwinder II, label: Pet-friendly for owners}
+      - {file: stemwinder-ii-entrance-sign-parking.jpg, cue: owners can bring, label: Pet-friendly for owners}
   - chapter: "Buying & renting at Stemwinder"
     text: >-
       With this much space, Stemwinder is a favorite with groups. In addition to real estate sales,
