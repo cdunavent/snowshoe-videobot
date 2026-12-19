@@ -33,7 +33,7 @@ title_card:
   line1: Blackbear Crossing
   line2: Ski-Out Townhomes · Snowshoe, WV
   seconds: 6
-endcard_photo: blackbear-crossing-11-aerial-location.jpg
+endcard_photo: blackbear-crossing-pavilion-grills-and-picnic-table.jpg
 # Quick-cut opener before the voice starts (about 1 second each)
 hook:
   shots:
@@ -108,7 +108,9 @@ sections:
       Snowshoe Premier Realty. Questions? Call me at 301-501-7231.
     photos:
       - blackbear-crossing-kitchen-island.jpg
+      - {file: blackbear-crossing-bedroom-wooded-view.jpg, cue: Mountaintop Condos}
       - {file: blackbear-crossing-bunk-room-blue-bedding.jpg, cue: most of the buildings}
       - {file: blackbear-crossing-bedroom-green-quilt.jpg, cue: rental income}
       - {file: blackbear-crossing-aerial-yellow-star-townhouse.jpg, cue: for sale}
       - {file: blackbear-crossing-pavilion-and-fire-pit-seating.jpg, cue: "I'm Chris"}
+      - {file: blackbear-crossing-winter-aerial-rooftops.jpg, cue: "Questions?"}
