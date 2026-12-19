@@ -46,6 +46,7 @@ sections:
       get all the space of a mountain home with the slopes just outside.
     photos:
       - stemwinder-snowy-townhomes-aerial.jpg
+      - {file: /Snowshoe/EDITED/snowshoe-winter-village-ski-slope-overlook.jpg, cue: north end}
       - {file: stemwinder-10-winter-entry-exterior.jpg, cue: space of a mountain home, label: Slopeside townhomes}
       - {file: stemwinder-porch-snowy-ski-trail-view.jpg, cue: slopes just outside}
   - chapter: "Location: Powder Monkey & the Village"
@@ -100,7 +101,10 @@ sections:
       301-501-7231.
     photos:
       - stemwinder-kitchen-coffee-breakfast.jpg
+      - {file: stemwinder-lounge-seating-and-mirror.jpg, cue: real estate sales}
       - {file: stemwinder-10-slopeside-escape-door.jpg, cue: Mountaintop Condos}
+      - {file: stemwinder-ski-storage-racks.jpg, cue: manages homes here}
       - {file: stemwinder-green-season-townhomes-aerial.jpg, cue: perform as rentals}
       - {file: stemwinder-snowshoe-trail-map-wall-art.jpg, cue: for sale}
       - {file: stemwinder-boot-room-cubbies.jpg, cue: "I'm Chris"}
+      - {file: stemwinder-summer-deck-lake-view.jpg, cue: Questions}
