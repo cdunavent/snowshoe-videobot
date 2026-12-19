@@ -95,7 +95,7 @@ sections:
       Realty. Questions? Call me at 301-501-7231.
     photos:
       - powder-monkey-lift-terminal-winter.jpg
-      - {file: powder-monkey-driveway-directional-sign.jpg, cue: Mountaintop Condos}
+      - {file: /Snowshoe/EDITED/snowshoe-welcome-to-the-mountain-sign-and-skiers.jpg, cue: Mountaintop Condos}
       - {file: /Snowshoe/EDITED/snowshoe-basin-ski-trails-and-ridgeline-winter-aerial.jpg, cue: operates in most}
       - {file: /Snowshoe/EDITED/snowshoe-powder-monkey-winter-lift-queue-skiers.jpg, cue: rental income}
       - {file: powder-monkey-bathroom-vanity.jpg, cue: for sale}
