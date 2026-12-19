@@ -38,7 +38,7 @@ endcard_photo: blackbear-crossing-pavilion-grills-and-picnic-table.jpg
 hook:
   shots:
     - {photo: blackbear-crossing-winter-aerial-townhouses.jpg, text: "Room for\nthe whole crew.", seconds: 1.1}
-    - {photo: blackbear-crossing-ski-trail-access-v2.jpg, text: "Ski out to\nBlack Bear.", seconds: 1.1}
+    - {photo: blackbear-crossing-ski-trail-access-v2.jpg, text: "Ski Out From\nBlackbear Crossing", seconds: 1.1}
     - {photo: blackbear-crossing-open-hot-tub-wooded-deck.jpg, text: "Private\nhot tubs.", seconds: 1.1}
 # Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
 sections:
