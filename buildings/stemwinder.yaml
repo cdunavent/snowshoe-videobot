@@ -8,7 +8,7 @@ youtube:
   title: "Stemwinder Snowshoe WV Townhome Tour | Slopeside Homes Next to the Powder Monkey Lift"
   community_url: https://www.snowshoemtnhomes.com/stemwinder/
   description: |
-    A quick tour of Stemwinder at Snowshoe Mountain Resort in West Virginia: slopeside townhomes at the north end of Snowshoe Village, next to the Powder Monkey lift and the Heisler Way beginner trail. Multi-level homes with three, four and five bedrooms, full kitchens, wood-burning fireplaces, private decks with slope, forest and mountain views, mudrooms with ski storage and boot dryers, in-unit laundry and outdoor parking close to the homes. A short walk to the Village, close to Shavers Centre, and just across Snowshoe Drive from Western Territory.
+    A quick tour of Stemwinder at Snowshoe Mountain Resort in West Virginia: slopeside townhomes at the north end of Snowshoe Village, next to the Powder Monkey lift and the Heisler Way beginner trail. Multi-level homes with three, four and five bedrooms, full kitchens, wood-burning fireplaces, private decks with slope, forest and mountain views, mudrooms with ski storage (some with boot dryers), in-unit laundry and outdoor parking close to the homes. A short walk to the Village, close to Shavers Centre, and just across Snowshoe Drive from Western Territory.
 
     I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental company that manages homes at Stemwinder, so I can tell you how these townhomes actually rent, not just how they look.
   faq:
@@ -19,7 +19,7 @@ youtube:
     - q: How many bedrooms do Stemwinder townhomes have?
       a: The multi-level homes have three, four or five bedrooms.
     - q: What features do the townhomes have?
-      a: Full kitchens, spacious living areas, wood-burning fireplaces, private decks, mudrooms with ski storage and boot dryers, and in-unit laundry.
+      a: Full kitchens, spacious living areas, wood-burning fireplaces, private decks, mudrooms with ski storage, in-unit laundry and, in some homes, boot dryers.
     - q: Does Stemwinder have parking?
       a: Yes, outdoor parking close to the townhomes.
     - q: Is Stemwinder pet-friendly?
@@ -82,12 +82,12 @@ sections:
       - {file: stemwinder-chairlift-winter-exterior.jpg, cue: skiers and riders}
   - chapter: "Built for ski days"
     text: >-
-      Mudrooms with ski storage and boot dryers make getting out the door easy, and each home has
-      its own laundry. Outdoor parking sits close to the townhomes, and at Stemwinder II, owners
+      Mudrooms with ski storage make getting out the door easy, some homes even have boot dryers,
+      and each home has its own laundry. Outdoor parking sits close to the townhomes, and at Stemwinder II, owners
       can bring their pets.
     photos:
       - stemwinder-entryway-gear-storage.jpg
-      - {file: stemwinder-entryway-ski-storage-boot-dryer.jpg, cue: boot dryers, label: Ski storage & boot dryers}
+      - {file: stemwinder-entryway-ski-storage-boot-dryer.jpg, cue: boot dryers, label: Boot dryers in some homes}
       - {file: stemwinder-stacked-washer-dryer.jpg, cue: own laundry, label: In-unit laundry}
       - {file: stemwinder-townhomes-parking-exterior.jpg, cue: Outdoor parking, label: Parking by the homes}
       - {file: stemwinder-ii-entrance-sign-parking.jpg, cue: Stemwinder II, label: Pet-friendly for owners}
