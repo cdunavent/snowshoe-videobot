@@ -38,7 +38,7 @@ hook:
   shots:
     - {photo: stemwinder-winter-slopeside-townhomes.jpg, text: "Slopeside\ntownhomes.", seconds: 1.1}
     - {photo: stemwinder-deck-skiers-chairlift-view.jpg, text: "Lift views\nfrom the deck.", seconds: 1.1}
-    - {photo: stemwinder-dining-living-fireplace.jpg, text: "Room for\nthe whole crew.", seconds: 1.1}
+    - {photo: stemwinder-living-room-pine-paneling.jpg, text: "Room for\nthe whole crew.", seconds: 1.1}
 sections:
   - chapter: "Slopeside townhomes"
     text: >-
@@ -69,7 +69,7 @@ sections:
       - {file: stemwinder-bedroom-blue-quilt.jpg, label: "3, 4 & 5 bedrooms"}
       - {file: stemwinder-kitchen-island-four-stools.jpg, cue: full kitchens}
       - {file: stemwinder-dining-room-deck-view.jpg, cue: spacious living}
-      - {file: stemwinder-living-room-pine-paneling.jpg, cue: wood-burning, label: Wood-burning fireplaces}
+      - {file: stemwinder-dining-living-fireplace.jpg, cue: wood-burning, label: Wood-burning fireplaces}
       - {file: stemwinder-game-room-foosball-mountain-view.jpg, cue: families}
   - chapter: "Decks & views"
     text: >-
