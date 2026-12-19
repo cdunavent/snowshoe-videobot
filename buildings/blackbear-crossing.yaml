@@ -1,36 +1,36 @@
-name: Blackbear Crossing
+name: Black Bear Crossing
 imagekit_folder: /Blackbear-Crossing/EDITED
 voice: Chris 1
 music: folk-acoustic-guitar
 # Approved take (ElevenLabs history id). Leave blank to generate a new take.
 history_item_id:
 youtube:
-  title: "Blackbear Crossing Snowshoe WV Townhome Tour | Ski-Out 4-5 Bedroom Townhomes with Hot Tubs"
+  title: "Black Bear Crossing Snowshoe WV Townhome Tour | Ski-Out 4-5 Bedroom Townhomes with Hot Tubs"
   community_url: https://www.snowshoemtnhomes.com/black-bear-crossing/
   description: |
-    A quick tour of Blackbear Crossing at Snowshoe Mountain Resort in West Virginia: a community of townhomes just off Snowshoe Drive, most with four or five bedrooms. Skiers and riders can take the stairs from the property down to the Black Bear trail and ski or ride out. Inside: stone fireplaces, bunk rooms, a washer and dryer, and private hot tubs on covered decks (some homes also have ski boot dryers). Outside: a covered pavilion with grills, picnic tables and an outdoor projector screen, plus a courtyard with a fire pit, hammock, Adirondack chairs and cornhole. Parking lot, EV charging, and pet-friendly for homeowners.
+    A quick tour of Black Bear Crossing at Snowshoe Mountain Resort in West Virginia: a community of townhomes just off Snowshoe Drive, most with four or five bedrooms. Skiers and riders can take the stairs from the property down to the Black Bear trail and ski or ride out. Inside: stone fireplaces, bunk rooms, a washer and dryer, and private hot tubs on covered decks (some homes also have ski boot dryers). Outside: a covered pavilion with grills, picnic tables and an outdoor projector screen, plus a courtyard with a fire pit, hammock, Adirondack chairs and cornhole. Parking lot, EV charging, and pet-friendly for homeowners.
 
     I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental management company here on the mountain, so I can tell you how these homes actually rent, not just how they look.
   faq:
-    - q: What is Blackbear Crossing?
+    - q: What is Black Bear Crossing?
       a: A community of townhomes just off Snowshoe Drive at Snowshoe Mountain Resort. Most homes have four or five bedrooms.
-    - q: Is Blackbear Crossing ski-in/ski-out?
+    - q: Is Black Bear Crossing ski-in/ski-out?
       a: It's a ski-out property. Stairs lead from the property down to the Black Bear trail.
     - q: What's inside the townhomes?
       a: Stone fireplaces, bunk rooms, a washer and dryer, and a private hot tub on a covered deck. Some homes also have ski boot dryers.
-    - q: What shared amenities does Blackbear Crossing have?
+    - q: What shared amenities does Black Bear Crossing have?
       a: A covered pavilion with grills, picnic tables and an outdoor projector and screen, plus a courtyard with a fire pit, hammock, Adirondack chairs and cornhole.
-    - q: Is Blackbear Crossing pet-friendly?
+    - q: Is Black Bear Crossing pet-friendly?
       a: Yes, for homeowners.
     - q: Is there parking and EV charging?
       a: Yes. There's a parking lot and EV charging on site.
-  tags: [Blackbear Crossing Snowshoe, Blackbear Crossing townhomes, Snowshoe WV townhomes, Snowshoe townhomes for sale, Snowshoe Mountain real estate, ski out townhome West Virginia, Black Bear trail Snowshoe, Snowshoe hot tub rental, large group rental Snowshoe, Snowshoe Premier Realty, vacation rental investment, Snowshoe Mountain, Snowshoe West Virginia, Snowshoe Mountain Resort, Snowshoe ski resort]
+  tags: [Black Bear Crossing Snowshoe, Black Bear Crossing townhomes, Black Bear Crossing Snowshoe, Snowshoe WV townhomes, Snowshoe townhomes for sale, Snowshoe Mountain real estate, ski out townhome West Virginia, Black Bear trail Snowshoe, Snowshoe hot tub rental, large group rental Snowshoe, Snowshoe Premier Realty, vacation rental investment, Snowshoe Mountain, Snowshoe West Virginia, Snowshoe Mountain Resort, Snowshoe ski resort]
   hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiOut]
   category: 19   # Travel & Events
-  thumbnail_text: "Blackbear\nCrossing"
+  thumbnail_text: "Black Bear\nCrossing"
   thumbnail_sub: "4–5 BR Ski-Out Townhomes · Snowshoe, WV"
 title_card:
-  line1: Blackbear Crossing
+  line1: Black Bear Crossing
   line2: Ski-Out Townhomes · Snowshoe, WV
   seconds: 6
 endcard_photo: blackbear-crossing-pavilion-grills-and-picnic-table.jpg
@@ -38,13 +38,13 @@ endcard_photo: blackbear-crossing-pavilion-grills-and-picnic-table.jpg
 hook:
   shots:
     - {photo: blackbear-crossing-winter-aerial-townhouses.jpg, text: "Room for\nthe whole crew.", seconds: 1.1}
-    - {photo: blackbear-crossing-ski-trail-access-v2.jpg, text: "Ski Out From\nBlackbear Crossing", seconds: 1.1}
+    - {photo: blackbear-crossing-ski-trail-access-v2.jpg, text: "Ski Out From\nBlack Bear Crossing", seconds: 1.1}
     - {photo: blackbear-crossing-open-hot-tub-wooded-deck.jpg, text: "Private\nhot tubs.", seconds: 1.1}
 # Photo options: cue = phrase that brings the photo in; label = selling point that slides in (positives only)
 sections:
   - chapter: "Room for the whole crew"
     text: >-
-      Need room for the whole crew at Snowshoe? Take a look at Blackbear Crossing, a community of
+      Need room for the whole crew at Snowshoe? Take a look at Black Bear Crossing, a community of
       townhomes just off Snowshoe Drive, where most homes have four or five bedrooms.
     photos:
       - blackbear-crossing-townhouse-and-driveway-winter.jpg
@@ -93,18 +93,18 @@ sections:
       - {file: blackbear-crossing-cornhole-board.jpg, cue: cornhole}
   - chapter: "Parking, EV charging & pets"
     text: >-
-      A few more things buyers should know. Blackbear Crossing has a parking lot and EV charging on
+      A few more things buyers should know. Black Bear Crossing has a parking lot and EV charging on
       site, and it's pet-friendly for homeowners.
     photos:
       - {file: blackbear-crossing-aerial-townhouse-loop.jpg, cue: parking lot, label: Parking lot}
       - {file: blackbear-crossing-ev-charging-station.jpg, cue: EV charging, label: EV charging}
       - {file: blackbear-crossing-wooden-entrance-sign.jpg, cue: pet-friendly, label: Pet-friendly for owners}
-  - chapter: "Buying & renting at Blackbear Crossing"
+  - chapter: "Buying & renting at Black Bear Crossing"
     text: >-
       In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
       rental management company that operates in most of the buildings across the resort, so I can
       tell you how these homes perform as rentals and what kind of rental income they can generate.
-      To see what's for sale at Blackbear Crossing, check the link below. I'm Chris, broker with
+      To see what's for sale at Black Bear Crossing, check the link below. I'm Chris, broker with
       Snowshoe Premier Realty. Questions? Call me at 301-501-7231.
     photos:
       - blackbear-crossing-kitchen-island.jpg
