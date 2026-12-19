@@ -45,9 +45,10 @@ sections:
       Ask anyone who knows Snowshoe, and they'll tell you Powder Monkey has one of the best locations
       on the mountain. These townhomes sit next to the Powder Monkey lift, just a five-minute walk from Snowshoe Village.
     photos:
-      - powder-monkey-aerial-toward-snowshoe-village.jpg
+      - powder-monkey-entrance-sign.jpg
+      - {file: powder-monkey-aerial-toward-snowshoe-village.jpg, cue: one of the best locations}
       - {file: /Snowshoe/EDITED/snowshoe-powder-monkey-lift-in-winter-sun.jpg, cue: next to the Powder Monkey, label: Next to the Powder Monkey lift}
-      - {file: powder-monkey-entrance-sign.jpg, cue: five-minute walk, label: 5-minute walk to the Village}
+      - {file: powder-monkey-tall-tree-trail-chalets.jpg, cue: five-minute walk, label: 5-minute walk to the Village}
   - chapter: "Shavers Center, dining & shuttle"
     text: >-
       Your neighbors include the brand-new Shavers Center, plus Tuque's and Appalachian Kitchen, two
@@ -95,7 +96,8 @@ sections:
     photos:
       - powder-monkey-lift-terminal-winter.jpg
       - {file: powder-monkey-driveway-directional-sign.jpg, cue: Mountaintop Condos}
+      - {file: /Snowshoe/EDITED/snowshoe-basin-ski-trails-and-ridgeline-winter-aerial.jpg, cue: operates in most}
       - {file: /Snowshoe/EDITED/snowshoe-powder-monkey-winter-lift-queue-skiers.jpg, cue: rental income}
       - {file: powder-monkey-bathroom-vanity.jpg, cue: for sale}
-      - {file: powder-monkey-tall-tree-trail-chalets.jpg, cue: "I'm Chris"}
+      - {file: powder-monkey-stacked-washer-dryer.jpg, cue: "I'm Chris"}
       - {file: powder-monkey-bathroom-glass-shower.jpg, cue: Questions}
