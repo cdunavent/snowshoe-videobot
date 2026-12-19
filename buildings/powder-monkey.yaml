@@ -1,0 +1,101 @@
+name: Powder Monkey
+imagekit_folder: /Powder-Monkey/EDITED
+voice: Chris 1
+music: autumn-acoustic-guitar
+# Approved take (ElevenLabs history id). Leave blank to generate a new take.
+history_item_id:
+youtube:
+  title: "Powder Monkey Snowshoe WV Townhome Tour | Next to the Powder Monkey Lift & Shavers Center"
+  community_url: https://www.snowshoemtnhomes.com/powder-monkey/
+  description: |
+    A quick tour of Powder Monkey at Snowshoe Mountain Resort in West Virginia: two- and three-bedroom townhomes in one of the best locations on the mountain, next to the Powder Monkey lift and a five-minute walk from Snowshoe Village. Next door to the brand-new Shavers Center, Tuque's and Appalachian Kitchen, across the street from the Western Territory lift and Cupp Run, with a resort shuttle stop steps away. Gas fireplaces (some units with lofts and vaulted ceilings), private decks and gated parking. Pets are allowed for owners, and owners can choose to make their townhome pet-friendly for guests.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty. I also own Mountaintop Condos, a vacation rental company here on the mountain, so I can tell you how these townhomes actually rent, not just how they look.
+  faq:
+    - q: Where is Powder Monkey at Snowshoe?
+      a: Next to the Powder Monkey lift, beside the new Shavers Center, Tuque's and Appalachian Kitchen, and across the street from the Western Territory lift and Cupp Run.
+    - q: What size are the Powder Monkey townhomes?
+      a: Two- and three-bedroom townhomes with gas fireplaces; some units have lofts and vaulted ceilings.
+    - q: How far is Powder Monkey from Snowshoe Village?
+      a: About a five-minute walk.
+    - q: What features do the townhomes have?
+      a: Gas fireplaces and private decks, plus gated parking.
+    - q: Is there a shuttle stop at Powder Monkey?
+      a: Yes, a resort shuttle stop is steps away.
+    - q: Is Powder Monkey pet-friendly?
+      a: Pets are allowed for owners. Guests can bring pets only if the homeowner makes their townhome pet-friendly.
+  tags: [Powder Monkey Snowshoe, Powder Monkey townhomes, Snowshoe WV townhomes, Snowshoe Mountain real estate, Snowshoe townhomes for sale, Powder Monkey lift, Shavers Center Snowshoe, Western Territory Snowshoe, Cupp Run, Snowshoe Village, West Virginia ski townhome, Snowshoe Premier Realty, vacation rental investment, Snowshoe Mountain Resort, Snowshoe West Virginia]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiTownhome]
+  category: 19   # Travel & Events
+  thumbnail_text: "Powder\nMonkey"
+  thumbnail_sub: "Townhomes by the Lift · Snowshoe, WV"
+title_card:
+  line1: Powder Monkey
+  line2: Townhomes Next to the Powder Monkey Lift · Snowshoe, WV
+  seconds: 6
+endcard_photo: powder-monkey-aerial-chairlift-and-mountain-ridges.jpg
+hook:
+  shots:
+    - {photo: powder-monkey-winter-exterior-snowboarder.jpg, text: "Next to\nthe lift.", seconds: 1.1}
+    - {photo: powder-monkey-deck-chairlift-swing.jpg, text: "Lift views\nfrom the deck.", seconds: 1.1}
+    - {photo: /Tuques/EDITED/tuques-outdoor-dining-deck.jpg, text: "Dinner\nnext door.", seconds: 1.1}
+sections:
+  - chapter: "Location: next to the Powder Monkey lift"
+    text: >-
+      Ask anyone who knows Snowshoe, and they'll tell you Powder Monkey has one of the best locations
+      on the mountain. These townhomes sit next to the Powder Monkey lift, just a five-minute walk from Snowshoe Village.
+    photos:
+      - powder-monkey-aerial-toward-snowshoe-village.jpg
+      - {file: /Snowshoe/EDITED/snowshoe-powder-monkey-lift-in-winter-sun.jpg, cue: next to the Powder Monkey, label: Next to the Powder Monkey lift}
+      - {file: powder-monkey-entrance-sign.jpg, cue: five-minute walk, label: 5-minute walk to the Village}
+  - chapter: "Shavers Center, dining & shuttle"
+    text: >-
+      Your neighbors include the brand-new Shavers Center, plus Tuque's and Appalachian Kitchen, two
+      favorite spots for dinner after a day on the slopes. And the resort shuttle stop is only a few
+      steps away.
+    photos:
+      - {file: /Shavers-Center/EDITED/shavers-center-outdoor-deck.jpg, label: Next to the new Shavers Center}
+      - {file: /Tuques/EDITED/tuques-winter-exterior.jpg, cue: "Tuque's", label: "Tuque's next door"}
+      - {file: /Appalachian-Kitchen/EDITED/appalachian-kitchen-dining-room-brick-arch.jpg, cue: Appalachian Kitchen, label: Appalachian Kitchen next door}
+      - {file: /Snowshoe/EDITED/snowshoe-village-entrance-shuttle-stop.jpg, cue: shuttle stop, label: Shuttle stop steps away}
+  - chapter: "Western Territory & Cupp Run"
+    text: >-
+      For skiers and riders who want more, the Western Territory lift and Cupp Run, Snowshoe's
+      legendary expert trail, are just across the street.
+    photos:
+      - {file: /Snowshoe/EDITED/snowshoe-western-express-terminal-winter.jpg, label: Across from Western Territory}
+      - {file: /Snowshoe/EDITED/snowshoe-western-express-winter-mountain-view.jpg, cue: Cupp Run, label: Cupp Run across the street}
+  - chapter: "Inside the townhomes"
+    text: >-
+      Inside, choose from two- and three-bedroom townhomes with gas fireplaces, and some units add
+      lofts and vaulted ceilings. Private decks look out over the lift, so you can watch the action with your morning coffee.
+    photos:
+      - powder-monkey-kitchen-counter-appliances.jpg
+      - {file: powder-monkey-bedroom-patchwork-quilt.jpg, cue: three-bedroom, label: 2 & 3 bedrooms}
+      - {file: powder-monkey-living-room-loft-fireplace.jpg, cue: gas fireplaces, label: Gas fireplaces}
+      - {file: powder-monkey-bedroom-vaulted-ceiling.jpg, cue: vaulted}
+      - {file: powder-monkey-deck-chairlift-view.jpg, cue: Private decks, label: Private decks with lift views}
+      - {file: powder-monkey-kitchen-coffee-fireplace.jpg, cue: morning coffee}
+  - chapter: "Parking & pets"
+    text: >-
+      A few more things buyers love. There's gated parking, and pets are welcome for owners. Owners can
+      also choose to make their townhome pet-friendly for guests.
+    photos:
+      - powder-monkey-balconies-and-entry-ramp.jpg
+      - {file: powder-monkey-porch-parking-view.jpg, cue: gated parking, label: Gated parking}
+      - {file: powder-monkey-entryway-wood-bench.jpg, cue: pets are welcome, label: Pet-friendly for owners}
+      - {file: powder-monkey-sitting-area-balcony-doors.jpg, cue: pet-friendly for guests}
+  - chapter: "Buying & renting at Powder Monkey"
+    text: >-
+      In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
+      rental management company that operates in most of the buildings across the resort, so I can tell
+      you how these townhomes perform as rentals and what kind of rental income they can generate. To see
+      what's for sale at Powder Monkey, check the link below. I'm Chris, broker with Snowshoe Premier
+      Realty. Questions? Call me at 301-501-7231.
+    photos:
+      - powder-monkey-lift-terminal-winter.jpg
+      - {file: powder-monkey-driveway-directional-sign.jpg, cue: Mountaintop Condos}
+      - {file: /Snowshoe/EDITED/snowshoe-powder-monkey-winter-lift-queue-skiers.jpg, cue: rental income}
+      - {file: powder-monkey-bathroom-vanity.jpg, cue: for sale}
+      - {file: powder-monkey-tall-tree-trail-chalets.jpg, cue: "I'm Chris"}
+      - {file: powder-monkey-bathroom-glass-shower.jpg, cue: Questions}
