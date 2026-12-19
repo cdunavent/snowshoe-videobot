@@ -1,0 +1,106 @@
+name: Stemwinder
+imagekit_folder: /Stemwinder/EDITED
+voice: Chris 1
+music: blue-ridge-mountain
+# Approved take (ElevenLabs history id). Leave blank to generate a new take.
+history_item_id:
+youtube:
+  title: "Stemwinder Snowshoe WV Townhome Tour | Slopeside Homes Next to the Powder Monkey Lift"
+  community_url: https://www.snowshoemtnhomes.com/stemwinder/
+  description: |
+    A quick tour of Stemwinder at Snowshoe Mountain Resort in West Virginia: slopeside townhomes at the north end of Snowshoe Village, next to the Powder Monkey lift and the Heisler Way beginner trail. Multi-level homes with three, four and five bedrooms, full kitchens, wood-burning fireplaces, private decks with slope, forest and mountain views, mudrooms with ski storage and boot dryers, in-unit laundry and outdoor parking close to the homes. A short walk to the Village, close to Shavers Centre, and just across Snowshoe Drive from Western Territory.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental company that manages homes at Stemwinder, so I can tell you how these townhomes actually rent, not just how they look.
+  faq:
+    - q: Where is Stemwinder at Snowshoe?
+      a: At the north end of Snowshoe Village, next to the Powder Monkey lift and the Heisler Way beginner trail, a short walk from the Village and close to Shavers Centre. Western Territory is across Snowshoe Drive.
+    - q: Is Stemwinder slopeside?
+      a: Yes. Stemwinder is a slopeside townhome community, and some homes have direct access to the slopes.
+    - q: How many bedrooms do Stemwinder townhomes have?
+      a: The multi-level homes have three, four or five bedrooms.
+    - q: What features do the townhomes have?
+      a: Full kitchens, spacious living areas, wood-burning fireplaces, private decks, mudrooms with ski storage and boot dryers, and in-unit laundry.
+    - q: Does Stemwinder have parking?
+      a: Yes, outdoor parking close to the townhomes.
+    - q: Is Stemwinder pet-friendly?
+      a: At Stemwinder II, pets are allowed for owners, but not for rental guests.
+  tags: [Stemwinder Snowshoe, Stemwinder townhomes, Stemwinder II, Snowshoe WV townhomes, Snowshoe Mountain real estate, Snowshoe townhomes for sale, slopeside townhome West Virginia, Powder Monkey lift, Heisler Way, Snowshoe Village, Snowshoe Premier Realty, vacation rental investment, Snowshoe Mountain Resort, Snowshoe West Virginia, West Virginia ski home]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiTownhome]
+  category: 19   # Travel & Events
+  thumbnail_text: "Stemwinder"
+  thumbnail_sub: "Slopeside Townhomes · Snowshoe, WV"
+title_card:
+  line1: Stemwinder
+  line2: Slopeside Townhomes · Snowshoe, WV
+  seconds: 6
+endcard_photo: stemwinder-aerial-townhomes-and-ski-lift.jpg
+hook:
+  shots:
+    - {photo: stemwinder-winter-slopeside-townhomes.jpg, text: "Slopeside\ntownhomes.", seconds: 1.1}
+    - {photo: stemwinder-deck-skiers-chairlift-view.jpg, text: "Lift views\nfrom the deck.", seconds: 1.1}
+    - {photo: stemwinder-dining-living-fireplace.jpg, text: "Room for\nthe whole crew.", seconds: 1.1}
+sections:
+  - chapter: "Slopeside townhomes"
+    text: >-
+      Stemwinder is a community of slopeside townhomes at the north end of Snowshoe Village, where you
+      get all the space of a mountain home with the slopes just outside.
+    photos:
+      - stemwinder-snowy-townhomes-aerial.jpg
+      - {file: stemwinder-10-winter-entry-exterior.jpg, cue: space of a mountain home, label: Slopeside townhomes}
+      - {file: stemwinder-porch-snowy-ski-trail-view.jpg, cue: slopes just outside}
+  - chapter: "Location: Powder Monkey & the Village"
+    text: >-
+      The Powder Monkey lift and the Heisler Way beginner trail are next door, and some homes have
+      direct access to the slopes. The Village is a short walk away, Shavers Centre is close by, and
+      Western Territory sits just across Snowshoe Drive.
+    photos:
+      - {file: /Snowshoe/EDITED/snowshoe-powder-monkey-lift-and-snowboarder.jpg, label: Next to Powder Monkey}
+      - {file: stemwinder-slopeside-winter-skiers.jpg, cue: direct access, label: Slopeside access}
+      - {file: /Snowshoe/EDITED/snowshoe-village-winter-walkway-to-slopes.jpg, cue: short walk, label: Walk to the Village}
+      - {file: /Shavers-Center/EDITED/shavers-center-outdoor-deck.jpg, cue: Shavers Centre}
+      - {file: /Snowshoe/EDITED/snowshoe-western-express-winter-mountain-view.jpg, cue: Western Territory}
+  - chapter: "Inside the homes"
+    text: >-
+      Inside, these multi-level homes offer three, four and five bedrooms, with full kitchens,
+      spacious living areas and wood-burning fireplaces. That's plenty of room for families and
+      groups of friends.
+    photos:
+      - {file: stemwinder-bedroom-blue-quilt.jpg, label: "3, 4 & 5 bedrooms"}
+      - {file: stemwinder-kitchen-island-four-stools.jpg, cue: full kitchens}
+      - {file: stemwinder-dining-room-deck-view.jpg, cue: spacious living}
+      - {file: stemwinder-living-room-pine-paneling.jpg, cue: wood-burning, label: Wood-burning fireplaces}
+      - {file: stemwinder-game-room-foosball-mountain-view.jpg, cue: families}
+  - chapter: "Decks & views"
+    text: >-
+      Step out onto your private deck for views of the slopes, the forest or the mountains. From
+      some decks, you can watch skiers and riders coming down the hill.
+    photos:
+      - {file: stemwinder-deck-ski-slope-view.jpg, label: Private decks}
+      - {file: stemwinder-covered-deck-woodland-view.jpg, cue: the forest}
+      - {file: stemwinder-deck-mountain-view.jpg, cue: the mountains}
+      - {file: stemwinder-chairlift-winter-exterior.jpg, cue: skiers and riders}
+  - chapter: "Built for ski days"
+    text: >-
+      Mudrooms with ski storage and boot dryers make getting out the door easy, and each home has
+      its own laundry. Outdoor parking sits close to the townhomes, and at Stemwinder II, owners
+      can bring their pets.
+    photos:
+      - stemwinder-entryway-gear-storage.jpg
+      - {file: stemwinder-entryway-ski-storage-boot-dryer.jpg, cue: boot dryers, label: Ski storage & boot dryers}
+      - {file: stemwinder-stacked-washer-dryer.jpg, cue: own laundry, label: In-unit laundry}
+      - {file: stemwinder-townhomes-parking-exterior.jpg, cue: Outdoor parking, label: Parking by the homes}
+      - {file: stemwinder-ii-entrance-sign-parking.jpg, cue: Stemwinder II, label: Pet-friendly for owners}
+  - chapter: "Buying & renting at Stemwinder"
+    text: >-
+      With this much space, Stemwinder is a favorite with groups. In addition to real estate sales,
+      I'm also the broker for Mountaintop Condos, a local vacation rental management company that
+      manages homes here at Stemwinder, so I can tell you how these townhomes perform as rentals
+      and what kind of rental income they can generate. To see what's for sale at Stemwinder, check
+      the link below. I'm Chris, broker with Snowshoe Premier Realty. Questions? Call me at
+      301-501-7231.
+    photos:
+      - stemwinder-kitchen-coffee-breakfast.jpg
+      - {file: stemwinder-10-slopeside-escape-door.jpg, cue: Mountaintop Condos}
+      - {file: stemwinder-green-season-townhomes-aerial.jpg, cue: perform as rentals}
+      - {file: stemwinder-snowshoe-trail-map-wall-art.jpg, cue: for sale}
+      - {file: stemwinder-boot-room-cubbies.jpg, cue: "I'm Chris"}
