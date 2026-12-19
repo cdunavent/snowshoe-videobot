@@ -49,8 +49,8 @@ sections:
     photos:
       - blackbear-crossing-townhouse-and-driveway-winter.jpg
       - {file: blackbear-crossing-townhouse-row-and-front-porches.jpg, cue: community of, label: Townhome community}
-      - {file: blackbear-crossing-aerial-snowshoe-drive-and-neighborhoods.jpg, cue: Snowshoe Drive}
-      - {file: blackbear-crossing-bedroom-patterned-bedspread.jpg, cue: four or five, label: Mostly 4–5 bedrooms}
+      - {file: blackbear-crossing-aerial-marked-townhouse.jpg, cue: Snowshoe Drive}
+      - {file: blackbear-crossing-bedroom-wooded-view.jpg, cue: four or five, label: Mostly 4–5 bedrooms}
   - chapter: "Ski out to the Black Bear trail"
     text: >-
       Skiers and riders will love the slope access. A set of stairs leads from the property down to
@@ -108,7 +108,7 @@ sections:
       Snowshoe Premier Realty. Questions? Call me at 301-501-7231.
     photos:
       - blackbear-crossing-kitchen-island.jpg
-      - {file: blackbear-crossing-bedroom-wooded-view.jpg, cue: Mountaintop Condos}
+      - {file: blackbear-crossing-bathroom-bunk-room-vanity.jpg, cue: Mountaintop Condos}
       - {file: blackbear-crossing-bunk-room-blue-bedding.jpg, cue: most of the buildings}
       - {file: blackbear-crossing-bedroom-green-quilt.jpg, cue: rental income}
       - {file: blackbear-crossing-aerial-yellow-star-townhouse.jpg, cue: for sale}
