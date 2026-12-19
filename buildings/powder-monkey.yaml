@@ -74,7 +74,7 @@ sections:
       - powder-monkey-kitchen-counter-appliances.jpg
       - {file: powder-monkey-bedroom-patchwork-quilt.jpg, cue: three-bedroom, label: 2 & 3 bedrooms}
       - {file: powder-monkey-living-room-loft-fireplace.jpg, cue: gas fireplaces, label: Gas fireplaces}
-      - {file: powder-monkey-bedroom-vaulted-ceiling.jpg, cue: vaulted}
+      - {file: powder-monkey-bedroom-vaulted-ceiling.jpg, cue: ceilings}
       - {file: powder-monkey-deck-chairlift-view.jpg, cue: Private decks, label: Private decks with lift views}
       - {file: powder-monkey-kitchen-coffee-fireplace.jpg, cue: morning coffee}
   - chapter: "Parking & pets"
