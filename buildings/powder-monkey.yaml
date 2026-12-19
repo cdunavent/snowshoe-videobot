@@ -57,7 +57,7 @@ sections:
     photos:
       - {file: /Shavers-Center/EDITED/shavers-center-outdoor-deck.jpg, label: Next to the new Shavers Center}
       - {file: /Tuques/EDITED/tuques-winter-exterior.jpg, cue: "Tuque's", label: "Tuque's next door"}
-      - {file: /Appalachian-Kitchen/EDITED/appalachian-kitchen-dining-room-brick-arch.jpg, cue: Appalachian Kitchen, label: Appalachian Kitchen next door}
+      - {file: /Appalachian-Kitchen/EDITED/appalachian-kitchen-corduroy-inn-winter-exterior.jpg, cue: Appalachian Kitchen, label: Appalachian Kitchen next door}
       - {file: /Snowshoe/EDITED/snowshoe-village-entrance-shuttle-stop.jpg, cue: shuttle stop, label: Shuttle stop steps away}
   - chapter: "Western Territory & Cupp Run"
     text: >-
@@ -65,7 +65,7 @@ sections:
       legendary expert trail, are just across the street.
     photos:
       - {file: /Snowshoe/EDITED/snowshoe-western-express-terminal-winter.jpg, label: Across from Western Territory}
-      - {file: /Snowshoe/EDITED/snowshoe-western-express-winter-mountain-view.jpg, cue: Cupp Run, label: Cupp Run across the street}
+      - {file: /Snowshoe/EDITED/snowshoe-western-territory-summer-lift-aerial.jpg, cue: Cupp Run, label: Cupp Run across the street}
   - chapter: "Inside the townhomes"
     text: >-
       Inside, choose from two- and three-bedroom townhomes with gas fireplaces, and some units add
