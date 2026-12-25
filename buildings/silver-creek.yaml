@@ -2,14 +2,14 @@ name: Silver Creek
 imagekit_folder: /Silver-Creek/EDITED
 voice: Chris 1
 music: folk-guitar-optimistic
-# DRAFT script: waiting on Chris's OK. Do not build yet. Condo interior photos still needed.
+# DRAFT script: facts confirmed 12/25. Do not build until Chris adds condo interior photos and OKs the script.
 # Approved take (ElevenLabs history id). Leave blank to generate a new take.
 history_item_id:
 youtube:
   title: "Silver Creek Snowshoe WV Condo Tour | Slopeside Lodge with Pool, Night Skiing & Tubing"
   community_url: https://www.snowshoemtnhomes.com/silver-creek/
   description: |
-    A quick tour of Silver Creek at Snowshoe Mountain Resort in West Virginia: a slopeside condo lodge at the base of the Silver Creek ski area, with its own trails and lifts, night skiing and riding, and a snow tubing park close by. Inside you'll find an indoor/outdoor pool, hot tubs, a sauna, a fitness room, gear rentals, ski lockers, coffee and a convenience shop. Condos range from studios to three bedrooms, and the resort shuttle connects to Snowshoe Village.
+    A quick tour of Silver Creek at Snowshoe Mountain Resort in West Virginia: a slopeside condo lodge at the base of the Silver Creek ski area, with its own trails and lifts, night skiing and riding, and a snow tubing park close by. Inside you'll find an indoor/outdoor pool, hot tubs, a sauna, a fitness room, gear rentals, ski lockers, a convenience shop and a seasonal coffee counter. Condos range from studios to three bedrooms, and the resort shuttle connects to Snowshoe Village.
 
     I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental company here on the mountain, so I can tell you how these condos actually rent, not just how they look.
   faq:
@@ -20,7 +20,7 @@ youtube:
     - q: What size are the condos?
       a: From studios up to three bedrooms.
     - q: What amenities does Silver Creek have?
-      a: An indoor/outdoor pool, hot tubs, sauna, fitness room, elevators, ski lockers, gear rentals, a coffee counter and a convenience shop. Hours vary by season.
+      a: An indoor/outdoor pool, hot tubs, sauna, fitness room, elevators, ski lockers, gear rentals and a convenience shop, plus a seasonal coffee counter and Waffle Cabin. Hours vary by season.
     - q: Is there a shuttle to Snowshoe Village?
       a: Yes. The resort shuttle stops at Silver Creek and connects to the Village.
     - q: Is Silver Creek pet-friendly?
@@ -64,21 +64,22 @@ sections:
   - chapter: "Pool, hot tubs & lobby"
     text: >-
       When your legs give out, there's an indoor and outdoor pool, hot tubs, a sauna and a fitness
-      room, along with a big atrium lobby for relaxing by the fire.
+      room, along with a big atrium lobby where everyone can unwind.
     photos:
       - {file: silver-creek-15.jpg, label: Indoor/outdoor pool}
       - {file: /Snowshoe/EDITED/snowshoe-steaming-outdoor-hot-tub-in-winter.jpg, cue: hot tubs, label: Hot tubs}
       - {file: silver-creek-8.jpg, cue: atrium lobby}
   - chapter: "Everything under one roof"
     text: >-
-      What owners love is how easy it all is. Rent your gear downstairs, keep it in a ski locker, grab
-      a coffee before first chair, and pick up snacks at the shop, all without moving the car.
+      What owners love is how easy it all is. Rent your gear downstairs, keep it in a ski locker, and
+      pick up snacks at the shop. In ski season, you can even grab a coffee before first chair, all
+      without moving the car.
     photos:
       - silver-creek-28.jpg
       - {file: silver-creek-6.jpg, cue: Rent your gear, label: On-site rentals}
       - {file: silver-creek-11.jpg, cue: ski locker, label: Ski lockers}
-      - {file: silver-creek-27.jpg, cue: a coffee}
       - {file: silver-creek-convenience-shop.jpg, cue: snacks}
+      - {file: silver-creek-27.jpg, cue: a coffee}
   - chapter: "Condos, parking & pets"
     text: >-
       Condos range from studios to three bedrooms, so there's a fit for a couple or the whole family.
