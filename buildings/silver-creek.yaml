@@ -2,7 +2,6 @@ name: Silver Creek
 imagekit_folder: /Silver-Creek/EDITED
 voice: Chris 1
 music: folk-guitar-optimistic
-# DRAFT script: facts confirmed 12/25. Do not build until Chris adds condo interior photos and OKs the script.
 # Approved take (ElevenLabs history id). Leave blank to generate a new take.
 history_item_id:
 youtube:
@@ -38,7 +37,7 @@ title_card:
 endcard_photo: silver-creek-32.jpg
 hook:
   shots:
-    - {photo: silver-creek-dji-0630.jpg, text: "Right on\nthe slopes.", seconds: 1.1}
+    - {photo: silver-creek-dji-0627-2.jpg, text: "Right on\nthe slopes.", seconds: 1.1}
     - {photo: silver-creek-26.jpg, text: "Its own\nlifts.", seconds: 1.1}
     - {photo: silver-creek-22.jpg, text: "Waffles at\nthe base.", seconds: 1.1}
 sections:
@@ -86,11 +85,11 @@ sections:
       You'll also find EV charging, a guarded parking lot, and a shuttle to Snowshoe Village. In warmer
       months, there's bike storage, and homeowners can bring their pets.
     photos:
-      # TODO: replace the first two with condo interiors when Chris uploads them
-      - silver-creek-14.jpg
-      - {file: silver-creek-12.jpg, cue: a couple, label: Studios to 3 bedrooms}
+      - silver-creek-living-room-fireplace.jpg
+      - {file: silver-creek-bedroom-rustic-headboard.jpg, cue: three bedrooms, label: Studios to 3 bedrooms}
+      - {file: silver-creek-bedroom-bunk-beds.jpg, cue: whole family}
       - {file: silver-creek-18.jpg, cue: EV charging, label: EV charging}
-      - {file: silver-creek-dji-0629.jpg, cue: guarded parking}
+      - {file: silver-creek-dji-0630.jpg, cue: guarded parking}
       - {file: silver-creek-19.jpg, cue: a shuttle, label: Shuttle to the Village}
       - {file: silver-creek-17.jpg, cue: bike storage, label: Bike storage}
       - {file: silver-creek-16.jpg, cue: homeowners can bring, label: Pet-friendly for owners}
@@ -102,11 +101,11 @@ sections:
       what's for sale at Silver Creek, check the link below. I'm Chris, broker with Snowshoe Premier
       Realty. Questions? Call me at 301-501-7231.
     photos:
-      - silver-creek-23.jpg
+      - silver-creek-kitchen-stainless-appliances.jpg
       - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos}
       - {file: /Snowshoe/EDITED/snowshoe-winter-ridgeline-condos-above-evergreens.jpg, cue: most of the buildings}
-      - {file: silver-creek-7.jpg, cue: perform as rentals}
-      - {file: silver-creek-5.jpg, cue: rental income}
-      - {file: silver-creek-dji-0627-2.jpg, cue: for sale}
-      - {file: silver-creek-10.jpg, cue: "I'm Chris"}
+      - {file: silver-creek-balcony-pool-view.jpg, cue: perform as rentals}
+      - {file: silver-creek-bathroom-tub-vanity.jpg, cue: rental income}
+      - {file: silver-creek-7.jpg, cue: for sale}
+      - {file: silver-creek-23.jpg, cue: "I'm Chris"}
       - {file: /Snowshoe/EDITED/snowshoe-winter-lift-forest-skiers.jpg, cue: "Questions?"}
