@@ -2,14 +2,13 @@ name: Lands End
 imagekit_folder: /Lands-End/EDITED
 voice: Chris 1
 music: wanderlust-indie-folk
-# DRAFT script: waiting on Chris's OK. Do not build yet.
 # Approved take (ElevenLabs history id). Leave blank to generate a new take.
 history_item_id:
 youtube:
   title: "Lands End Snowshoe WV Townhome Tour | Sunset Decks & Garages Across from the Village"
   community_url: https://www.snowshoemtnhomes.com/lands-end/
   description: |
-    A quick tour of Lands End at Snowshoe Mountain Resort in West Virginia: a community of just twelve multi-level townhomes across Snowshoe Drive from Snowshoe Village. Most homes have four or five bedrooms, with west-facing decks and mountain sunsets, fireplaces, full kitchens, laundry and, in many homes, an attached two-car garage. Walk to the Village or catch the resort shuttle.
+    A quick tour of Lands End at Snowshoe Mountain Resort in West Virginia: a community of just twelve multi-level townhomes across Snowshoe Drive from Snowshoe Village. Most homes have four bedrooms, with west-facing decks and mountain sunsets, fireplaces, full kitchens, laundry and, in many homes, an attached two-car garage. Walk to the Village or catch the resort shuttle.
 
     I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental company here on the mountain, so I can tell you how these townhomes actually rent, not just how they look.
   faq:
@@ -18,11 +17,13 @@ youtube:
     - q: How many townhomes are at Lands End?
       a: Twelve.
     - q: How many bedrooms do Lands End townhomes have?
-      a: Most have four or five bedrooms on multiple levels. Homes are individually owned, so layouts vary.
+      a: Most have four bedrooms on multiple levels. Homes are individually owned, so layouts vary.
     - q: Do Lands End townhomes have garages?
       a: Many have an attached two-car garage. Some garages have been converted to other uses, so check each home.
     - q: Can you walk to Snowshoe Village from Lands End?
       a: Yes. The Village is a short walk across Snowshoe Drive, and the resort shuttle is another option when it's running.
+    - q: Is Lands End pet-friendly?
+      a: Pets are allowed for owners.
   tags: [Lands End Snowshoe, Lands End townhomes, Snowshoe WV townhomes, Snowshoe townhomes for sale, Snowshoe Mountain real estate, Snowshoe Village, Snowshoe WV real estate, West Virginia ski home, mountain view townhome West Virginia, Snowshoe Premier Realty, vacation rental investment, Snowshoe Mountain Resort, Snowshoe West Virginia]
   hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiTownhome]
   category: 19   # Travel & Events
@@ -59,12 +60,12 @@ sections:
       - {file: /Snowshoe/EDITED/snowshoe-village-entrance-shuttle-stop.jpg, cue: resort shuttle, label: Resort shuttle}
   - chapter: "Inside the townhomes"
     text: >-
-      Inside, these homes spread out over multiple levels, and most have four or five bedrooms.
+      Inside, these homes spread out over multiple levels, and most have four bedrooms.
       Picture warm wood walls, high ceilings and a crackling fireplace, plus a full kitchen and a
       dining table where the whole group fits.
     photos:
       - lands-end-living-room-ski-pillow.jpg
-      - {file: lands-end-double-bunk-bedroom.jpg, cue: four or five, label: Mostly 4–5 bedrooms}
+      - {file: lands-end-double-bunk-bedroom.jpg, cue: four bedrooms, label: Mostly 4 bedrooms}
       - {file: lands-end-living-room-stone-fireplace.jpg, cue: high ceilings, label: Fireplaces}
       - {file: lands-end-kitchen-wood-cabinets.jpg, cue: full kitchen}
       - {file: lands-end-dining-room-deck-access.jpg, cue: dining table}
@@ -76,14 +77,16 @@ sections:
       - {file: lands-end-sunny-deck-adirondack-chairs.jpg, label: Big private decks}
       - {file: lands-end-townhome-evening-exterior.jpg, cue: sun drops}
       - {file: lands-end-deck-lit-windows-twilight.jpg, cue: lights come on}
-  - chapter: "Garages & laundry"
+  - chapter: "Garages, laundry & pets"
     text: >-
       Many homes also have an attached two-car garage, a rare perk this close to the Village. Your
-      car stays out of the snow, and your gear has a home. A washer and dryer make long stays easy.
+      car stays out of the snow, and your gear has a home. A washer and dryer make long stays easy,
+      and owners can bring their pets.
     photos:
       - {file: lands-end-two-car-garage-interior.jpg, cue: two-car garage, label: Garages in many homes}
       - {file: /Snowshoe/EDITED/snowshoe-winter-chairlift-queue-skiers.jpg, cue: your gear}
       - {file: lands-end-laundry-washer-dryer.jpg, cue: washer and dryer, label: In-home laundry}
+      - {file: lands-end-green-townhome-rear-deck-aerial.jpg, cue: owners can bring, label: Pet-friendly for owners}
   - chapter: "Buying & renting at Lands End"
     text: >-
       With room for a big group, these homes are a natural fit for vacation rentals. In addition to
