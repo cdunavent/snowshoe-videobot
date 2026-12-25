@@ -88,7 +88,7 @@ sections:
       - silver-creek-living-room-fireplace.jpg
       - {file: silver-creek-bedroom-rustic-headboard.jpg, cue: three bedrooms, label: Studios to 3 bedrooms}
       - {file: silver-creek-bedroom-bunk-beds.jpg, cue: whole family}
-      - {file: silver-creek-18.jpg, cue: EV charging, label: EV charging}
+      - {file: silver-creek-18.jpg, cue: "You'll also find", label: EV charging}
       - {file: silver-creek-dji-0630.jpg, cue: guarded parking}
       - {file: silver-creek-19.jpg, cue: a shuttle, label: Shuttle to the Village}
       - {file: silver-creek-17.jpg, cue: bike storage, label: Bike storage}
