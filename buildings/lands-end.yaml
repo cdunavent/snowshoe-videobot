@@ -37,7 +37,7 @@ endcard_photo: /Snowshoe/EDITED/snowshoe-winter-village-holiday-lights-evening.j
 hook:
   shots:
     - {photo: lands-end-townhomes-aerial-sunset.jpg, text: "Only\n12 homes.", seconds: 1.1}
-    - {photo: lands-end-deck-sunset-mountain-view.jpg, text: "Sunsets from\nthe deck.", seconds: 1.1}
+    - {photo: lands-end-deck-lit-windows-twilight.jpg, text: "Big private\ndecks.", seconds: 1.1}
     - {photo: lands-end-stone-fireplace-detail.jpg, text: "Cozy nights\nby the fire.", seconds: 1.1}
 sections:
   - chapter: "Just twelve townhomes"
@@ -75,8 +75,8 @@ sections:
       the sun drops behind the mountains and the lights come on.
     photos:
       - {file: lands-end-sunny-deck-adirondack-chairs.jpg, label: Big private decks}
-      - {file: lands-end-townhome-evening-exterior.jpg, cue: sun drops}
-      - {file: lands-end-deck-lit-windows-twilight.jpg, cue: lights come on}
+      - {file: lands-end-deck-sunset-mountain-view.jpg, cue: sun drops}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-village-blue-hour-lights.jpg, cue: lights come on}
   - chapter: "Garages, laundry & pets"
     text: >-
       Many homes also have an attached two-car garage, a rare perk this close to the Village. Your
@@ -84,6 +84,7 @@ sections:
       and owners can bring their pets.
     photos:
       - {file: lands-end-two-car-garage-interior.jpg, cue: two-car garage, label: Garages in many homes}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-village-approach-directional-sign.jpg, cue: out of the snow}
       - {file: /Snowshoe/EDITED/snowshoe-winter-chairlift-queue-skiers.jpg, cue: your gear}
       - {file: lands-end-laundry-washer-dryer.jpg, cue: washer and dryer, label: In-home laundry}
       - {file: lands-end-green-townhome-rear-deck-aerial.jpg, cue: owners can bring, label: Pet-friendly for owners}
@@ -103,4 +104,5 @@ sections:
       - {file: lands-end-kitchen-cart-stainless-appliances.jpg, cue: perform as rentals}
       - {file: lands-end-bathroom-wood-vanity.jpg, cue: rental income}
       - {file: /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg, cue: for sale}
-      - {file: lands-end-bunk-bed-paisley-bedding-detail.jpg, cue: "I'm Chris"}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-mountain-ridges-and-snow-covered-roof.jpg, cue: "I'm Chris"}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-tree-lined-trail-skiers.jpg, cue: "Questions?"}
