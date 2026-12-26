@@ -68,7 +68,7 @@ sections:
       room, along with a big atrium lobby where everyone can unwind.
     photos:
       - {file: silver-creek-15.jpg, label: Indoor/outdoor pool}
-      - {file: /Snowshoe/EDITED/snowshoe-steaming-outdoor-hot-tub-in-winter.jpg, cue: hot tubs, label: Hot tubs}
+      - {file: silver-creek-balcony-pool-view.jpg, cue: outdoor pool}
       - {file: silver-creek-8.jpg, cue: atrium lobby}
   - chapter: "Everything under one roof"
     text: >-
@@ -106,8 +106,8 @@ sections:
       - silver-creek-kitchen-stainless-appliances.jpg
       - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos}
       - {file: /Snowshoe/EDITED/snowshoe-winter-ridgeline-condos-above-evergreens.jpg, cue: most of the buildings}
-      - {file: silver-creek-balcony-pool-view.jpg, cue: perform as rentals}
+      - {file: silver-creek-12.jpg, cue: perform as rentals}
       - {file: silver-creek-bathroom-tub-vanity.jpg, cue: rental income}
       - {file: silver-creek-7.jpg, cue: for sale}
       - {file: silver-creek-23.jpg, cue: "I'm Chris"}
-      - {file: /Snowshoe/EDITED/snowshoe-winter-lift-forest-skiers.jpg, cue: "Questions?"}
+      - {file: silver-creek-21.jpg, cue: "Questions?"}
