@@ -1,0 +1,38 @@
+# DRAFT 2026-12-26: facts and script NOT yet confirmed by Chris. Do not build yet.
+# TODO after his OK: photos, hook, endcard_photo, youtube block (community_url https://www.snowshoemtnhomes.com/the-sanctuary/)
+name: The Sanctuary
+imagekit_folder: /Sanctuary/EDITED
+voice: Chris 1
+music: travel-vlog-orchestral
+history_item_id:
+sections:
+  - chapter: "Through the stone arch"
+    text: >-
+      You know you've arrived at The Sanctuary when you drive through the stone arch. This is a private
+      neighborhood of single-family homes on Snowshoe's South Mountain, near Soaring Eagle Lodge and Top
+      of the World.
+  - chapter: "Skiing, riding & the Village"
+    text: >-
+      When the Sebway trail is open, skiers and riders can head out toward the Soaring Eagle Express.
+      And when it's time for dinner, the Village is about a ten-minute walk.
+  - chapter: "Mountain homes, classic to modern"
+    text: >-
+      The homes here have real variety. You'll see classic mountain houses with big rooflines, along
+      with newer modern designs in blues, greens and grays. Some have three bedrooms, and the largest
+      have room for a big family reunion.
+  - chapter: "Inside & out"
+    text: >-
+      Step inside one of the newer homes, and you'll find bright, open living space, with a kitchen
+      island made for gathering. Outside, many homes have decks to take in the mountain air, and some
+      have a private hot tub out back.
+  - chapter: "Build your own"
+    text: >-
+      Have something else in mind? There are homesites here too, so you can build a mountain home of
+      your own.
+  - chapter: "Buying & renting at The Sanctuary"
+    text: >-
+      In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
+      rental management company that operates across the resort, so I can tell you how these homes
+      perform as rentals and what kind of rental income they can generate. To see what's for sale at
+      The Sanctuary, check the link below. I'm Chris, broker with Snowshoe Premier Realty. Questions?
+      Call me at 301-501-7231.
