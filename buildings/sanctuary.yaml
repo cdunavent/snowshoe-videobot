@@ -1,4 +1,6 @@
 # Facts confirmed by Chris 2026-12-26. Revised script awaiting his OK. Do not build yet.
+# At build time: swap in the bedroom and deck-view shots (RAW IMG_2989, IMG_3029) once they are in EDITED.
+# Skipped as near-duplicate: kitchen-breakfast-bar.
 # Sebway trail: no photo of it yet. Never show another run as Sebway (Chris corrected this on Shamrock).
 name: The Sanctuary
 imagekit_folder: /Sanctuary/EDITED
@@ -74,7 +76,8 @@ sections:
       island made for gathering. Outside, many homes have decks to take in the mountain air, and some
       have a private hot tub out back.
     photos:
-      - sanctuary-living-room-and-green-kitchen.jpg
+      - sanctuary-entryway-fireplace-staircase.jpg
+      - {file: sanctuary-living-room-and-green-kitchen.jpg, cue: bright}
       - {file: sanctuary-green-kitchen-island-and-bar-stools.jpg, cue: a kitchen}
       - {file: sanctuary-gray-home-front-and-side-decks.jpg, cue: many homes have decks, label: Decks}
       - {file: sanctuary-patio-hot-tub-and-stone-wall.jpg, cue: private hot tub, label: Private hot tubs in some homes}
@@ -94,10 +97,10 @@ sections:
       The Sanctuary, check the link below. I'm Chris, broker with Snowshoe Premier Realty. Questions?
       Call me at 301-501-7231.
     photos:
-      - /Snowshoe/EDITED/snowshoe-village-skiers-outside-the-junction.jpg
+      - sanctuary-coffee-station.jpg
       - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos}
       - {file: sanctuary-aerial-row-of-homes-and-wooded-hillside.jpg, cue: across the resort}
-      - {file: /Snowshoe/EDITED/snowshoe-village-shop-mugs-and-fireplace.jpg, cue: rental income}
+      - {file: sanctuary-loft-bunk-and-sofa.jpg, cue: rental income}
       - {file: sanctuary-overhead-rear-patios.jpg, cue: for sale}
-      - {file: /Snowshoe/EDITED/snowshoe-skiers-overlooking-shavers-lake.jpg, cue: "I'm Chris"}
-      - {file: /Snowshoe/EDITED/snowshoe-freshly-groomed-corduroy-and-skiers.jpg, cue: "Questions?"}
+      - {file: /Snowshoe/EDITED/snowshoe-village-skiers-outside-the-junction.jpg, cue: "I'm Chris"}
+      - {file: /Snowshoe/EDITED/snowshoe-skiers-overlooking-shavers-lake.jpg, cue: "Questions?"}
