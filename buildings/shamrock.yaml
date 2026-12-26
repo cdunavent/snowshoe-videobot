@@ -1,5 +1,5 @@
 # DRAFT: script and facts awaiting Chris's OK (2026-12-26). Do not build yet.
-# Section 3 and the closing are waiting on interior photos (none in /Shamrock/EDITED).
+# Skipped as near-duplicates: stone-fireplace-closeup, 30-front-entrance, deck-stairs-fall-woodland.
 name: Shamrock
 imagekit_folder: /Shamrock/EDITED
 voice: Chris 1
@@ -45,7 +45,7 @@ sections:
     photos:
       - shamrock-entrance-and-monument-sign.jpg
       - {file: shamrock-winter-aerial-mountain-view.jpg, cue: Eighty, label: 80 townhome-style condos}
-      - {file: /Snowshoe/EDITED/snowshoe-skiers-and-snowboarders-on-wooded-trail.jpg, cue: ski trail}
+      - {file: /Snowshoe/EDITED/snowshoe-ski-run-through-snow-covered-evergreens.jpg, cue: ski trail}
       - {file: /Snowshoe/EDITED/snowshoe-winter-village-walkway-and-lodges.jpg, cue: Village, label: Close to the Village}
   - chapter: "Winter at Shamrock"
     text: >-
@@ -54,13 +54,18 @@ sections:
     photos:
       - /Snowshoe/EDITED/snowshoe-ski-racks-and-skiers-gearing-up.jpg
       - {file: /Snowshoe/EDITED/snowshoe-freshly-groomed-corduroy-and-skiers.jpg, cue: fresh corduroy}
+      - {file: shamrock-stacked-firewood.jpg, cue: day winds down}
       - {file: shamrock-firewood-carrying.jpg, cue: armload, label: Firewood on site}
-      - {file: shamrock-stacked-firewood.jpg, cue: get the fireplace}
+      - {file: shamrock-living-room-stone-fireplace.jpg, cue: get the fireplace}
   - chapter: "One- to four-bedroom homes"
     text: >-
       Homes run from one bedroom up to four, so there's a size for a couple or the whole crew. They all
-      have a one-level entry, and some even come with a private hot tub.
-    photos: []   # TODO: interiors from Chris (living room, bedroom, kitchen, private hot tub)
+      have a one-level entry, and some open onto a deck that looks out at the woods.
+    photos:
+      - {file: shamrock-bedroom-woodland-view.jpg, label: 1 to 4 bedrooms}
+      - {file: shamrock-living-dining-room-woodland-view.jpg, cue: whole crew}
+      - {file: shamrock-74-front-entrance.jpg, cue: one-level entry, label: One-level entry}
+      - {file: shamrock-deck-woodland-view.jpg, cue: a deck, label: Wooded views}
   - chapter: "Tennis, pickleball & playground"
     text: >-
       Then the snow melts, and everybody heads outside. Play tennis or pickleball, shoot some hoops, or
@@ -87,7 +92,12 @@ sections:
       you how these condos perform as rentals and what kind of rental income they can generate. To see
       what's for sale at Shamrock, check the link below. I'm Chris, broker with Snowshoe Premier
       Realty. Questions? Call me at 301-501-7231.
-    photos:   # TODO: swap in more interiors when Chris uploads them
-      - /Snowshoe/EDITED/snowshoe-three-chairlift-riders-over-ski-run.jpg
+    photos:
+      - shamrock-kitchen-coffee-station.jpg
       - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos}
       - {file: /Snowshoe/EDITED/snowshoe-village-entrance-shuttle-stop.jpg, cue: most of the buildings}
+      - {file: shamrock-kitchen-black-appliances.jpg, cue: perform as rentals}
+      - {file: shamrock-stacked-washer-dryer.jpg, cue: rental income}
+      - {file: shamrock-rear-exterior-deck-stairs.jpg, cue: for sale}
+      - {file: /Snowshoe/EDITED/snowshoe-three-chairlift-riders-over-ski-run.jpg, cue: "I'm Chris"}
+      - {file: /Snowshoe/EDITED/snowshoe-skiers-overlooking-shavers-lake.jpg, cue: "Questions?"}
