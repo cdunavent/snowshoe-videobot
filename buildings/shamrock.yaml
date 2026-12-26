@@ -6,27 +6,29 @@ voice: Chris 1
 music: acoustic-guitar-warm
 history_item_id:
 youtube:
-  title: "Shamrock Snowshoe WV Condo Tour | Slopeside Townhome-Style Condos with Tennis & Playground"
+  title: "Shamrock Snowshoe WV Condo Tour | Ski-Out Townhome-Style Condos with Tennis & Playground"
   community_url: https://www.snowshoemtnhomes.com/shamrock/
   description: |
-    A quick tour of Shamrock at Snowshoe Mountain Resort in West Virginia: 80 townhome-style condos by the Shamrock ski slope, close to Snowshoe Village. Homes range from one to four bedrooms, and some have private hot tubs. The community has tennis, pickleball, basketball, shuffleboard, a playground, a covered pavilion and a fire pit.
+    A quick tour of Shamrock at Snowshoe Mountain Resort in West Virginia: 80 townhome-style condos close to Snowshoe Village, with ski-out access on the small green Shamrock trail when conditions allow. Homes range from one to four bedrooms, and some have private hot tubs. The community has tennis, pickleball, basketball, shuffleboard, a playground, a covered pavilion and a fire pit.
 
     I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental company here on the mountain, so I can tell you how these condos actually rent, not just how they look.
   faq:
     - q: Where is Shamrock at Snowshoe?
-      a: By the Shamrock ski slope, close to Snowshoe Village.
+      a: Close to Snowshoe Village, by the small green Shamrock trail.
+    - q: Is Shamrock ski-in/ski-out?
+      a: It has ski-out access. A small green trail called Shamrock lets you ski or ride out, depending on the weather.
     - q: How many condos are at Shamrock, and what sizes?
       a: There are 80 townhome-style condos with one to four bedrooms.
     - q: What amenities does Shamrock have?
       a: Tennis, pickleball, basketball, shuffleboard, a children's play area, a covered pavilion and a fire pit.
     - q: Is Shamrock pet-friendly?
       a: Owners may bring pets under the association's rules. Rental guests may not.
-  tags: [Shamrock Snowshoe, Shamrock condos, Shamrock Condominiums Snowshoe, Snowshoe WV condos, Snowshoe condos for sale, Snowshoe townhomes, Snowshoe Mountain real estate, slopeside condo West Virginia, Snowshoe Premier Realty, vacation rental investment, Snowshoe Mountain Resort, Snowshoe West Virginia]
+  tags: [Shamrock Snowshoe, Shamrock condos, Shamrock Condominiums Snowshoe, Snowshoe WV condos, Snowshoe condos for sale, Snowshoe townhomes, Snowshoe Mountain real estate, ski-out condo West Virginia, Snowshoe Premier Realty, vacation rental investment, Snowshoe Mountain Resort, Snowshoe West Virginia]
   hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiCondo]
   category: 19
   thumbnail_photo: shamrock-winter-aerial-mountain-view.jpg
   thumbnail_text: "Shamrock"
-  thumbnail_sub: "Slopeside Townhome Living · Snowshoe, WV"
+  thumbnail_sub: "Ski-Out Townhome Living · Snowshoe, WV"
 title_card:
   line1: Shamrock
   line2: Townhome-Style Condos · Snowshoe, WV
@@ -38,25 +40,26 @@ hook:
     - {photo: shamrock-picnic-grilling.jpg, text: "Summer\ncookouts.", seconds: 1.1}
     - {photo: shamrock-hammock-play-ship.jpg, text: "Room for\nthe kids.", seconds: 1.1}
 sections:
-  - chapter: "A neighborhood by the slopes"
+  - chapter: "A mountain neighborhood"
     text: >-
       Shamrock feels more like a mountain neighborhood than a condo building. Eighty townhome-style
-      condos sit slopeside, by the ski trail that shares their name, with Snowshoe Village close by.
+      condos sit close to Snowshoe Village, and when conditions allow, you can ski or ride out on a small
+      green trail that's also called Shamrock.
     photos:
       - shamrock-entrance-and-monument-sign.jpg
       - {file: shamrock-winter-aerial-mountain-view.jpg, cue: Eighty, label: 80 townhome-style condos}
-      - {file: /Snowshoe/EDITED/snowshoe-ski-run-through-snow-covered-evergreens.jpg, cue: ski trail}
       - {file: /Snowshoe/EDITED/snowshoe-winter-village-walkway-and-lodges.jpg, cue: Village, label: Close to the Village}
+      - {file: /Snowshoe/EDITED/snowshoe-ski-run-through-snow-covered-evergreens.jpg, cue: ski or ride out}
   - chapter: "Winter at Shamrock"
     text: >-
       On a snowy morning, skiers and riders can gear up at home and head for fresh corduroy. When the
-      day winds down, grab an armload of firewood, get the fireplace going, and settle in.
+      day winds down, settle in by the fireplace. There's even firewood on site for the homes that burn wood.
     photos:
       - /Snowshoe/EDITED/snowshoe-ski-racks-and-skiers-gearing-up.jpg
       - {file: /Snowshoe/EDITED/snowshoe-freshly-groomed-corduroy-and-skiers.jpg, cue: fresh corduroy}
-      - {file: shamrock-stacked-firewood.jpg, cue: day winds down}
-      - {file: shamrock-firewood-carrying.jpg, cue: armload, label: Firewood on site}
-      - {file: shamrock-living-room-stone-fireplace.jpg, cue: get the fireplace}
+      - {file: shamrock-living-room-stone-fireplace.jpg, cue: day winds down}
+      - {file: shamrock-firewood-carrying.jpg, cue: firewood on site, label: Firewood on site}
+      - {file: shamrock-stacked-firewood.jpg, cue: homes that burn}
   - chapter: "One- to four-bedroom homes"
     text: >-
       Homes run from one bedroom up to four, so there's a size for a couple or the whole crew. They all
