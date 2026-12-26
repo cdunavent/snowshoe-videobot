@@ -26,6 +26,7 @@ youtube:
       a: Homeowners may bring registered pets. Rental guests may not.
   tags: [Silver Creek Snowshoe, Silver Creek condos, Silver Creek Lodge Snowshoe, Snowshoe WV condos, Snowshoe condos for sale, Snowshoe Mountain real estate, night skiing West Virginia, snow tubing West Virginia, slopeside condo West Virginia, Snowshoe Premier Realty, vacation rental investment, Snowshoe Mountain Resort, Snowshoe West Virginia]
   hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SilverCreek]
+  ai_label: true   # shows a realistic AI image (night tubing)
   category: 19   # Travel & Events
   thumbnail_photo: silver-creek-31.jpg
   thumbnail_text: "Silver\nCreek"

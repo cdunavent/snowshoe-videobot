@@ -883,8 +883,9 @@ def yt_upload(slug, force=False):
                     'defaultLanguage': 'en', 'defaultAudioLanguage': 'en'},
         # Narration is Chris's own cloned voice: YouTube exempts "cloning one's own voice to
         # create voice overs" from the altered/synthetic label (support answer 14328491).
+        # Videos that show a realistic AI-made image need the label: set youtube: ai_label: true
         'status': {'privacyStatus': y.get('privacy', 'public'), 'selfDeclaredMadeForKids': False,
-                   'containsSyntheticMedia': False, 'embeddable': True},
+                   'containsSyntheticMedia': bool(y.get('ai_label', False)), 'embeddable': True},
     }
     size = video.stat().st_size
     r = requests.post('https://www.googleapis.com/upload/youtube/v3/videos', timeout=120,
