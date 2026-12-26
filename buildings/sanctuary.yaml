@@ -1,34 +1,90 @@
-# DRAFT 2026-12-26: facts and script NOT yet confirmed by Chris. Do not build yet.
-# TODO after his OK: photos, hook, endcard_photo, youtube block (community_url https://www.snowshoemtnhomes.com/the-sanctuary/)
+# Facts confirmed by Chris 2026-12-26. Revised script awaiting his OK. Do not build yet.
+# Sebway trail: no photo of it yet. Never show another run as Sebway (Chris corrected this on Shamrock).
 name: The Sanctuary
 imagekit_folder: /Sanctuary/EDITED
 voice: Chris 1
 music: travel-vlog-orchestral
 history_item_id:
+youtube:
+  title: "The Sanctuary Snowshoe WV Tour | Mountain Homes, New Tiny Homes & a Ski-Out Trail"
+  community_url: https://www.snowshoemtnhomes.com/the-sanctuary/
+  description: |
+    A quick tour of The Sanctuary at Snowshoe Mountain Resort in West Virginia: a private neighborhood on South Mountain, near Soaring Eagle Lodge and Top of the World. It began with large, multi-story single-family homes, and most of the new construction today is modern tiny homes. The new Sebway trail lets you ski or ride out when it's open, the Village is about a 10-minute walk, and HOA fees are lower than in many other Snowshoe neighborhoods.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental company here on the mountain, so I can tell you how homes here actually rent, not just how they look.
+  faq:
+    - q: Where is The Sanctuary at Snowshoe?
+      a: On South Mountain, near Soaring Eagle Lodge and Top of the World. The Village is about a 10-minute walk.
+    - q: What kinds of homes are at The Sanctuary?
+      a: Large, multi-story single-family homes and newer tiny homes, from three to eight bedrooms. Homesites are available too.
+    - q: Does The Sanctuary have ski access?
+      a: Yes. The new Sebway trail lets you ski or ride out of the neighborhood when it's open.
+    - q: Are HOA fees high at The Sanctuary?
+      a: They're lower than in many other Snowshoe neighborhoods. Ask me for the current figure.
+    - q: Are short-term rentals allowed?
+      a: Yes.
+    - q: Is The Sanctuary pet-friendly?
+      a: Owners can have pets.
+  tags: [The Sanctuary Snowshoe, Sanctuary at Snowshoe, Snowshoe WV homes, Snowshoe homes for sale, Snowshoe tiny homes, Snowshoe single family homes, Snowshoe lots for sale, Sebway trail, Soaring Eagle Express, Snowshoe Mountain real estate, Snowshoe Premier Realty, vacation rental investment, Snowshoe Mountain Resort, Snowshoe West Virginia]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, TinyHomes]
+  category: 19
+  thumbnail_photo: sanctuary-three-homes-front-elevations.jpg
+  thumbnail_text: "The\nSanctuary"
+  thumbnail_sub: "Mountain Homes · Snowshoe, WV"
+title_card:
+  line1: The Sanctuary
+  line2: South Mountain · Snowshoe, WV
+  seconds: 6
+endcard_photo: sanctuary-aerial-mountainside-homes-and-distant-lake.jpg
+hook:
+  shots:
+    - {photo: sanctuary-aerial-gray-and-blue-homes-with-decks.jpg, text: "New tiny\nhomes.", seconds: 1.1}
+    - {photo: sanctuary-street-level-modern-homes-and-balconies.jpg, text: "Mountain\nmodern.", seconds: 1.1}
+    - {photo: /Snowshoe/EDITED/snowshoe-yellow-jacket-skier-at-green-lift.jpg, text: "Ski-out\naccess.", seconds: 1.1}
 sections:
   - chapter: "Through the stone arch"
     text: >-
       You know you've arrived at The Sanctuary when you drive through the stone arch. This is a private
-      neighborhood of single-family homes on Snowshoe's South Mountain, near Soaring Eagle Lodge and Top
-      of the World.
-  - chapter: "Skiing, riding & the Village"
+      neighborhood on Snowshoe's South Mountain, near Soaring Eagle Lodge and Top of the World.
+    photos:
+      - sanctuary-stone-entry-arch-and-drive.jpg
+      - {file: sanctuary-aerial-entry-arch-and-homes.jpg, cue: a private, label: South Mountain}
+  - chapter: "Ski-out trail & the Village"
     text: >-
-      When the Sebway trail is open, skiers and riders can head out toward the Soaring Eagle Express.
-      And when it's time for dinner, the Village is about a ten-minute walk.
-  - chapter: "Mountain homes, classic to modern"
+      Skiers and riders have a new way to start the day here. When it's open, the Sebway trail takes
+      you out of the neighborhood toward the Soaring Eagle Express. And when it's time for dinner, the
+      Village is about a ten-minute walk.
+    photos:
+      - /Snowshoe/EDITED/snowshoe-ski-racks-and-skiers-gearing-up.jpg
+      - {file: /Snowshoe/EDITED/snowshoe-soaring-eagle-express-skiers-and-snowboarders.jpg, cue: Soaring Eagle Express, label: Soaring Eagle Express}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-village-walkway-and-lodges.jpg, cue: time for dinner, label: 10-minute walk to the Village}
+  - chapter: "Big mountain homes & new tiny homes"
     text: >-
-      The homes here have real variety. You'll see classic mountain houses with big rooflines, along
-      with newer modern designs in blues, greens and grays. Some have three bedrooms, and the largest
-      have room for a big family reunion.
+      The Sanctuary started out with large, multi-story mountain homes. These days, most of the new
+      construction is tiny homes, with clean modern lines and a splash of color. Across the
+      neighborhood, you'll find anywhere from three bedrooms to eight.
+    photos:
+      - sanctuary-aerial-hillside-homes-along-road.jpg
+      - {file: sanctuary-three-homes-front-elevations.jpg, cue: tiny homes, label: New tiny homes}
+      - {file: sanctuary-aerial-rooftops-above-wooded-valley.jpg, cue: Across the, label: 3 to 8 bedrooms}
   - chapter: "Inside & out"
     text: >-
       Step inside one of the newer homes, and you'll find bright, open living space, with a kitchen
       island made for gathering. Outside, many homes have decks to take in the mountain air, and some
       have a private hot tub out back.
-  - chapter: "Build your own"
+    photos:
+      - sanctuary-living-room-and-green-kitchen.jpg
+      - {file: sanctuary-green-kitchen-island-and-bar-stools.jpg, cue: a kitchen}
+      - {file: sanctuary-gray-home-front-and-side-decks.jpg, cue: many homes have decks, label: Decks}
+      - {file: sanctuary-patio-hot-tub-and-stone-wall.jpg, cue: private hot tub, label: Private hot tubs in some homes}
+  - chapter: "Homesites, HOA fees & pets"
     text: >-
-      Have something else in mind? There are homesites here too, so you can build a mountain home of
-      your own.
+      Have something else in mind? There are homesites here too, so you can build your own. HOA fees run
+      lower than in many other Snowshoe neighborhoods, and owners can bring their pets.
+    photos:
+      - {file: sanctuary-aerial-hillside-homes-and-valley.jpg, label: Homesites available}
+      - {file: sanctuary-blue-gray-home-black-railings.jpg, cue: HOA fees, label: Lower HOA fees}
+      - {file: sanctuary-overhead-decks-and-landscaping.jpg, cue: owners can bring, label: Pet-friendly for owners}
   - chapter: "Buying & renting at The Sanctuary"
     text: >-
       In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
@@ -36,3 +92,11 @@ sections:
       perform as rentals and what kind of rental income they can generate. To see what's for sale at
       The Sanctuary, check the link below. I'm Chris, broker with Snowshoe Premier Realty. Questions?
       Call me at 301-501-7231.
+    photos:
+      - /Snowshoe/EDITED/snowshoe-village-skiers-outside-the-junction.jpg
+      - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos}
+      - {file: sanctuary-aerial-row-of-homes-and-wooded-hillside.jpg, cue: across the resort}
+      - {file: /Snowshoe/EDITED/snowshoe-village-shop-mugs-and-fireplace.jpg, cue: rental income}
+      - {file: sanctuary-overhead-rear-patios.jpg, cue: for sale}
+      - {file: /Snowshoe/EDITED/snowshoe-skiers-overlooking-shavers-lake.jpg, cue: "I'm Chris"}
+      - {file: /Snowshoe/EDITED/snowshoe-freshly-groomed-corduroy-and-skiers.jpg, cue: "Questions?"}
