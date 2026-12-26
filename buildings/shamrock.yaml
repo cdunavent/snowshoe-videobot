@@ -49,7 +49,7 @@ sections:
       - shamrock-entrance-and-monument-sign.jpg
       - {file: shamrock-winter-aerial-mountain-view.jpg, cue: Eighty, label: 80 townhome-style condos}
       - {file: /Snowshoe/EDITED/snowshoe-winter-village-walkway-and-lodges.jpg, cue: Village, label: Close to the Village}
-      - {file: /Snowshoe/EDITED/snowshoe-ski-run-through-snow-covered-evergreens.jpg, cue: ski or ride out}
+      - {file: shamrock-winter-trail-sign.jpg, cue: ski or ride out, label: Ski-out trail access}
   - chapter: "Winter at Shamrock"
     text: >-
       On a snowy morning, skiers and riders can gear up at home and head for fresh corduroy. When the
