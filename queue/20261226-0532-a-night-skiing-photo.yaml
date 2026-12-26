@@ -1,0 +1,1 @@
+args: [webshot, "https://images.unsplash.com/photo-1518467946652-b194dd6dd321?w=1920&h=1080&fit=crop&crop=bottom&q=90&fm=jpg", --old, /Snowshoe/EDITED, --new, stock-photo-night-skiing-floodlit-slope.jpg]

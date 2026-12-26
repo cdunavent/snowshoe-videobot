@@ -57,9 +57,10 @@ sections:
     photos:
       - silver-creek-25.jpg
       - {file: silver-creek-24.jpg, cue: magic carpet, label: Beginner friendly}
-      - {file: silver-creek-38.jpg, cue: after dark, label: Night skiing & riding}
-      - {file: silver-creek-21.jpg, cue: take the family}
-      - {file: silver-creek-4.jpg, cue: tubing, label: Snow tubing}
+      - {file: silver-creek-38.jpg, cue: after dark}
+      # Stock photo (Unsplash License, William Topa), not Silver Creek: keep the label
+      - {file: /Snowshoe/EDITED/stock-photo-night-skiing-floodlit-slope.jpg, cue: night skiing, label: Night skiing & riding (stock photo)}
+      - {file: silver-creek-4.jpg, cue: take the family, label: Snow tubing}
   - chapter: "Pool, hot tubs & lobby"
     text: >-
       When your legs give out, there's an indoor and outdoor pool, hot tubs, a sauna and a fitness
