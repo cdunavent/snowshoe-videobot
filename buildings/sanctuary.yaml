@@ -58,6 +58,7 @@ sections:
       Village is about a ten-minute walk.
     photos:
       - /Snowshoe/EDITED/snowshoe-ski-racks-and-skiers-gearing-up.jpg
+      - {file: /Snowshoe/EDITED/snowshoe-skis-on-snow-beside-trail-map.jpg, cue: "When it's open"}
       - {file: /Snowshoe/EDITED/snowshoe-soaring-eagle-express-skiers-and-snowboarders.jpg, cue: Soaring Eagle Express, label: Soaring Eagle Express}
       - {file: /Snowshoe/EDITED/snowshoe-winter-village-walkway-and-lodges.jpg, cue: time for dinner, label: 10-minute walk to the Village}
   - chapter: "Big mountain homes & new tiny homes"
@@ -67,7 +68,8 @@ sections:
       neighborhood, you'll find anywhere from three bedrooms to eight.
     photos:
       - sanctuary-aerial-hillside-homes-along-road.jpg
-      - {file: sanctuary-three-homes-front-elevations.jpg, cue: tiny homes, label: New tiny homes}
+      - {file: sanctuary-three-homes-front-elevations.jpg, cue: These days, label: New tiny homes}
+      - {file: sanctuary-exterior-ev-charger.jpg, cue: splash of color}
       - {file: sanctuary-aerial-rooftops-above-wooded-valley.jpg, cue: Across the, label: 3 to 8 bedrooms}
       - {file: sanctuary-bedroom-forest-view.jpg, cue: three bedrooms}
   - chapter: "Inside & out"
