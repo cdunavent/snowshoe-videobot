@@ -49,6 +49,7 @@ sections:
     photos:
       - sanctuary-stone-entry-arch-and-drive.jpg
       - {file: sanctuary-aerial-entry-arch-and-homes.jpg, cue: a private, label: South Mountain}
+      - {file: /Soaring-Eagle/EDITED/soaring-eagle-lodge-tower-and-winter-lift.jpg, cue: Soaring Eagle Lodge, label: Near Soaring Eagle Lodge}
   - chapter: "Ski-out trail & the Village"
     text: >-
       Skiers and riders have a new way to start the day here. When it's open, the Sebway trail takes
