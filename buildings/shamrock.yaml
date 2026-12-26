@@ -1,0 +1,93 @@
+# DRAFT: script and facts awaiting Chris's OK (2026-12-26). Do not build yet.
+# Section 3 and the closing are waiting on interior photos (none in /Shamrock/EDITED).
+name: Shamrock
+imagekit_folder: /Shamrock/EDITED
+voice: Chris 1
+music: acoustic-guitar-warm
+history_item_id:
+youtube:
+  title: "Shamrock Snowshoe WV Condo Tour | Slopeside Townhome-Style Condos with Tennis & Playground"
+  community_url: https://www.snowshoemtnhomes.com/shamrock/
+  description: |
+    A quick tour of Shamrock at Snowshoe Mountain Resort in West Virginia: 80 townhome-style condos by the Shamrock ski slope, close to Snowshoe Village. Homes range from one to four bedrooms, and some have private hot tubs. The community has tennis, pickleball, basketball, shuffleboard, a playground, a covered pavilion and a fire pit.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty. I'm also the broker for Mountaintop Condos, a vacation rental company here on the mountain, so I can tell you how these condos actually rent, not just how they look.
+  faq:
+    - q: Where is Shamrock at Snowshoe?
+      a: By the Shamrock ski slope, close to Snowshoe Village.
+    - q: How many condos are at Shamrock, and what sizes?
+      a: There are 80 townhome-style condos with one to four bedrooms.
+    - q: What amenities does Shamrock have?
+      a: Tennis, pickleball, basketball, shuffleboard, a children's play area, a covered pavilion and a fire pit.
+    - q: Is Shamrock pet-friendly?
+      a: Owners may bring pets under the association's rules. Rental guests may not.
+  tags: [Shamrock Snowshoe, Shamrock condos, Shamrock Condominiums Snowshoe, Snowshoe WV condos, Snowshoe condos for sale, Snowshoe townhomes, Snowshoe Mountain real estate, slopeside condo West Virginia, Snowshoe Premier Realty, vacation rental investment, Snowshoe Mountain Resort, Snowshoe West Virginia]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiCondo]
+  category: 19
+  thumbnail_photo: shamrock-winter-aerial-mountain-view.jpg
+  thumbnail_text: "Shamrock"
+  thumbnail_sub: "Slopeside Townhome Living · Snowshoe, WV"
+title_card:
+  line1: Shamrock
+  line2: Townhome-Style Condos · Snowshoe, WV
+  seconds: 6
+endcard_photo: shamrock-summer-aerial-and-tennis-court.jpg
+hook:
+  shots:
+    - {photo: shamrock-snowy-townhomes-aerial.jpg, text: "A mountain\nneighborhood.", seconds: 1.1}
+    - {photo: shamrock-picnic-grilling.jpg, text: "Summer\ncookouts.", seconds: 1.1}
+    - {photo: shamrock-hammock-play-ship.jpg, text: "Room for\nthe kids.", seconds: 1.1}
+sections:
+  - chapter: "A neighborhood by the slopes"
+    text: >-
+      Shamrock feels more like a mountain neighborhood than a condo building. Eighty townhome-style
+      condos sit slopeside, by the ski trail that shares their name, with Snowshoe Village close by.
+    photos:
+      - shamrock-entrance-and-monument-sign.jpg
+      - {file: shamrock-winter-aerial-mountain-view.jpg, cue: Eighty, label: 80 townhome-style condos}
+      - {file: /Snowshoe/EDITED/snowshoe-skiers-and-snowboarders-on-wooded-trail.jpg, cue: ski trail}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-village-walkway-and-lodges.jpg, cue: Village, label: Close to the Village}
+  - chapter: "Winter at Shamrock"
+    text: >-
+      On a snowy morning, skiers and riders can gear up at home and head for fresh corduroy. When the
+      day winds down, grab an armload of firewood, get the fireplace going, and settle in.
+    photos:
+      - /Snowshoe/EDITED/snowshoe-ski-racks-and-skiers-gearing-up.jpg
+      - {file: /Snowshoe/EDITED/snowshoe-freshly-groomed-corduroy-and-skiers.jpg, cue: fresh corduroy}
+      - {file: shamrock-firewood-carrying.jpg, cue: armload, label: Firewood on site}
+      - {file: shamrock-stacked-firewood.jpg, cue: get the fireplace}
+  - chapter: "One- to four-bedroom homes"
+    text: >-
+      Homes run from one bedroom up to four, so there's a size for a couple or the whole crew. They all
+      have a one-level entry, and some even come with a private hot tub.
+    photos: []   # TODO: interiors from Chris (living room, bedroom, kitchen, private hot tub)
+  - chapter: "Tennis, pickleball & playground"
+    text: >-
+      Then the snow melts, and everybody heads outside. Play tennis or pickleball, shoot some hoops, or
+      turn the kids loose on the wooden ship playground.
+    photos:
+      - shamrock-children-playing.jpg
+      - {file: shamrock-tennis-players.jpg, cue: Play tennis, label: Tennis & pickleball}
+      - {file: shamrock-basketball-half-court.jpg, cue: shoot some hoops, label: Basketball}
+      - {file: shamrock-playground-slide-children.jpg, cue: wooden ship, label: Playground}
+  - chapter: "Pavilion, fire pit & pets"
+    text: >-
+      Fire up the smoker for a cookout under the covered pavilion, then pull up a chair at the fire pit
+      when the stars come out. You can stroll the trails nearby, and owners can bring their pets.
+    photos:
+      - shamrock-pavilion-barbecue-smoker.jpg
+      - {file: shamrock-covered-picnic-pavilion.jpg, cue: covered pavilion, label: Covered pavilion}
+      - {file: shamrock-fire-pit-daytime.jpg, cue: pull up a chair, label: Community fire pit}
+      - {file: shamrock-trail-walkers.jpg, cue: stroll the trails}
+      - {file: shamrock-dog-walk.jpg, cue: owners can bring, label: Pet-friendly for owners}
+  - chapter: "Buying & renting at Shamrock"
+    text: >-
+      In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
+      rental management company that operates in most of the buildings across the resort, so I can tell
+      you how these condos perform as rentals and what kind of rental income they can generate. To see
+      what's for sale at Shamrock, check the link below. I'm Chris, broker with Snowshoe Premier
+      Realty. Questions? Call me at 301-501-7231.
+    photos:   # TODO: swap in more interiors when Chris uploads them
+      - /Snowshoe/EDITED/snowshoe-three-chairlift-riders-over-ski-run.jpg
+      - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos}
+      - {file: /Snowshoe/EDITED/snowshoe-village-entrance-shuttle-stop.jpg, cue: most of the buildings}
