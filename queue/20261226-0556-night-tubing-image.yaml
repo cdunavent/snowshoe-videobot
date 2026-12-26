@@ -1,0 +1,1 @@
+args: [webshot, "https://ai-thumbnails.s3.amazonaws.com/editor/fa4ed851-daf1-42a2-be5e-ca98efe3c6d6/34472ffd-bdd6-4521-ab97-348defc1ab0a.jpeg", --old, /Snowshoe/EDITED, --new, ai-image-night-snow-tubing.jpg]
