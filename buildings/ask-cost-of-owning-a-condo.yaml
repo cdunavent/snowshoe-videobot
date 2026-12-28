@@ -128,7 +128,7 @@ scenes:
     note: "Example only, not real amounts"
     bars:
       - {tag: CONDO A, color: blue, from: 0, to: .74, text: "Higher dues, MTA included", cue: That's why}
-      - {tag: CONDO B, color: blue, from: 0, to: .6, text: Lower dues, cue: lower dues, add: {to: .86, text: "+ MTA", color: orange, cue: the other may}}
+      - {tag: CONDO B, color: blue, from: 0, to: .6, text: Lower dues, cue: lower dues, add: {to: .86, text: "+ MTA", color: orange, cue: One may include}}
   - type: list
     cue: Ask what the HOA
     tag: ALSO ASK
