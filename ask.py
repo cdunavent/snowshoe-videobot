@@ -258,8 +258,9 @@ class Cards(Scene):
     """Two photo cards, each with a line and the side it points to."""
     def __init__(self, s, t0, clock, path):
         super().__init__(s, t0, clock, path)
-        for e in self.photos:
-            e[0] = clock.at(e[1]['show']) if e[1].get('show') else t0
+        for i, e in enumerate(self.photos):       # photos show right away; text and side wait for `show`
+            e[0] = t0 + .15 + .25 * i
+            e[1] = {**e[1], 'at': clock.at(e[1]['show']) if e[1].get('show') else e[0]}
 
     def load(self, *_):
         super().load(860, 480)
@@ -280,7 +281,10 @@ class Cards(Scene):
             q = ease((t - e[0] + .1) / .4)
             if q <= 0:
                 continue
-            k = c.copy()
+            k = Image.new('RGB', c.size, WHITE)
+            r = ease((t - e[1]['at'] + .1) / .3)
+            if r > 0:
+                k.paste(Image.blend(k, c, r))
             k.paste(e[3].frame(min(1, max(0, (t - e[0]) / (self.t1 + TR - e[0])))), (0, 0))
             y = 205 + round(60 * (1 - q))
             box = (80 + i * 900, y)
@@ -458,7 +462,7 @@ def build(slug, cfg, upload, stills=None):
         raise SystemExit('ffmpeg failed')
     print(f'DONE {out} ({vb.probe_dur(out):.1f}s)', flush=True)
     sheet = vb.ROOT / 'out' / f'{slug}-sheet.jpg'      # one frame every 3 s, for a quick visual check
-    vb.run(['ffmpeg', '-y', '-v', 'error', '-i', out, '-vf', 'fps=1/3,scale=480:-1,tile=6x8:padding=6', '-frames:v', 1, '-q:v', 3, sheet])
+    vb.run(['ffmpeg', '-y', '-v', 'error', '-i', out, '-vf', 'fps=1/3,scale=480:-1,tile=6x6:padding=6', '-frames:v', 1, '-q:v', 3, sheet])
     if upload:
         print('SHEET', vb.ik_upload(sheet, '/Videos/drafts'), flush=True)
         print('DRAFT URL', vb.ik_upload(out, '/Videos/drafts'), flush=True)

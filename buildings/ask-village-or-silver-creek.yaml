@@ -93,29 +93,29 @@ scenes:
     note: "Typical pattern, not exact dates"
     bars:
       - {tag: THE VILLAGE, color: orange, from: 0, to: 1, text: Longer season, cue: Usually the Village}
-      - {tag: SILVER CREEK, color: blue, from: .17, to: .83, text: "Opens later, closes sooner", cue: often opens later}
+      - {tag: SILVER CREEK, color: blue, from: .17, to: .83, text: "Opens later, closes sooner", cue: its own small ski}
   - type: cards
     cue: If rental income
     title: What matters most to you?
     photos:
-      - {file: /Snowshoe/EDITED/snowshoe-village-winter-courtyard-aerial.jpg, text: Rental income first, tag: THE VILLAGE, color: orange}
+      - {file: /Seneca/EDITED/seneca-living-room-fireplace.jpg, text: Rental income first, tag: THE VILLAGE, color: orange, show: If rental income}
       - {file: silver-creek-living-room-fireplace.jpg, text: Mostly to enjoy, tag: SILVER CREEK, color: blue, show: "If you're buying"}
   - type: cards
     cue: My quick test
     title: Your perfect Saturday night?
     photos:
-      - {file: /Snowshoe/EDITED/snowshoe-winter-village-blue-hour-lights.jpg, text: Walk to dinner, tag: THE VILLAGE, color: orange, show: Walking to dinner}
+      - {file: /Foxfire/EDITED/foxfire-grille-main-dining-room.jpg, text: Walk to dinner, tag: THE VILLAGE, color: orange, show: Walking to dinner}
       - {file: silver-creek-38.jpg, text: "Night laps, then hot tub", tag: SILVER CREEK, color: blue, show: Night laps}
   - type: photo
     cue: "I'm also the broker"
     title: I know the rental side too
     photos:
-      - /Snowshoe/EDITED/mountaintop-condos-website.jpg
+      - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, y: 0}
       - {file: /Snowshoe/EDITED/snowshoe-winter-ridgeline-condos-above-evergreens.jpg, cue: both areas}
   - type: photo
     cue: To see what's for sale
     title: "See what's for sale: link below"
-    photos: [/Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg]
+    photos: [/Seneca/EDITED/seneca-lodge-winter-exterior.jpg]
   - type: end
     cue: "I'm Chris"
     title: Have a Snowshoe question?
