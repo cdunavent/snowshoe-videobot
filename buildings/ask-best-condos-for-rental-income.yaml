@@ -23,7 +23,7 @@ youtube:
     - q: Which Snowshoe condo buildings are best for rental income?
       a: Mountain Lodge, Highland House and Expedition Station are where I'd start. Results vary by unit.
     - q: Why can one two-bedroom condo earn more than another?
-      a: Often it's how many people it sleeps. A two-bedroom that sleeps eight fits more groups than one that sleeps six. Confirm the limit with the building.
+      a: Often it's how many people it sleeps. A two-bedroom that sleeps eight fits more groups than one that sleeps six. The building's HOA and the fire marshal both need to be okay with the maximum occupancy.
     - q: What is gross rental income?
       a: What guests paid for the nights themselves, before your costs. Cleaning and fees come in and go back out, so leave them out when you compare condos.
   tags: [Snowshoe rental income, Snowshoe WV condos for sale, Snowshoe investment property, gross rental income, vacation rental investment, Mountain Lodge Snowshoe, Highland House Snowshoe, Expedition Station Snowshoe, West Virginia ski condo, Snowshoe real estate, Snowshoe Premier Realty, buying a condo at Snowshoe]
@@ -52,7 +52,9 @@ sections:
     text: >-
       Now, the part buyers miss. Take two condos with two bedrooms each. One sleeps six. The other
       sleeps eight. The one that sleeps eight can bring in more, because more groups fit. So ask how
-      many it sleeps, not just how many bedrooms it has. And make sure the building allows that number.
+      many it sleeps, not just how many bedrooms it has. But don't just
+      take the listing's word for it. The building's HOA and the fire marshal both need to be okay with
+      that maximum occupancy.
   - chapter: "The number that counts"
     text: >-
       Most buyers do their homework on costs. Where they slip up is income. A guest's total bill
@@ -136,7 +138,16 @@ scenes:
     title: How many does it sleep?
     photos:
       - highland-house-bedroom-blue-blanket.jpg
-      - {file: highland-house-living-room-sofa.jpg, cue: And make sure}
+  - type: list
+    cue: But don't just
+    tag: BEFORE YOU BUY
+    color: orange
+    title: "Check max\noccupancy"
+    photos:
+      - {file: highland-house-living-room-sofa.jpg}
+    items:
+      - {text: HOA is okay with it, cue: HOA}
+      - {text: Fire marshal is okay with it, cue: fire marshal}
   - type: photo
     cue: Most buyers do
     title: "Where buyers slip up: income"
