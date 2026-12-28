@@ -457,5 +457,8 @@ def build(slug, cfg, upload, stills=None):
     if p.wait():
         raise SystemExit('ffmpeg failed')
     print(f'DONE {out} ({vb.probe_dur(out):.1f}s)', flush=True)
+    sheet = vb.ROOT / 'out' / f'{slug}-sheet.jpg'      # one frame every 3 s, for a quick visual check
+    vb.run(['ffmpeg', '-y', '-v', 'error', '-i', out, '-vf', 'fps=1/3,scale=480:-1,tile=6x8:padding=6', '-frames:v', 1, '-q:v', 3, sheet])
     if upload:
+        print('SHEET', vb.ik_upload(sheet, '/Videos/drafts'), flush=True)
         print('DRAFT URL', vb.ik_upload(out, '/Videos/drafts'), flush=True)
