@@ -8,8 +8,9 @@ history_item_id:
 sections:
   - chapter: "Village or Silver Creek?"
     text: >-
-      Should you buy in the Village, or at Silver Creek? Here's what I tell my buyers: it comes down
-      to what you want outside your door.
+      Should you buy in the Village, or at Silver Creek? They're two very different experiences. The
+      Village is about walking to everything. Silver Creek is about having a ton to do right where
+      you're staying, especially for kids.
   - chapter: "Buying in the Village"
     text: >-
       If you want to walk to dinner, that's the Village. Restaurants, shops and lifts are all close
@@ -17,10 +18,11 @@ sections:
       again all weekend.
   - chapter: "Buying at Silver Creek"
     text: >-
-      If you want the slopes and the amenities in one place, look at Silver Creek. It has its own
-      trails and lifts, night skiing and riding, and tubing close by. Inside, there's an indoor and
-      outdoor pool, hot tubs, gear rentals and ski lockers. And you're not cut off from either one.
-      The resort shuttle connects them.
+      Now, Silver Creek. There's so much here for kids to do. Inside, there's the Bear's Den, a play
+      area with games, and kids have a blast there. Snow tubing is close by, there's a magic carpet for
+      first-timers, and an indoor and outdoor pool when they're done with the snow. It also has its own
+      trails and lifts, night skiing and riding, gear rentals and ski lockers. And when you want a night
+      out, the resort shuttle runs to the Village.
   - chapter: "Which one rents better?"
     text: >-
       So which one rents better? Usually the Village, by a bit, and it comes down to the calendar.
@@ -44,9 +46,11 @@ scenes:
       - {file: /Snowshoe/EDITED/snowshoe-village-winter-aerial.jpg, x: .4, y: .2, tight: 1.3, tag: THE VILLAGE, color: orange}
       - {file: silver-creek-31.jpg, x: .75, tag: SILVER CREEK, color: blue}
   - type: photo
-    cue: it comes down
-    title: What do you want outside your door?
-    photos: [/Snowshoe/EDITED/snowshoe-winter-village-ski-slope-overlook.jpg]
+    cue: "They're two very"
+    title: Two very different experiences
+    photos:
+      - /Snowshoe/EDITED/snowshoe-winter-village-ski-slope-overlook.jpg
+      - {file: silver-creek-21.jpg, cue: Silver Creek is about}
   - type: list
     cue: If you want to walk
     tag: THE VILLAGE
@@ -64,27 +68,40 @@ scenes:
       - {text: Park once, cue: Park once}
   - type: list
     side: left
-    cue: If you want the slopes
+    cue: Now, Silver Creek
     tag: SILVER CREEK
     color: blue
-    title: "Slopes and\namenities"
+    title: "So much for\nkids to do"
     photos:
       - {file: silver-creek-dji-0627-2.jpg}
-      - {file: silver-creek-26.jpg, cue: its own trails}
-      - {file: silver-creek-4.jpg, cue: tubing}
+      - {file: silver-creek-10.jpg, cue: "Inside, there's"}
+      - {file: silver-creek-4.jpg, cue: Snow tubing}
+      - {file: silver-creek-24.jpg, cue: magic carpet}
       - {file: silver-creek-15.jpg, cue: indoor and outdoor, x: .7, note: Virtually staged}
+    items:
+      - {text: "Bear's Den games", cue: "Bear's Den"}
+      - {text: Snow tubing close by, cue: Snow tubing}
+      - {text: Magic carpet, cue: magic carpet}
+      - {text: Indoor and outdoor pool, cue: indoor and outdoor}
+  - type: list
+    side: left
+    cue: It also has its own
+    tag: SILVER CREEK
+    color: blue
+    title: "Its own\nslopes too"
+    photos:
+      - silver-creek-26.jpg
       - {file: silver-creek-6.jpg, cue: gear rentals}
       - {file: silver-creek-11.jpg, cue: ski lockers}
     items:
-      - {text: Its own trails and lifts, cue: its own trails}
+      - {text: Trails and lifts, cue: trails and lifts}
       - {text: Night skiing and riding, cue: night skiing}
-      - {text: Tubing close by, cue: tubing}
-      - {text: "Pool and hot tubs", cue: indoor and outdoor}
-      - {text: "Rentals and lockers", cue: gear rentals}
+      - {text: Gear rentals, cue: gear rentals}
+      - {text: Ski lockers, cue: ski lockers}
   - type: photo
-    cue: "And you're not"
+    cue: And when you want
     color: blue
-    title: The shuttle connects them
+    title: Easy shuttle to the Village
     photos: [silver-creek-19.jpg]
   - type: bars
     cue: So which one rents
