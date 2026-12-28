@@ -478,6 +478,9 @@ def build(slug, upload, mls=False):
     """mls=True makes the unbranded MLS version: no logo, no contact end card, and the closing
     section(s) (marked `branded: true`, default the last one) are cut from the voice."""
     cfg = yaml.safe_load((ROOT / 'buildings' / f'{slug}.yaml').read_text())
+    if cfg.get('format') == 'ask':      # "Ask a Snowshoe Broker" series: separate look, see ask.py
+        import ask
+        return ask.build(slug, cfg, upload)
     global W, H, SHORT
     SHORT = cfg.get('format') == 'short'
     W, H = (1080, 1920) if SHORT else (1920, 1080)
@@ -1316,7 +1319,7 @@ if __name__ == '__main__':
         yt_unlabel(a.slug)
     elif a.cmd == 'upload':
         yt_upload(a.slug, a.force)
-        if yaml.safe_load((ROOT / 'buildings' / f'{a.slug}.yaml').read_text()).get('format') != 'short':
+        if yaml.safe_load((ROOT / 'buildings' / f'{a.slug}.yaml').read_text()).get('format') not in ('short', 'ask'):
             build(a.slug, True, mls=True)  # unbranded copy for the MLS, from the same approved version
     elif a.cmd == 'thumb':
         cfg = yaml.safe_load((ROOT / 'buildings' / f'{a.slug}.yaml').read_text())

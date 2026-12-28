@@ -1,0 +1,121 @@
+# "Ask a Snowshoe Broker" series: one buyer question per video (format: ask -> ask.py)
+name: Village or Silver Creek
+format: ask
+imagekit_folder: /Silver-Creek/EDITED
+voice: Chris 1
+music: inspiring-piano-cinematic
+history_item_id:
+sections:
+  - chapter: "Village or Silver Creek?"
+    text: >-
+      Should you buy in the Village, or at Silver Creek? Here's what I tell my buyers: it comes down
+      to what you want outside your door.
+  - chapter: "Buying in the Village"
+    text: >-
+      If you want to walk to dinner, that's the Village. Restaurants, shops and lifts are all close
+      together, and some buildings are ski-in, ski-out. Park once, and you may not touch your car
+      again all weekend.
+  - chapter: "Buying at Silver Creek"
+    text: >-
+      If you want the slopes and the amenities in one place, look at Silver Creek. It has its own
+      trails and lifts, night skiing and riding, and tubing close by. Inside, there's an indoor and
+      outdoor pool, hot tubs, gear rentals and ski lockers. And you're not cut off from either one.
+      The resort shuttle connects them.
+  - chapter: "Which one rents better?"
+    text: >-
+      So which one rents better? Usually the Village, by a bit, and it comes down to the calendar.
+      Silver Creek is really its own small ski area, with its own opening and closing dates. It often
+      opens later and closes sooner, so there can be fewer nights to rent. If rental income is your
+      top priority, lean Village. If you're buying it mostly to enjoy, Silver Creek has a lot to love.
+  - chapter: "The Saturday night test"
+    text: >-
+      My quick test: picture your perfect Saturday night. Walking to dinner? Village. Night laps, then
+      the hot tub? Silver Creek.
+  - chapter: "Buying & renting at Snowshoe"
+    text: >-
+      I'm also the broker for Mountaintop Condos, a local vacation rental company, so I can tell you
+      how both areas perform as rentals. To see what's for sale, check the link below. I'm Chris,
+      broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+scenes:
+  - type: split
+    title: Where should you buy?
+    series: Ask a Snowshoe Broker
+    photos:
+      - {file: /Snowshoe/EDITED/snowshoe-village-winter-walkway-to-slopes.jpg, x: .45, tag: THE VILLAGE, color: orange}
+      - {file: silver-creek-31.jpg, x: .75, tag: SILVER CREEK, color: blue}
+  - type: photo
+    cue: it comes down
+    title: What do you want outside your door?
+    photos: [/Snowshoe/EDITED/snowshoe-winter-village-ski-slope-overlook.jpg]
+  - type: list
+    cue: If you want to walk
+    tag: THE VILLAGE
+    color: orange
+    title: "Walk to\ndinner"
+    photos:
+      - /Sunset-Cantina/EDITED/sunset-cantina-snowy-storefront-and-skis.jpg
+      - {file: /Snowshoe/EDITED/snowshoe-village-skiers-outside-the-junction.jpg, cue: Restaurants}
+      - {file: /Highland-House/EDITED/highland-house-slopeside-entrance.jpg, cue: some buildings}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-village-holiday-lights-evening.jpg, cue: Park once, x: .2}
+    items:
+      - {text: Restaurants and shops, cue: Restaurants}
+      - {text: Lifts close by, cue: lifts}
+      - {text: "Some ski-in, ski-out", cue: ski-in}
+      - {text: Park once, cue: Park once}
+  - type: list
+    side: left
+    cue: If you want the slopes
+    tag: SILVER CREEK
+    color: blue
+    title: "Slopes and\namenities"
+    photos:
+      - {file: silver-creek-dji-0627-2.jpg}
+      - {file: silver-creek-26.jpg, cue: its own trails}
+      - {file: silver-creek-4.jpg, cue: tubing}
+      - {file: silver-creek-15.jpg, cue: indoor and outdoor, x: .7, note: Virtually staged}
+      - {file: silver-creek-6.jpg, cue: gear rentals}
+      - {file: silver-creek-11.jpg, cue: ski lockers}
+    items:
+      - {text: Its own trails and lifts, cue: its own trails}
+      - {text: Night skiing and riding, cue: night skiing}
+      - {text: Tubing close by, cue: tubing}
+      - {text: "Pool and hot tubs", cue: indoor and outdoor}
+      - {text: "Rentals and lockers", cue: gear rentals}
+  - type: photo
+    cue: "And you're not"
+    color: blue
+    title: The shuttle connects them
+    photos: [silver-creek-19.jpg]
+  - type: bars
+    cue: So which one rents
+    title: Which one rents better?
+    ends: [Early season, Late season]
+    note: "Typical pattern, not exact dates"
+    bars:
+      - {tag: THE VILLAGE, color: orange, from: 0, to: 1, text: Longer season, cue: Usually the Village}
+      - {tag: SILVER CREEK, color: blue, from: .17, to: .83, text: "Opens later, closes sooner", cue: often opens later}
+  - type: cards
+    cue: If rental income
+    title: What matters most to you?
+    photos:
+      - {file: /Snowshoe/EDITED/snowshoe-village-winter-courtyard-aerial.jpg, text: Rental income first, tag: THE VILLAGE, color: orange}
+      - {file: silver-creek-living-room-fireplace.jpg, text: Mostly to enjoy, tag: SILVER CREEK, color: blue, show: "If you're buying"}
+  - type: cards
+    cue: My quick test
+    title: Your perfect Saturday night?
+    photos:
+      - {file: /Snowshoe/EDITED/snowshoe-winter-village-blue-hour-lights.jpg, text: Walk to dinner, tag: THE VILLAGE, color: orange, show: Walking to dinner}
+      - {file: silver-creek-38.jpg, text: "Night laps, then hot tub", tag: SILVER CREEK, color: blue, show: Night laps}
+  - type: photo
+    cue: "I'm also the broker"
+    title: I know the rental side too
+    photos:
+      - /Snowshoe/EDITED/mountaintop-condos-website.jpg
+      - {file: /Snowshoe/EDITED/snowshoe-winter-ridgeline-condos-above-evergreens.jpg, cue: both areas}
+  - type: photo
+    cue: To see what's for sale
+    title: "See what's for sale: link below"
+    photos: [/Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg]
+  - type: end
+    cue: "I'm Chris"
+    title: Have a Snowshoe question?
