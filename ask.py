@@ -226,6 +226,7 @@ class Bars(Scene):
     def __init__(self, s, t0, clock, path):
         super().__init__(s, t0, clock, path)
         self.bars = [(clock.at(b['cue']), b) for b in s['bars']]
+        self.adds = [clock.at(b['add']['cue']) if b.get('add') else None for _, b in self.bars]   # second piece on the end of a bar
         self.cap_y = 985
 
     def load(self, *_):
@@ -254,6 +255,13 @@ class Bars(Scene):
             d.rectangle([x0, y, x0 + (x1 - x0) * q, y + 110], fill=c)
             if q > .85:
                 d.text(((x0 + x1) / 2, y + 55), b['text'], font=bd(52), fill=on(c), anchor='mm')
+            if self.adds[i]:
+                a, q = b['add'], ease((t - self.adds[i] + .1) / .6)
+                if q > 0:
+                    x2 = 120 + 1680 * a['to']
+                    d.rectangle([x1 + 8, y, x1 + 8 + (x2 - x1 - 8) * q, y + 110], fill=COLORS[a['color']])
+                    if q > .85:
+                        d.text(((x1 + 8 + x2) / 2, y + 55), a['text'], font=bd(52), fill=on(COLORS[a['color']]), anchor='mm')
         return im
 
 

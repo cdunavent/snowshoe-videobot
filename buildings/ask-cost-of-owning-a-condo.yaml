@@ -1,0 +1,163 @@
+# "Ask a Snowshoe Broker" series: one buyer question per video (format: ask -> ask.py)
+name: Cost of Owning a Condo
+format: ask
+imagekit_folder: /Rimfire/EDITED
+voice: Chris 1
+music: inspiring-piano-cinematic
+history_item_id:
+youtube:
+  title: "What Does It Really Cost to Own a Condo at Snowshoe, WV?"
+  community_url: https://www.snowshoemtnhomes.com/blog/mountain-top-assessment/
+  link_lines:
+    - "See what's for sale at Snowshoe: https://www.snowshoemtnhomes.com/property-search/results/?searchid=3165172"
+    - "Snowshoe Mountaintop Assessment guide: https://www.snowshoemtnhomes.com/blog/mountain-top-assessment/"
+    - "Compare Snowshoe condo buildings: https://www.snowshoemtnhomes.com/communities/"
+  description: |
+    What does it really cost to own a condo at Snowshoe? Beyond the purchase price, plan on HOA dues, property taxes, insurance, utilities, and the one that surprises almost everybody: the Mountaintop Assessment, or MTA. Before you make an offer, ask if the MTA is included in the monthly HOA dues. In some buildings it is. In others, it's a separate bill.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty in Snowshoe, West Virginia.
+
+    Costs vary by building and unit and can change. Confirm the current amounts for any condo you're considering. This is general information, not tax, legal or insurance advice.
+  faq:
+    - q: What is the MTA at Snowshoe?
+      a: The Mountaintop Assessment. It's a yearly charge that goes to the resort and helps pay for things like road maintenance, the shuttle, and fire and public safety.
+    - q: Is the MTA included in the HOA dues?
+      a: In some buildings, yes. In others, it's a separate bill. Ask before you make an offer.
+    - q: Is the MTA a property tax?
+      a: No. It's separate from property taxes, and it isn't a one-time fee.
+    - q: What costs come with owning a Snowshoe condo?
+      a: HOA dues, property taxes, insurance, utilities and the MTA, plus your mortgage if you have one.
+  tags: [Snowshoe Mountaintop Assessment, Snowshoe MTA, Snowshoe HOA dues, cost of owning a ski condo, Snowshoe WV condos for sale, buying a condo at Snowshoe, Snowshoe real estate, Snowshoe condo fees, West Virginia ski condo, Snowshoe Premier Realty]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiCondo]
+  playlist: Ask a Snowshoe Broker
+  playlist_about: Straight answers to common questions about buying, owning and renting out a condo at Snowshoe, WV.
+  ai_label: true   # some photos are staged with people
+  category: 19
+  thumbnail:
+    text: What does it really cost?
+    photos:
+      - {file: rimfire-winter-family-arrival.jpg, x: .75, tag: THE PRICE, color: orange}
+      - {file: /Powderidge-24/EDITED/Warmly lit desk with silver laptop.jpg, x: .45, tag: THE REAL COST, color: blue}
+sections:
+  - chapter: "The real cost of owning"
+    text: >-
+      What does it really cost to own a condo at Snowshoe? Beyond the purchase price, plan on five
+      things: HOA dues, property taxes, insurance, utilities, and the one that surprises almost
+      everybody, the MTA.
+  - chapter: "What is the MTA?"
+    text: >-
+      MTA stands for Mountaintop Assessment. It's a yearly charge that goes to the resort, not to your
+      HOA. It helps pay for things like road maintenance, the shuttle, and fire and public safety.
+      It's not a property tax, and it's not a one-time fee. It comes with owning the property.
+  - chapter: "Is it in the HOA dues?"
+    text: >-
+      So before you make an offer, ask this: is the MTA included in the monthly HOA dues? In some
+      buildings, it is. In others, it's a separate bill. That's why the condo with the lower dues
+      isn't always the cheaper one to own. One may include the MTA, and the other may not.
+  - chapter: "The other four costs"
+    text: >-
+      Ask what the HOA dues cover, too. In some buildings, they include things like water, sewer and
+      internet, so your utility bills are smaller. For insurance, find out what the building's policy
+      covers and what you need to cover yourself. And look up the current property taxes.
+  - chapter: "Add it all up"
+    text: >-
+      Put all five on one page, for every condo you're comparing. Now you're looking at the real cost,
+      not just the price.
+  - chapter: "Buying at Snowshoe"
+    text: >-
+      I help buyers run these numbers all the time. To see what's for sale, check the link below. I'm
+      Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+scenes:
+  - type: split
+    title: What does it really cost?
+    series: Ask a Snowshoe Broker
+    photos:
+      - {file: rimfire-winter-family-arrival.jpg, x: .75, tag: THE PRICE, color: orange}
+      - {file: /Powderidge-24/EDITED/Warmly lit desk with silver laptop.jpg, x: .45, tag: THE REAL COST, color: blue}
+  - type: list
+    cue: plan on five
+    tag: EVERY OWNER
+    color: blue
+    title: "Plan on\nfive things"
+    photos:
+      - /Snowshoe/EDITED/snowshoe-winter-slopeside-condo-chairlift.jpg
+      - {file: /Seneca/EDITED/seneca-living-room-balcony.jpg, cue: insurance}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-chalets-and-ridgeline-aerial.jpg, cue: and the one}
+    items:
+      - {text: HOA dues, cue: HOA dues}
+      - {text: Property taxes, cue: property taxes}
+      - {text: Insurance, cue: insurance}
+      - {text: Utilities, cue: utilities}
+      - {text: The MTA, cue: the MTA}
+  - type: photo
+    cue: MTA stands for
+    title: "MTA: Mountaintop Assessment"
+    photos: [/Snowshoe/EDITED/snowshoe-winter-village-uphill-ski-trails.jpg]
+  - type: list
+    side: left
+    cue: It helps pay
+    tag: THE MTA
+    color: orange
+    title: "What it\nhelps pay for"
+    photos:
+      - {file: /Seneca/EDITED/seneca-winter-village-aerial.jpg, x: .7, y: 1}
+      - {file: /Mountain-Crest/EDITED/mountain-crest-winter-shuttle-stop-with-skiers.jpg, x: .3, cue: the shuttle}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-village-approach-directional-sign.jpg, x: 0, cue: fire and public}
+    items:
+      - {text: Road maintenance, cue: road maintenance}
+      - {text: The shuttle, cue: the shuttle}
+      - {text: Fire and public safety, cue: fire and public}
+  - type: photo
+    cue: It's not a property
+    title: "Every year, not one time"
+    photos: [rimfire-winter-courtyard-entrance.jpg]
+  - type: photo
+    cue: So before you
+    color: blue
+    title: "Is the MTA in the HOA dues?"
+    photos: [rimfire-christmas-lobby-fireplace.jpg]
+  - type: cards
+    cue: In some buildings
+    title: It depends on the building
+    photos:
+      - {file: Warm kitchen island with coffee and charcuterie.jpg, text: Included in the dues, tag: SOME BUILDINGS, color: blue}
+      - {file: /Seneca/EDITED/seneca-living-room-courtyard-balcony.jpg, text: A separate bill, tag: OTHER BUILDINGS, color: orange, show: In others}
+  - type: bars
+    cue: That's why the condo
+    title: "Lower dues, higher cost?"
+    note: "Example only, not real amounts"
+    bars:
+      - {tag: CONDO A, color: blue, from: 0, to: .74, text: "Higher dues, MTA included", cue: That's why}
+      - {tag: CONDO B, color: blue, from: 0, to: .6, text: Lower dues, cue: lower dues, add: {to: .86, text: "+ MTA", color: orange, cue: the other may}}
+  - type: list
+    cue: Ask what the HOA
+    tag: ALSO ASK
+    color: blue
+    title: "The other\nfour costs"
+    photos:
+      - rimfire-lobby-lounge-window-view.jpg
+      - {file: /Seneca/EDITED/seneca-laundry-washers-and-dryers.jpg, cue: water}
+      - {file: 26.jpg, cue: For insurance}
+      - {file: 12.jpg, cue: And look up}
+    items:
+      - {text: What the dues cover, cue: HOA dues cover}
+      - {text: Your utility bills, cue: your utility}
+      - {text: Insurance, cue: insurance}
+      - {text: Property taxes, cue: property taxes}
+  - type: photo
+    cue: Put all five
+    title: "The real cost, not just the price"
+    photos:
+      - Elegant Four-Setting Table with Candle Centerpiece-2.jpg
+      - {file: /Snowshoe/EDITED/snowshoe-winter-village-chapel-sunlit-mountain-panorama.jpg, cue: Now you're looking}
+  - type: photo
+    cue: I help buyers
+    title: "Let's run your numbers"
+    photos: [/Soaring-Eagle/EDITED/soaring-eagle-writing-desk-window-seating.jpg]
+  - type: photo
+    cue: To see what's for sale
+    title: "See what's for sale: Link below"
+    photos: [rimfire-winter-sunset-hot-tubs.jpg]
+  - type: end
+    cue: "I'm Chris"
+    title: Have a Snowshoe question?
