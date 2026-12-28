@@ -41,7 +41,7 @@ scenes:
     title: Where should you buy?
     series: Ask a Snowshoe Broker
     photos:
-      - {file: /Snowshoe/EDITED/snowshoe-village-winter-walkway-to-slopes.jpg, x: .45, tag: THE VILLAGE, color: orange}
+      - {file: /Snowshoe/EDITED/snowshoe-village-winter-aerial.jpg, x: .4, y: .2, tight: 1.3, tag: THE VILLAGE, color: orange}
       - {file: silver-creek-31.jpg, x: .75, tag: SILVER CREEK, color: blue}
   - type: photo
     cue: it comes down

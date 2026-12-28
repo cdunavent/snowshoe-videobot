@@ -125,9 +125,18 @@ def ik_list(folder):
         skip += 1000
 
 
+# Photos Chris never wants in a video again
+RETIRED = {
+    'snowshoe-village-winter-walkway-to-slopes.jpg',   # bare pavement, patchy snow (2026-12-28)
+}
+
+
 def fetch_photos(folder, names, dest):
     """Download photos. A plain name comes from the building's folder; a name starting
     with / is a full ImageKit path, e.g. /Snowshoe/EDITED/snowshoe-village-winter-walkway-to-slopes.jpg"""
+    bad = [n for n in names if n.rsplit('/', 1)[-1] in RETIRED]
+    if bad:
+        sys.exit(f'Retired photo (Chris does not want it used): {bad}. Pick another, see RETIRED in videobot.py')
     dest.mkdir(parents=True, exist_ok=True)
     groups = {}
     for n in names:

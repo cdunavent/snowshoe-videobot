@@ -64,9 +64,9 @@ def item_img(text, color, width):
 
 class Photo:
     """A still with a slow zoom. x/y (0-1) pick what stays in frame when cropped."""
-    def __init__(self, path, w, h, x=.5, y=.5, note=None, zoom=0.07, flip=False):
+    def __init__(self, path, w, h, x=.5, y=.5, note=None, zoom=0.07, flip=False, tight=1.0):
         im = Image.open(path).convert('RGB')
-        s = max(w / im.width, h / im.height) * 1.25
+        s = max(w / im.width, h / im.height) * 1.25 * tight      # tight > 1 crops in closer
         im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
         cw, ch = round(w * 1.25), round(h * 1.25)
         l, t = int((im.width - cw) * x), int((im.height - ch) * y)
@@ -117,7 +117,7 @@ class Scene:
     def load(self, w, h):
         for i, e in enumerate(self.photos):
             p = e[1]
-            e.append(Photo(e[2], w, h, p.get('x', .5), p.get('y', .5), p.get('note'), flip=bool(i % 2)))
+            e.append(Photo(e[2], w, h, p.get('x', .5), p.get('y', .5), p.get('note'), flip=bool(i % 2), tight=p.get('tight', 1.0)))
 
     def unload(self):
         for e in self.photos:
