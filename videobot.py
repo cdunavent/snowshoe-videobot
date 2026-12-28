@@ -128,6 +128,7 @@ def ik_list(folder):
 # Photos Chris never wants in a video again
 RETIRED = {
     'snowshoe-village-winter-walkway-to-slopes.jpg',   # bare pavement, patchy snow (2026-12-28)
+    'snowshoe-winter-village-holiday-lights-evening.jpg',   # shows the power plant, not the Village (2026-12-28)
 }
 
 

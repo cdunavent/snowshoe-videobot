@@ -98,7 +98,7 @@ scenes:
     color: blue
     title: "Center of\nthe Village"
     photos:
-      - {file: /Snowshoe/EDITED/snowshoe-winter-village-holiday-lights-evening.jpg, x: .2}
+      - {file: highland-house-main-entrance-exterior.jpg, x: .6}
       - {file: highland-house-slopeside-entrance.jpg, cue: ski-in}
       - {file: highland-house-outdoor-hot-tub.jpg, cue: outdoor hot tub}
     items:
