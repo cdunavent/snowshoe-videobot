@@ -150,7 +150,7 @@ scenes:
       - {text: Fire marshal is okay with it, cue: fire marshal}
   - type: photo
     cue: Most buyers do
-    title: "Where buyers slip up: income"
+    title: "Where buyers slip up: Income"
     photos:
       - highland-house-lobby-fireplace.jpg
   - type: bill
@@ -186,7 +186,7 @@ scenes:
       - {file: /Mountain-Lodge/EDITED/mountain-lodge-winter-twilight-aerial.jpg, cue: these buildings}
   - type: photo
     cue: To see what's for sale
-    title: "See what's for sale: link below"
+    title: "See what's for sale: Link below"
     photos: [/Expedition-Station/EDITED/8.jpg]
   - type: end
     cue: "I'm Chris"
