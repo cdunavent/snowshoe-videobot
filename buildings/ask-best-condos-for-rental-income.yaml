@@ -127,6 +127,7 @@ scenes:
   - type: cards
     cue: Now, the part
     title: Same bedrooms, different income
+    tags_cue: two bedrooms each
     photos:
       - {file: highland-house-living-dining.jpg, text: Sleeps 6, tag: 2 BEDROOMS, color: blue, show: One sleeps six}
       - {file: /Mountain-Lodge/EDITED/mountain-lodge-2br-condo-living-room.jpg, text: Sleeps 8, tag: 2 BEDROOMS, color: orange, show: The other}

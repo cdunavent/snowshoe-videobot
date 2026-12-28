@@ -303,6 +303,7 @@ class Cards(Scene):
     """Two photo cards, each with a line and the side it points to."""
     def __init__(self, s, t0, clock, path):
         super().__init__(s, t0, clock, path)
+        self.tags_at = clock.at(s['tags_cue']) if s.get('tags_cue') else None     # side tags can come in before the text
         for i, e in enumerate(self.photos):       # photos show right away; text and side wait for `show`
             e[0] = t0 + .15 + .25 * i
             e[1] = {**e[1], 'at': clock.at(e[1]['show']) if e[1].get('show') else e[0]}
@@ -330,6 +331,11 @@ class Cards(Scene):
             r = ease((t - e[1]['at'] + .1) / .3)
             if r > 0:
                 k.paste(Image.blend(k, c, r))
+            if self.tags_at and r < 1:
+                g = ease((t - self.tags_at + .1) / .3)
+                if g > 0:
+                    b = (0, 585, 860, 760)
+                    k.paste(Image.blend(Image.new('RGB', (860, 175), WHITE), c.crop(b), g), b[:2])
             k.paste(e[3].frame(min(1, max(0, (t - e[0]) / (self.t1 + TR - e[0])))), (0, 0))
             y = 205 + round(60 * (1 - q))
             box = (80 + i * 900, y)
