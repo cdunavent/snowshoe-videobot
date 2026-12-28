@@ -1276,6 +1276,14 @@ if __name__ == '__main__':
         # list ImageKit folders/files; slug = comma-separated folder paths ('/' = top level)
         for folder in (a.slug or '/').split(','):
             folder, _, pat = folder.partition('|')   # optional '|word' filter, e.g. /Snowshoe/EDITED|shavers
+            if folder == '*':                        # whole library: '*|kid' finds kid in any path or tag
+                lib = lib if 'lib' in globals() else ik_list(None)
+                hits = [f for f in lib if pat.lower() in (f['filePath'] + ' ' + ' '.join(f.get('tags') or [])
+                        + ' ' + ' '.join(t.get('name', '') for t in f.get('AITags') or [])).lower()]
+                print(f'== *|{pat}: {len(hits)} of {len(lib)}')
+                for f in hits[:40]:
+                    print('  ' + f['filePath'])
+                continue
             r = requests.get(f'{IK}/files', auth=ika(), timeout=60,
                              params={'path': folder, 'limit': 1000, 'type': 'all'})
             print(f'== {folder} ({r.status_code})')
