@@ -334,8 +334,8 @@ class Cards(Scene):
             if self.tags_at and r < 1:
                 g = ease((t - self.tags_at + .1) / .3)
                 if g > 0:
-                    b = (0, 585, 860, 760)
-                    k.paste(Image.blend(Image.new('RGB', (860, 175), WHITE), c.crop(b), g), b[:2])
+                    b = (0, 592, 860, 760)
+                    k.paste(Image.blend(Image.new('RGB', (860, 168), WHITE), c.crop(b), g), b[:2])
             k.paste(e[3].frame(min(1, max(0, (t - e[0]) / (self.t1 + TR - e[0])))), (0, 0))
             y = 205 + round(60 * (1 - q))
             box = (80 + i * 900, y)
