@@ -1,6 +1,6 @@
 """'Ask a Snowshoe Broker' videos: one buyer question, clean white layout, color-coded sides,
 simple graphics. Used when a buildings/<slug>.yaml has `format: ask`.
-Scenes (see buildings/ask-village-or-silver-creek.yaml): split, list, photo, bars, cards, end.
+Scenes (see buildings/ask-village-or-silver-creek.yaml): split, list, photo, bars, bill, cards, end.
 Every scene, photo and item can start on a `cue` phrase from the script, in spoken order."""
 import json, pathlib, re, subprocess
 from PIL import Image, ImageDraw, ImageFont
@@ -139,13 +139,16 @@ class Scene:
 
 
 class Split(Scene):
-    """Two sides, one question."""
+    """Two or three sides, one question."""
     def __init__(self, *a):
         super().__init__(*a)
         self.cap_y = 1030
+        self.shows = [a[2].at(p['show']) if p.get('show') else None for p in self.s['photos']]   # tag waits for `show`
 
     def load(self, *_):
-        super().load(954, 690)
+        n = len(self.photos)
+        self.pw = (W - 12 * (n - 1)) // n
+        super().load(self.pw, 690)
         self.base = Image.new('RGB', (W, H), WHITE)
         d = ImageDraw.Draw(self.base)
         d.text((60, 712), self.s['title'], font=fit(self.s['title'], 180, W - 120), fill=INK)
@@ -158,13 +161,13 @@ class Split(Scene):
     def draw(self, t):
         im = self.base.copy()
         p = (t - self.t0) / (self.t1 + TR - self.t0)
-        for i, x in enumerate((0, 966)):
-            e = self.photos[i]
+        for i, e in enumerate(self.photos):
+            x = i * (self.pw + 12)
             im.paste(e[3].frame(min(1, max(0, p))), (x, 0))
             g = tag_img(e[1]['tag'], COLORS[e[1]['color']], 64)
-            q = ease((t - self.t0 - .3 - .2 * i) / .35)
+            q = ease((t - (self.shows[i] or self.t0 + .3 + .2 * i)) / .35)
             if q > 0:
-                im.paste(g.crop((0, 0, max(1, round(g.width * q)), g.height)), (x + 60, 570))
+                im.paste(g.crop((0, 0, max(1, round(g.width * q)), g.height)), (x + (60 if len(self.photos) < 3 else 36), 570))
         return im
 
 
@@ -254,6 +257,45 @@ class Bars(Scene):
         return im
 
 
+class Bill(Scene):
+    """A guest's bill in blocks. Pass-through blocks fade to outlines at `drop`, leaving what counts."""
+    def __init__(self, s, t0, clock, path):
+        super().__init__(s, t0, clock, path)
+        self.parts = [(clock.at(p['cue']) if p.get('cue') else t0 + .3, p) for p in s['parts']]
+        self.drop, self.keep = clock.at(s['drop']), clock.at(s['keep'])
+        self.cap_y = 1000
+
+    def load(self, *_):
+        self.base = Image.new('RGB', (W, H), WHITE)
+        d = ImageDraw.Draw(self.base)
+        d.text((120, 70), self.s['title'], font=fit(self.s['title'], 150, W - 240), fill=INK)
+        d.text((120, 860), self.s.get('note', ''), font=bd(36), fill=MUTE)
+
+    def draw(self, t):
+        im = self.base.copy()
+        d = ImageDraw.Draw(im)
+        gone, x, mix = ease((t - self.drop) / .6), 120, lambda a, b, q: tuple(round(m + (n - m) * q) for m, n in zip(a, b))
+        for st, p in self.parts:
+            w, q = round(1680 * p['share']), ease((t - st + .1) / .5)
+            c, out = COLORS['orange'] if p.get('counts') else COLORS['blue'], 0 if p.get('counts') else gone
+            if q > 0:
+                box = [x, 330, x + max(1, round((w - 14) * q)), 600]
+                d.rectangle(box, fill=mix(c, WHITE, out), outline=mix(c, MUTE, out), width=4)
+                if q > .85:
+                    f = fit(p['text'], 84, w - 60)
+                    d.text((x + (w - 14) / 2, 465), p['text'], font=f, fill=mix(on(c), MUTE, out), anchor='mm')
+                    if out > 0:
+                        d.text((x + (w - 14) / 2, 545), 'In and right back out' if w > 500 else 'In and out', font=bd(32), fill=mix(WHITE, MUTE, out), anchor='mm')
+            x += w
+        q = ease((t - self.keep) / .4)
+        if q > 0:
+            w = round((1680 * self.parts[0][1]['share'] - 14) * q)
+            d.rectangle([120, 630, 120 + w, 642], fill=INK)
+            if q > .8:
+                d.text((120, 665), self.s['answer'], font=fit(self.s['answer'], 130, 1680), fill=INK)
+        return im
+
+
 class Cards(Scene):
     """Two photo cards, each with a line and the side it points to."""
     def __init__(self, s, t0, clock, path):
@@ -329,7 +371,7 @@ class End(Scene):
         return self.base.copy()
 
 
-KINDS = {'split': Split, 'list': ListScene, 'photo': PhotoScene, 'bars': Bars, 'cards': Cards, 'end': End}
+KINDS = {'split': Split, 'list': ListScene, 'photo': PhotoScene, 'bars': Bars, 'bill': Bill, 'cards': Cards, 'end': End}
 
 
 def phrases(words):
