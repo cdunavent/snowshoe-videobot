@@ -5,6 +5,37 @@ imagekit_folder: /Silver-Creek/EDITED
 voice: Chris 1
 music: inspiring-piano-cinematic
 history_item_id:
+youtube:
+  title: "Village or Silver Creek? Where to Buy a Condo at Snowshoe, WV"
+  community_url: https://www.snowshoemtnhomes.com/silver-creek/
+  link_lines:
+    - "See what's for sale at Snowshoe: https://www.snowshoemtnhomes.com/property-search/results/?searchid=3165172"
+    - "Silver Creek condos: https://www.snowshoemtnhomes.com/silver-creek/"
+    - "Village condos: Highland House https://www.snowshoemtnhomes.com/highland-house/ | Rimfire https://www.snowshoemtnhomes.com/rimfire/ | Seneca https://www.snowshoemtnhomes.com/seneca/ | Allegheny Springs https://www.snowshoemtnhomes.com/allegheny-springs/ | Expedition Station https://www.snowshoemtnhomes.com/expedition-station/"
+  description: |
+    Should you buy a condo in Snowshoe Village or at Silver Creek? They're two very different experiences. The Village puts restaurants, shops and lifts within a short walk. Silver Creek has its own slopes, night skiing and riding, snow tubing close by, the Bear's Den, and an indoor/outdoor pool. Here's how the two compare, including which one usually brings in more rental income and why.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty in Snowshoe, West Virginia. I'm also the broker for Mountaintop Condos, a vacation rental company here on the mountain.
+  faq:
+    - q: Which rents better, Snowshoe Village or Silver Creek?
+      a: Usually the Village, by a bit, because its rental season tends to be longer. Silver Creek often opens later and closes sooner. Results vary by unit.
+    - q: What is there for kids to do at Silver Creek?
+      a: The Bear's Den play area with games, snow tubing close to the lodge, a magic carpet for beginners, and an indoor/outdoor pool. Hours are seasonal.
+    - q: Can you walk to restaurants from the Village condos?
+      a: Yes. Restaurants, shops and lifts are close together in the Village.
+    - q: How do you get from Silver Creek to the Village?
+      a: The resort shuttle connects them, or you can drive.
+  tags: [Snowshoe Village condos, Silver Creek Snowshoe, Snowshoe WV condos for sale, buying a condo at Snowshoe, Snowshoe real estate, Silver Creek vs Snowshoe Village, Snowshoe rental income, West Virginia ski condo, Snowshoe Mountain Resort, Snowshoe Premier Realty, vacation rental investment]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SilverCreek]
+  playlist: Ask a Snowshoe Broker
+  playlist_about: Straight answers to common questions about buying, owning and renting out a condo at Snowshoe, WV.
+  ai_label: true   # the pool photo is virtually staged with people
+  category: 19
+  thumbnail:
+    text: Where should you buy?
+    photos:
+      - {file: /Snowshoe/EDITED/snowshoe-village-winter-aerial.jpg, x: .4, y: .2, tight: 1.3, tag: VILLAGE, color: orange}
+      - {file: silver-creek-31.jpg, x: .75, tag: SILVER CREEK, color: blue}
 sections:
   - chapter: "Village or Silver Creek?"
     text: >-

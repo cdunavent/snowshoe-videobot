@@ -373,6 +373,20 @@ def caption_img(text, _c={}):
     return _c[text]
 
 
+def thumbnail(cfg, work, out):
+    """1280x720: two photos side by side, a tag on each, one short question underneath."""
+    t = cfg['youtube']['thumbnail']
+    vb.fetch_photos(cfg['imagekit_folder'], [p['file'] for p in t['photos']], work / 'photos')
+    im = Image.new('RGB', (1280, 720), WHITE)
+    for i, p in enumerate(t['photos']):
+        ph = Photo(work / 'photos' / pathlib.Path(p['file']).name, 636, 490, p.get('x', .5), p.get('y', .5), tight=p.get('tight', 1.0))
+        im.paste(ph.frame(0), (i * 644, 0))
+        g = tag_img(p['tag'], COLORS[p['color']], 76)
+        im.paste(g, (i * 644 + 28, 490 - g.height - 24))
+    ImageDraw.Draw(im).text((640, 603), t['text'], font=fit(t['text'], 200, 1220), fill=INK, anchor='mm')
+    im.save(out, quality=92)
+
+
 def photo_names(cfg):
     return [p if isinstance(p, str) else p['file'] for s in cfg['scenes'] for p in s.get('photos', [])]
 

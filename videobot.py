@@ -694,7 +694,7 @@ def timeline(slug):
     words = get_alignment('\n\n'.join(paras), audio, work / 'alignment.json')
     adur = probe_dur(audio)
     shots = (cfg.get('hook') or {}).get('shots', [])
-    lead = sum(h.get('seconds', 1.0) for h in shots) + (0.5 if shots else LEAD)
+    lead = sum(h.get('seconds', 1.0) for h in shots) + (0.5 if shots or cfg.get('format') == 'ask' else LEAD)
     spans = [(a + lead, b + lead) for a, b in section_times(paras, words, adur)]
     return cfg, words, lead, spans
 
@@ -821,7 +821,9 @@ def yt_description(cfg, spans=None):
     y = cfg.get('youtube') or {}
     c = {**CONTACT, **(cfg.get('contact') or {})}
     parts = []
-    if y.get('community_url'):  # first line: the video ends with "check the link below"
+    if y.get('link_lines'):     # topic videos: several links instead of one building page
+        parts.append('\n'.join(y['link_lines']))
+    elif y.get('community_url'):  # first line: the video ends with "check the link below"
         parts.append(f"See what's for sale at {cfg['name']}: {y['community_url']}")
     parts.append(y.get('description', '').strip())
     ch = chapters(cfg, spans) if spans else []
@@ -838,6 +840,9 @@ def yt_description(cfg, spans=None):
 
 def make_thumbnail(cfg, work, out):
     y = cfg.get('youtube') or {}
+    if cfg.get('format') == 'ask':
+        import ask
+        return ask.thumbnail(cfg, work, out)
     want = y.get('thumbnail_photo') or cfg['endcard_photo']
     fetch_photos(cfg['imagekit_folder'], [want], work / 'photos')  # may not be in the video itself
     photo = work / 'photos' / pathlib.Path(want).name
@@ -863,15 +868,14 @@ def make_thumbnail(cfg, work, out):
     im.convert('RGB').save(out, quality=92)
 
 
-def yt_playlist(h):
+def yt_playlist(h, name=PLAYLIST, about='Building-by-building video tours of Snowshoe, WV condos and communities.'):
     r = requests.get(f'{YT}/playlists', headers=h, timeout=60,
                      params={'part': 'snippet', 'mine': 'true', 'maxResults': 50}).json()
     for p in r.get('items', []):
-        if p['snippet']['title'] == PLAYLIST:
+        if p['snippet']['title'] == name:
             return p['id']
     r = requests.post(f'{YT}/playlists', headers=h, timeout=60, params={'part': 'snippet,status'},
-                      json={'snippet': {'title': PLAYLIST, 'description':
-                            'Building-by-building video tours of Snowshoe, WV condos and communities.'},
+                      json={'snippet': {'title': name, 'description': about},
                             'status': {'privacyStatus': 'public'}})
     r.raise_for_status()
     return r.json()['id']
@@ -929,7 +933,7 @@ def yt_upload(slug, force=False):
     try:
         h = yth()
         requests.post(f'{YT}/playlistItems', headers=h, timeout=60, params={'part': 'snippet'},
-                      json={'snippet': {'playlistId': yt_playlist(h),
+                      json={'snippet': {'playlistId': yt_playlist(h, *([y['playlist'], y.get('playlist_about', '')] if y.get('playlist') else [])),
                                         'resourceId': {'kind': 'youtube#video', 'videoId': vid}}}
                       ).raise_for_status()
         print('playlist: added', flush=True)
@@ -987,7 +991,8 @@ def yt_set_thumbnail(slug):
                           headers={**yth(), 'Content-Type': 'image/jpeg'}, data=f)
     print('thumbnail:', 'SET' if t.ok else f'NOT SET ({t.status_code}: {t.text[:200]})', flush=True)
     h = yth()
-    pl = yt_playlist(h)
+    y = cfg.get('youtube') or {}
+    pl = yt_playlist(h, *([y['playlist'], y.get('playlist_about', '')] if y.get('playlist') else []))
     have = requests.get(f'{YT}/playlistItems', headers=h, timeout=60,
                         params={'part': 'snippet', 'playlistId': pl, 'videoId': vid}).json().get('items')
     if not have:
