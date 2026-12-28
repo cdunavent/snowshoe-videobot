@@ -263,6 +263,7 @@ class Bill(Scene):
         super().__init__(s, t0, clock, path)
         self.parts = [(clock.at(p['cue']) if p.get('cue') else t0 + .3, p) for p in s['parts']]
         self.drop, self.keep = clock.at(s['drop']), clock.at(s['keep'])
+        self.then = clock.at(s['then']['cue']) if s.get('then') else None
         self.cap_y = 1000
 
     def load(self, *_):
@@ -293,6 +294,8 @@ class Bill(Scene):
             d.rectangle([120, 630, 120 + w, 642], fill=INK)
             if q > .8:
                 d.text((120, 665), self.s['answer'], font=fit(self.s['answer'], 130, 1680), fill=INK)
+        if self.then and t > self.then:
+            d.text((1800, 735), self.s['then']['text'], font=bd(52), fill=mix(WHITE, MUTE, ease((t - self.then) / .4)), anchor='rm')
         return im
 
 

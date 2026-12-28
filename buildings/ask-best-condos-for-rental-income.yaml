@@ -1,0 +1,181 @@
+# "Ask a Snowshoe Broker" series: one buyer question per video (format: ask -> ask.py)
+name: Best Condos for Rental Income
+format: ask
+imagekit_folder: /Highland-House/EDITED
+voice: Chris 1
+music: inspiring-piano-cinematic
+history_item_id:
+youtube:
+  title: "Best Snowshoe Condos for Rental Income? A Local Broker's 3 Picks"
+  community_url: https://www.snowshoemtnhomes.com/mountain-lodge/
+  link_lines:
+    - "See what's for sale at Snowshoe: https://www.snowshoemtnhomes.com/property-search/results/?searchid=3165172"
+    - "Mountain Lodge condos: https://www.snowshoemtnhomes.com/mountain-lodge/"
+    - "Highland House condos: https://www.snowshoemtnhomes.com/highland-house/"
+    - "Expedition Station condos: https://www.snowshoemtnhomes.com/expedition-station/"
+  description: |
+    Which Snowshoe condos are best for rental income? I'd start with Mountain Lodge, Highland House and Expedition Station. But the building is only half of it. How many people a condo sleeps can matter as much as how many bedrooms it has, and the number to compare is gross rental income, with cleaning and fees left out.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty in Snowshoe, West Virginia. I'm also the broker for Mountaintop Condos, a vacation rental company here on the mountain.
+
+    Rental results vary by unit, season and management, and past income doesn't guarantee future income. Gross rental income is before your costs, such as management, HOA dues, taxes and insurance.
+  faq:
+    - q: Which Snowshoe condo buildings are best for rental income?
+      a: Mountain Lodge, Highland House and Expedition Station are where I'd start. Results vary by unit.
+    - q: Why can one two-bedroom condo earn more than another?
+      a: Often it's how many people it sleeps. A two-bedroom that sleeps eight fits more groups than one that sleeps six. Confirm the limit with the building.
+    - q: What is gross rental income?
+      a: What guests paid for the nights themselves, before your costs. Cleaning and fees come in and go back out, so leave them out when you compare condos.
+  tags: [Snowshoe rental income, Snowshoe WV condos for sale, Snowshoe investment property, gross rental income, vacation rental investment, Mountain Lodge Snowshoe, Highland House Snowshoe, Expedition Station Snowshoe, West Virginia ski condo, Snowshoe real estate, Snowshoe Premier Realty, buying a condo at Snowshoe]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, VacationRental]
+  playlist: Ask a Snowshoe Broker
+  playlist_about: Straight answers to common questions about buying, owning and renting out a condo at Snowshoe, WV.
+  ai_label: true   # some photos are staged with people
+  category: 19
+  thumbnail:
+    text: Which one rents best?
+    photos:
+      - {file: /Mountain-Lodge/EDITED/mountain-lodge-winter-main-entrance.jpg, tag: MOUNTAIN LODGE, color: orange}
+      - {file: highland-house-winter-village-exterior.jpg, tag: HIGHLAND HOUSE, color: blue}
+sections:
+  - chapter: "Best condos for rental income"
+    text: >-
+      Which Snowshoe condos are best for rental income? I'd start with three buildings: Mountain
+      Lodge, Highland House and Expedition Station. But the building is only half of it.
+  - chapter: "The three buildings"
+    text: >-
+      Mountain Lodge sits next to the Village, and its back door leads straight to the slopes.
+      Highland House is in the center of the Village, ski-in, ski-out, with an outdoor hot tub.
+      Expedition Station is on the beginner slope, next to the ski school, with a rental shop on site.
+      Guests can walk to the snow, and walk to dinner.
+  - chapter: "How many does it sleep?"
+    text: >-
+      Now, the part buyers miss. Take two condos with two bedrooms each. One sleeps six. The other
+      sleeps eight. The one that sleeps eight can bring in more, because more groups fit. So ask how
+      many it sleeps, not just how many bedrooms it has. And make sure the building allows that number.
+  - chapter: "The number that counts"
+    text: >-
+      Most buyers do their homework on costs. Where they slip up is income. A guest's total bill
+      includes cleaning and fees, but that money comes in and goes right back out. It's a wash. The
+      number to compare is gross rental income: what guests paid for the nights themselves. Then take
+      your costs out of that.
+  - chapter: "What to ask for"
+    text: >-
+      So when you find a condo you like, ask for its gross rental income, with cleaning and fees left
+      out. Then you're comparing apples to apples.
+  - chapter: "Buying & renting at Snowshoe"
+    text: >-
+      I'm also the broker for Mountaintop Condos, a local vacation rental company, so I see how these
+      buildings perform. To see what's for sale, check the link below. I'm Chris, broker with Snowshoe
+      Premier Realty. Call me at 301-501-7231.
+scenes:
+  - type: split
+    title: Which condos rent best?
+    series: Ask a Snowshoe Broker
+    photos:
+      - {file: /Mountain-Lodge/EDITED/mountain-lodge-winter-main-entrance.jpg, tag: MOUNTAIN LODGE, color: orange, show: Mountain Lodge}
+      - {file: highland-house-winter-village-exterior.jpg, tag: HIGHLAND HOUSE, color: blue, show: Highland House}
+      - {file: /Expedition-Station/EDITED/expedition-station-winter-building-aerial.jpg, tag: EXPEDITION STATION, color: green, show: Expedition Station}
+  - type: photo
+    cue: But the building
+    title: The building is only half of it
+    photos: [/Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg]
+  - type: list
+    cue: Mountain Lodge sits
+    tag: MOUNTAIN LODGE
+    color: orange
+    title: "Back door to\nthe slopes"
+    photos:
+      - /Mountain-Lodge/EDITED/mountain-lodge-snowy-exterior-wayfinding-sign.jpg
+      - {file: /Mountain-Lodge/EDITED/mountain-lodge-ballhooter-lift-winter-view.jpg, cue: its back door}
+    items:
+      - {text: Next to the Village, cue: next to the Village}
+      - {text: Straight to the slopes, cue: straight to the slopes}
+  - type: list
+    side: left
+    cue: Highland House is
+    tag: HIGHLAND HOUSE
+    color: blue
+    title: "Center of\nthe Village"
+    photos:
+      - {file: /Snowshoe/EDITED/snowshoe-winter-village-holiday-lights-evening.jpg, x: .2}
+      - {file: highland-house-slopeside-entrance.jpg, cue: ski-in}
+      - {file: highland-house-outdoor-hot-tub.jpg, cue: outdoor hot tub}
+    items:
+      - {text: In the Village, cue: center of the Village}
+      - {text: "Ski-in, ski-out", cue: ski-in}
+      - {text: Outdoor hot tub, cue: outdoor hot tub}
+  - type: list
+    cue: Expedition Station is
+    tag: EXPEDITION STATION
+    color: green
+    title: "On the\nbeginner slope"
+    photos:
+      - /Expedition-Station/EDITED/expedition-station-winter-slopeside-end.jpg
+      - {file: /Snowshoe/EDITED/snowshoe-beginner-area-covered-conveyor-winter.jpg, cue: next to the ski school}
+      - {file: /Expedition-Station/EDITED/expedition-station-ski-rental-counter-v2.jpg, cue: rental shop}
+    items:
+      - {text: Beginner slope, cue: beginner slope}
+      - {text: Next to the ski school, cue: next to the ski school}
+      - {text: Rental shop on site, cue: rental shop}
+  - type: photo
+    cue: Guests can walk
+    title: "Walk to the snow. Walk to dinner."
+    photos:
+      - /Snowshoe/EDITED/snowshoe-village-skiers-outside-the-junction.jpg
+      - {file: /Mountain-Lodge/EDITED/mountain-lodge-al-dente-restaurant.jpg, cue: walk to dinner}
+  - type: cards
+    cue: Now, the part
+    title: Same bedrooms, different income
+    photos:
+      - {file: highland-house-living-dining.jpg, text: Sleeps 6, tag: 2 BEDROOMS, color: blue, show: One sleeps six}
+      - {file: /Mountain-Lodge/EDITED/mountain-lodge-2br-condo-living-room.jpg, text: Sleeps 8, tag: 2 BEDROOMS, color: orange, show: The other}
+  - type: photo
+    cue: So ask how
+    title: How many does it sleep?
+    photos:
+      - highland-house-bedroom-blue-blanket.jpg
+      - {file: highland-house-living-room-sofa.jpg, cue: And make sure}
+  - type: photo
+    cue: Most buyers do
+    title: "Where buyers slip up: income"
+    photos:
+      - highland-house-lobby-fireplace.jpg
+  - type: bill
+    cue: A guest's total
+    title: What the guest pays
+    note: "Example only, not to scale"
+    parts:
+      - {text: Nightly rent, share: .56, counts: true}
+      - {text: Cleaning, share: .22, cue: cleaning and}
+      - {text: Fees, share: .22, cue: fees}
+    drop: goes right back
+    keep: gross rental income
+    answer: "Gross rental income"
+    then: {text: Then subtract your costs, cue: Then take}
+  - type: list
+    side: left
+    cue: So when you find
+    tag: ASK FOR THIS
+    color: orange
+    title: "Apples to\napples"
+    photos:
+      - highland-house-kitchen-living-view.jpg
+      - {file: highland-house-fireplace-balcony.jpg, cue: with cleaning}
+    items:
+      - {text: Gross rental income, cue: gross rental income}
+      - {text: Cleaning left out, cue: with cleaning}
+      - {text: Fees left out, cue: fees left}
+  - type: photo
+    cue: "I'm also the broker"
+    title: I know the rental side too
+    photos:
+      - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, y: 0}
+      - {file: /Mountain-Lodge/EDITED/mountain-lodge-winter-twilight-aerial.jpg, cue: these buildings}
+  - type: photo
+    cue: To see what's for sale
+    title: "See what's for sale: link below"
+    photos: [/Expedition-Station/EDITED/8.jpg]
+  - type: end
+    cue: "I'm Chris"
+    title: Have a Snowshoe question?
