@@ -1208,7 +1208,7 @@ def contact_sheet(folder):
         sheet.paste(im, (x, y))
         name = re.sub(r'^[a-z]+-[a-z]+-', '', f['name'].rsplit('.', 1)[0])[:30]
         d.text((x + 4, y + th + 4), f'{i + 1}. {name}', font=font(15, 'SemiBold'), fill=(255, 255, 255))
-    out = ROOT / 'out' / 'contact-sheet.jpg'
+    out = ROOT / 'out' / f"contact-{folder.strip('/').split('/')[0].lower()}.jpg"
     out.parent.mkdir(exist_ok=True)
     sheet.save(out, quality=80)
     print('CONTACT', ik_upload(out, '/Videos/drafts').split('?')[0])
