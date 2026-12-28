@@ -61,3 +61,15 @@ This is set once in `CONTACT` in `videobot.py`.
 - The auto-builder runs as a systemd timer (`install-autobuild.sh`).
 - YouTube is connected with the desktop OAuth client (`yt-auth2`), so caption uploads work.
 - Channel phone-verified (custom thumbnails). Advanced features (clickable links) requested 2026-12-09.
+
+## "Ask a Snowshoe Broker" videos (one buyer question each)
+Separate series with its own look (`format: ask`, drawn by `ask.py`). Template: `buildings/ask-village-or-silver-creek.yaml` (first one, live 2026-12-28: https://youtu.be/yeLQeS5Agis). Copy it to `buildings/ask-<slug>.yaml`.
+- **Look:** white background, big condensed headlines, calm phrase captions. Each side of a comparison keeps one color (orange, blue, green). No word-by-word captions, no whooshes.
+- **Script:** 230-290 words, 5-6 sections with a `chapter` each. Answer the question in the first 15 seconds. It must include Chris's own take, in his words: ask him for it before drafting. Same fact rules as building videos (confirmed facts, positives, no prices, skiers AND riders). An honest comparison is fine when Chris gave it.
+- **Fair housing:** describe what there is to do, never who should live there. "So much for kids to do", not "best for families".
+- **Scenes:** `split` (two photos + question), `photo` (headline bar), `list` (check items beside photos), `bars` (shared scale), `cards` (two choices), `end` (contact card, starts at "I'm Chris"). Every `cue` must be a phrase from the script, in spoken order, or the build stops.
+  - Nothing may sit empty while Chris talks: put photos up right away and reveal text with `show`/`cue`.
+  - Photo options: `x`/`y` (0-1, what stays in frame), `tight` (crop closer), `note` (on-photo label; use "Virtually staged" when the photo is, since cropping can cut its own label).
+- **Finding photos:** `args: [list, "*|word"]` searches the whole ImageKit library by path; `contact` makes a photo sheet of one folder.
+- **Build:** `args: [build, ask-<slug>, --upload]`. The report links the draft and a SHEET (one frame every 3 s): check every frame for empty screens, near-duplicate photos, bare snow and cut-off text before sending Chris the draft. New wording needs `retake`; photo or layout changes only need `build`.
+- **YouTube block:** `link_lines` (listing search and community pages), `playlist: Ask a Snowshoe Broker`, `thumbnail` (two photos + question), and `ai_label: true` if any photo has realistic AI or virtually staged people. Show Chris the title, description and thumbnail and get his yes before `upload`. No MLS copy is made for this series.
