@@ -1,0 +1,167 @@
+# "Ask a Snowshoe Broker" series: one buyer question per video (format: ask -> ask.py)
+name: What to Check Before Buying
+format: ask
+imagekit_folder: /Allegheny-Springs/EDITED
+voice: Chris 1
+music: inspiring-piano-cinematic
+history_item_id:
+youtube:
+  title: "Buying a Snowshoe Condo? Check These 5 Things First"
+  community_url: https://www.snowshoemtnhomes.com/communities/
+  link_lines:
+    - "See what's for sale at Snowshoe: https://www.snowshoemtnhomes.com/property-search/results/?searchid=3165172"
+    - "Compare Snowshoe condo buildings: https://www.snowshoemtnhomes.com/communities/"
+    - "Snowshoe Mountaintop Assessment guide: https://www.snowshoemtnhomes.com/blog/mountain-top-assessment/"
+  description: |
+    Before you buy a condo at Snowshoe, check five things: rental bookings, rental income, the resale certificate, the property disclosure, and the locks. I've seen a buyer walk away after finding out the seller owed a lot in back HOA fees and had a lien on the property. Here's what to look for, and why.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty in Snowshoe, West Virginia.
+
+    This is general information, not legal or tax advice. For questions about your contract, a resale certificate or a lien, talk to an attorney.
+  faq:
+    - q: What should I check before buying a condo at Snowshoe?
+      a: Rental bookings, the last two years of gross rental income, the resale certificate, the property disclosure, and which locks need a physical key.
+    - q: What is a resale certificate?
+      a: A document prepared by the HOA for a condo sale. In West Virginia it covers things like the monthly assessment, unpaid assessments, reserves, the current budget and known code violations.
+    - q: What happens to rental reservations when a condo sells?
+      a: That's something the buyer and seller need to decide, in writing. Agree on who honors the stays and who gets the money.
+    - q: How much rental history should I ask for?
+      a: Ask for the last two years of gross rental income, with cleaning and fees left out.
+  tags: [buying a condo at Snowshoe, Snowshoe WV condos for sale, condo resale certificate West Virginia, condo buyer checklist, HOA lien, Snowshoe real estate, Snowshoe rental income, West Virginia ski condo, Snowshoe Premier Realty, ski condo buying tips]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiCondo]
+  playlist: Ask a Snowshoe Broker
+  playlist_about: Straight answers to common questions about buying, owning and renting out a condo at Snowshoe, WV.
+  ai_label: true   # some photos are staged with people
+  category: 19
+  thumbnail:
+    text: Check these 5 first
+    photos:
+      - {file: allegheny-springs-front-entrance-after-snowfall.jpg, tag: "LOVE IT?", color: orange}
+      - {file: /Seneca/EDITED/seneca-guest-entry-209-211.jpg, x: .75, tag: CHECK IT, color: blue}
+sections:
+  - chapter: "What to check before you buy"
+    text: >-
+      Before you buy a condo at Snowshoe, check five things: rental bookings, rental income, the resale
+      certificate, the property disclosure, and the locks. Yes, the locks.
+  - chapter: "1. Rental bookings"
+    text: >-
+      One: rental bookings. Is it a rental right now? If so, ask if there are reservations on the
+      books. Someone may have already booked your first ski weekend. Decide with the seller, in writing,
+      who honors those stays and who gets the money.
+  - chapter: "2. Rental income"
+    text: >-
+      Two: rental income. If it's a rental, ask for the last two years of gross rental income. One great
+      season doesn't tell you much. Two years gives you a better picture.
+  - chapter: "3. The resale certificate"
+    text: >-
+      Three: the resale certificate. This one tells you about the health of the HOA, and about the unit
+      itself. Look at the reserves, the budget, and any big projects coming up. Then look for unpaid
+      dues on the unit, and any violations the board knows about. I've seen a buyer walk away after
+      finding out the seller owed a lot in back HOA fees, and had a lien on the property.
+  - chapter: "4. The property disclosure"
+    text: >-
+      Four: the property disclosure. Read all of it. If something isn't clear, ask before you move
+      forward.
+  - chapter: "5. The locks"
+    text: >-
+      Five: the locks. Find out what needs a physical key. The front door, the owner's closet, the deck
+      closet. It's a small thing, until you own the place and can't open the closet.
+  - chapter: "Buying at Snowshoe"
+    text: >-
+      Want help going through this list on a condo you like? Call me. To see what's for sale, check the
+      link below. I'm Chris, broker with Snowshoe Premier Realty, 301-501-7231.
+scenes:
+  - type: split
+    title: What should you check?
+    series: Ask a Snowshoe Broker
+    photos:
+      - {file: allegheny-springs-front-entrance-after-snowfall.jpg, tag: "LOVE IT?", color: orange}
+      - {file: /Soaring-Eagle/EDITED/soaring-eagle-library-table-and-bookshelves.jpg, tag: CHECK IT FIRST, color: blue}
+  - type: list
+    cue: check five things
+    tag: BEFORE YOU BUY
+    color: blue
+    title: "Check these\nfive things"
+    photos:
+      - allegheny-springs-slopeside-exterior-with-skiers.jpg
+      - {file: allegheny-springs-timber-lounge-leather-sofas.jpg, cue: the resale}
+      - {file: allegheny-springs-clock-tower-snowy-plaza.jpg, cue: and the locks}
+    items:
+      - {text: Rental bookings, cue: rental bookings}
+      - {text: Rental income, cue: rental income}
+      - {text: Resale certificate, cue: resale certificate}
+      - {text: Property disclosure, cue: property disclosure}
+      - {text: The locks, cue: the locks}
+  - type: list
+    side: left
+    cue: "One: rental bookings"
+    tag: 1. RENTAL BOOKINGS
+    color: orange
+    title: "Is it already\nbooked?"
+    photos:
+      - 22.jpg
+      - {file: /Soaring-Eagle/EDITED/soaring-eagle-express-lift-and-winter-valley.jpg, x: .8, cue: Someone may}
+      - {file: 5.jpg, cue: Decide with}
+    items:
+      - {text: "Any reservations?", cue: reservations on}
+      - {text: "Who honors them?", cue: who honors}
+      - {text: "Who gets the money?", cue: who gets}
+  - type: photo
+    cue: "Two: rental income"
+    color: blue
+    title: "2. Ask for two years of income"
+    photos:
+      - /Soaring-Eagle/EDITED/soaring-eagle-living-room-fireplace.jpg
+      - {file: /Soaring-Eagle/EDITED/soaring-eagle-winter-lodge-aerial.jpg, cue: One great}
+  - type: list
+    cue: "Three: the resale"
+    tag: 3. RESALE CERTIFICATE
+    color: green
+    title: "How healthy\nis the HOA?"
+    photos:
+      - /Seneca/EDITED/seneca-hearthroom-lounge-seating.jpg
+      - {file: /Soaring-Eagle/EDITED/soaring-eagle-hearth-room-fireplace-and-windows.jpg, cue: Look at the}
+      - {file: "Sunlit lodge lounge, readers and glowing tree.png", cue: Then look}
+    items:
+      - {text: Reserves, cue: reserves}
+      - {text: Budget, cue: budget}
+      - {text: Big projects ahead, cue: big projects}
+      - {text: Unpaid dues, cue: unpaid}
+      - {text: Known violations, cue: violations}
+  - type: photo
+    cue: I've seen a buyer
+    color: green
+    title: "Why one buyer walked away"
+    photos:
+      - /Soaring-Eagle/EDITED/soaring-eagle-winter-forest-and-mountain-home-view.jpg
+      - {file: /Soaring-Eagle/EDITED/soaring-eagle-winter-balcony-sunset.jpg, cue: and had a lien}
+  - type: photo
+    cue: "Four: the property"
+    color: orange
+    title: "4. Read the whole disclosure"
+    photos: [/Soaring-Eagle/EDITED/soaring-eagle-lobby-writing-desk.jpg]
+  - type: list
+    side: left
+    cue: "Five: the locks"
+    tag: 5. THE LOCKS
+    color: blue
+    title: "What needs\na real key?"
+    photos:
+      - {file: /Seneca/EDITED/seneca-guest-entry-209-211.jpg, x: .85, tight: 1.15}
+      - {file: /Highland-House/EDITED/highland-house-bedroom-closet.jpg, x: .3, cue: the owner's closet}
+      - {file: /Seneca/EDITED/seneca-balcony-courtyard.jpg, x: .3, cue: the deck}
+    items:
+      - {text: Front door, cue: front door}
+      - {text: Owner's closet, cue: owner's closet}
+      - {text: Deck closet, cue: deck closet}
+  - type: photo
+    cue: Want help going
+    title: "Let's go through it together"
+    photos: [allegheny-springs-snowy-village-walkway.jpg]
+  - type: photo
+    cue: To see what's for sale
+    title: "See what's for sale: Link below"
+    photos: [allegheny-springs-winter-sunset-over-ballhooter.jpg]
+  - type: end
+    cue: "I'm Chris"
+    title: Have a Snowshoe question?
