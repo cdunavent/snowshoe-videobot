@@ -133,7 +133,7 @@ scenes:
     color: green
     title: "Why one buyer walked away"
     photos:
-      - /Soaring-Eagle/EDITED/soaring-eagle-winter-forest-and-mountain-home-view.jpg
+      - {file: /Soaring-Eagle/EDITED/soaring-eagle-winter-forest-and-mountain-home-view.jpg, x: 0, y: .4, tight: 1.4}   # crop out the building: no property should look like the one with the lien
       - {file: /Soaring-Eagle/EDITED/soaring-eagle-winter-balcony-sunset.jpg, cue: and had a lien}
   - type: photo
     cue: "Four: the property"
