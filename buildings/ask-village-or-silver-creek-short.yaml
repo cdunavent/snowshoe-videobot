@@ -1,0 +1,59 @@
+# Instagram Reel cut of ask-village-or-silver-creek (script approved by Chris 2026-12-29)
+name: Village or Silver Creek
+format: short
+imagekit_folder: /Silver-Creek/EDITED
+voice: Chris 1
+music: folk-guitar-optimistic
+history_item_id: null
+contact:
+  cta: Full video on YouTube
+youtube:
+  title: 'Snowshoe Village or Silver Creek? A Local Broker''s Take #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/silver-creek/
+  description: |
+    Should you buy in Snowshoe Village, or at Silver Creek? A quick way to decide. Results vary by unit.
+
+    Watch the full video: https://youtu.be/yeLQeS5Agis
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty in Snowshoe, West Virginia.
+  tags: [Snowshoe Village condos, Silver Creek Snowshoe, Snowshoe real estate, Snowshoe Premier Realty]
+  hashtags: [Shorts, Snowshoe, SnowshoeMountain, SilverCreek]
+  category: 19
+title_card:
+  line1: Village or Silver Creek?
+  line2: Ask a Snowshoe Broker
+  seconds: 4
+endcard_photo: silver-creek-32.jpg
+sections:
+- chapter: Hook
+  text: Should you buy in Snowshoe Village, or at Silver Creek?
+  photos:
+  - /Snowshoe/EDITED/snowshoe-village-winter-aerial.jpg
+  - file: silver-creek-31.jpg
+    cue: Silver Creek
+- chapter: Saturday night test
+  text: Picture your perfect Saturday night. Walking to dinner? That's the Village. Night laps, then the hot tub? That's Silver Creek. If rental income is your top priority, lean Village. It usually rents a bit better, because Silver Creek often opens later and closes sooner.
+  photos:
+  - /Allegheny-Springs/EDITED/allegheny-springs-clock-tower-snowy-plaza.jpg
+  - file: /Foxfire/EDITED/foxfire-grille-main-dining-room.jpg
+    cue: Walking to dinner
+    label: "The Village: walk to dinner"
+  - file: silver-creek-38.jpg
+    cue: Night laps
+    label: "Silver Creek: night laps"
+  - file: /Highland-House/EDITED/highland-house-living-dining.jpg
+    cue: If rental income
+    label: Which rents better?
+  - file: /Highland-House/EDITED/highland-house-winter-village-exterior.jpg
+    cue: lean Village
+    label: Usually the Village, by a bit
+  - file: silver-creek-dji-0627-2.jpg
+    cue: because Silver Creek
+    label: Silver Creek has a shorter season
+- chapter: Contact
+  branded: true
+  text: I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - /Allegheny-Springs/EDITED/allegheny-springs-winter-sunset-over-ballhooter.jpg
+  - file: silver-creek-living-room-fireplace.jpg
+    cue: Call me
