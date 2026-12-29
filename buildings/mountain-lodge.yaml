@@ -59,7 +59,7 @@ sections:
     photos:
       - {file: mountain-lodge-snowy-exterior-wayfinding-sign.jpg, label: Next to Snowshoe Village}
       - {file: mountain-lodge-ballhooter-lift-winter-view.jpg, cue: Ballhooter, label: Ski-in / ski-out}
-      - {file: /Snowshoe/EDITED/snowshoe-village-winter-walkway-to-slopes.jpg, cue: Village right outside}
+      - {file: /Snowshoe/EDITED/snowshoe-village-winter-aerial.jpg, cue: Village right outside}
       - {file: mountain-lodge-winter-main-entrance.jpg, cue: Park your car}
   - chapter: "Inside the condos"
     text: >-
