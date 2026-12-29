@@ -37,23 +37,23 @@ sections:
   - /Allegheny-Springs/EDITED/allegheny-springs-clock-tower-snowy-plaza.jpg
   - file: /Foxfire/EDITED/foxfire-grille-main-dining-room.jpg
     cue: Walking to dinner
-    label: "The Village: walk to dinner"
+    label: Walk to dinner
   - file: silver-creek-38.jpg
     cue: Night laps
-    label: "Silver Creek: night laps"
+    label: "Night skiing & riding"
   - file: /Highland-House/EDITED/highland-house-living-dining.jpg
     cue: If rental income
     label: Which rents better?
   - file: /Highland-House/EDITED/highland-house-winter-village-exterior.jpg
     cue: lean Village
-    label: Usually the Village, by a bit
+    label: Usually the Village
   - file: silver-creek-dji-0627-2.jpg
     cue: because Silver Creek
-    label: Silver Creek has a shorter season
+    label: Shorter season
 - chapter: Contact
   branded: true
   text: I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
   photos:
   - /Allegheny-Springs/EDITED/allegheny-springs-winter-sunset-over-ballhooter.jpg
-  - file: silver-creek-living-room-fireplace.jpg
+  - file: silver-creek-21.jpg
     cue: Call me
