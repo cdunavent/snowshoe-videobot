@@ -1035,6 +1035,22 @@ def yt_unlist(slug, vid):
     r = requests.put(f'{YT}/videos', headers=h, params={'part': 'status'}, json=body, timeout=60)
     r.raise_for_status()
     print('UNLISTED', vid, items[0]['snippet']['title'], '->', r.json()['status']['privacyStatus'], flush=True)
+    # Unlisted videos still show in public playlists, so take the old one out of ours
+    page = None
+    while True:
+        pl = requests.get(f'{YT}/playlists', headers=h, timeout=60,
+                          params={'part': 'snippet', 'mine': 'true', 'maxResults': 50, **({'pageToken': page} if page else {})})
+        pl.raise_for_status()
+        for x in pl.json().get('items', []):
+            q = requests.get(f'{YT}/playlistItems', headers=h, timeout=60,
+                             params={'part': 'id', 'playlistId': x['id'], 'videoId': vid, 'maxResults': 50})
+            for it in q.json().get('items', []) if q.ok else []:
+                d = requests.delete(f'{YT}/playlistItems', headers=h, params={'id': it['id']}, timeout=60)
+                print('playlist:', x['snippet']['title'], 'removed' if d.status_code == 204 else f'NOT REMOVED ({d.status_code})', flush=True)
+        page = pl.json().get('nextPageToken')
+        if not page:
+            break
+    print('playlist check done', flush=True)
 
 
 def yt_unlabel(slug):
