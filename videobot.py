@@ -645,6 +645,10 @@ def build(slug, upload, mls=False):
             print('MLS URL', ik_upload(out, '/Videos/mls').split('?')[0] + '?tr=orig', flush=True)
         else:
             print('DRAFT URL', ik_upload(out, '/Videos/drafts'), flush=True)
+            if SHORT:   # one frame every 2 s, to check labels and photos without ImageKit's video quota
+                sheet = ROOT / 'out' / f'{slug}-sheet.jpg'
+                run(['ffmpeg', '-y', '-v', 'error', '-i', out, '-vf', 'fps=1/2,scale=300:-1,tile=8x4:padding=6', '-frames:v', 1, '-q:v', 3, sheet])
+                print('SHEET', ik_upload(sheet, '/Videos/drafts'), flush=True)
 
 
 def patch(slug, old, new):
