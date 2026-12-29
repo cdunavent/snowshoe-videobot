@@ -9,7 +9,7 @@ youtube:
   # Community page on snowshoemtnhomes.com (links to the FlexMLS listings). Required before upload.
   community_url: https://www.snowshoemtnhomes.com/mountain-lodge/
   description: |
-    A quick tour of Mountain Lodge at Snowshoe Mountain Resort in West Virginia: ski-in/ski-out condos right next to Snowshoe Village and steps from the Ballhooter lift. New siding and decks in 2023 and a completely renovated lobby and common areas in 2024, plus a 24-hour front desk, gym, Glice skating rink, game room, Al Dente Italian restaurant downstairs, and a large, gated, private parking lot. Pet-friendly for owners.
+    A quick tour of Mountain Lodge at Snowshoe Mountain Resort in West Virginia: ski-in/ski-out condos right next to Snowshoe Village and steps from the Ballhooter lift. New siding and decks in 2023 and a completely renovated lobby and common areas in 2024, plus a 24-hour front desk, gym, game room, Al Dente Italian restaurant downstairs, and a large, gated, private parking lot. Pet-friendly for owners.
 
     I'm Chris Dunavent, broker at Snowshoe Premier Realty. I also own Mountaintop Condos, a vacation rental company here on the mountain, so I can tell you how these condos actually rent, not just how they look.
   faq:
@@ -24,7 +24,7 @@ youtube:
     - q: Does Mountain Lodge have parking?
       a: Yes, a large, gated, private parking lot, which is hard to find in other Snowshoe buildings.
     - q: What amenities does Mountain Lodge have?
-      a: A 24-hour front desk, gym, Glice synthetic skating rink, billiards, ping pong and a kids' play area (some carry a fee), plus Al Dente, a seasonal Italian restaurant downstairs. Split Rock Pools is next door.
+      a: A 24-hour front desk, gym, billiards, ping pong and a kids' play area (some carry a fee), plus Al Dente, a seasonal Italian restaurant downstairs. Split Rock Pools is next door.
   tags: [Mountain Lodge Snowshoe, Snowshoe WV condos, Snowshoe Mountain real estate, ski in ski out condo West Virginia, Snowshoe condos for sale, Snowshoe Village, Ballhooter, West Virginia ski condo, Snowshoe Premier Realty, vacation rental investment, Snowshoe Mountain, Snowshoe West Virginia, Snowshoe Mountain Resort, Snowshoe ski resort, Snowshoe village condos]
   hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiInSkiOut]
   category: 19   # Travel & Events
@@ -75,14 +75,13 @@ sections:
   - chapter: "Amenities"
     text: >-
       The renovated common areas include a twenty-four-hour front desk, a gym with some of the best
-      views on the mountain, a Glice synthetic skating rink, billiards, ping pong, and a kids' play
+      views on the mountain, billiards, ping pong, and a kids' play
       area. Some of those amenities carry a fee. Al Dente, a seasonal Italian restaurant, is
       downstairs, and Split Rock Pools is right next door to Mountain Lodge.
     photos:
       - mountain-lodge-atrium-wide-view.jpg
       - {file: mountain-lodge-front-desk-ski-family.jpg, cue: front desk, label: 24-hour front desk}
       - {file: mountain-lodge-fitness-room.jpg, cue: gym}
-      - {file: mountain-lodge-atrium-skating-rink.jpg, cue: skating rink, label: Glice skating rink}
       - {file: mountain-lodge-billiards-lounge.jpg, cue: billiards}
       - {file: mountain-lodge-ping-pong-room.jpg, cue: ping pong}
       - {file: mountain-lodge-indoor-playground.jpg, cue: play area}

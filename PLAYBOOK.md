@@ -12,7 +12,7 @@ Building videos: about 90 seconds of narration (about 1:50 with the opener and e
 - Draft video: `https://ik.imagekit.io/SPR/Videos/drafts/<slug>.mp4?tr=orig&v=<n>`. Always use `?tr=orig`, because the free ImageKit plan's video transformation limit is used up.
 
 ## Steps for a new building
-1. **Facts first.** Ask Chris for building facts and confirm every one. Positives only: never stress a negative (no "no central A/C"; turn parking and similar points into strengths).
+1. **Facts first.** Ask Chris for building facts and confirm every one. Positives only: never stress a negative (no "no central A/C"; turn parking and similar points into strengths). Mountain Lodge's Glice skating rink is closed (Chris, 2026-12-29): never mention or show it.
    - Use "next to" or "adjacent to" Snowshoe Village unless the building really is in it.
    - Don't say a building was "renovated" when only the common areas were; units are individually owned.
    - Never give prices. Never link snowshoemtn.com.

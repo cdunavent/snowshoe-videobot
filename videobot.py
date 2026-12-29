@@ -129,6 +129,7 @@ def ik_list(folder):
 RETIRED = {
     'snowshoe-village-winter-walkway-to-slopes.jpg',   # bare pavement, patchy snow (2026-12-28)
     'snowshoe-winter-village-holiday-lights-evening.jpg',   # shows the power plant, not the Village (2026-12-28)
+    'mountain-lodge-atrium-skating-rink.jpg',   # Mountain Lodge closed its Glice rink (2026-12-29)
 }
 
 
