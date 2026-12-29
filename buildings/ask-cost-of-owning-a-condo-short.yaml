@@ -1,4 +1,4 @@
-# Instagram Reel cut of ask-cost-of-owning-a-condo (script approved by Chris 2026-12-29)
+# Instagram Reel cut of ask-cost-of-owning-a-condo (script approved by Chris 2026-12-29). Real photos only: no staged people or rooms, so no AI label is needed
 name: Cost of Owning a Condo
 format: short
 imagekit_folder: /Rimfire/EDITED
@@ -28,38 +28,38 @@ sections:
 - chapter: Hook
   text: What does it really cost to own a condo at Snowshoe?
   photos:
-  - rimfire-winter-courtyard-entrance.jpg
+  - /Snowshoe/EDITED/snowshoe-winter-village-ridge-ski-trails-aerial.jpg
 - chapter: Five costs
   text: Plan on five things. HOA dues, property taxes, insurance, utilities, and the one that surprises almost everybody, the MTA. That's the Mountaintop Assessment, a yearly charge that goes to the resort. In some buildings, it's included in the HOA dues. In others, it's a separate bill. So ask before you make an offer.
   photos:
-  - /Seneca/EDITED/seneca-winter-village-aerial.jpg
-  - file: rimfire-lobby-lounge-window-view.jpg
+  - /Seneca/EDITED/seneca-lodge-winter-exterior.jpg
+  - file: /Allegheny-Springs/EDITED/allegheny-springs-clock-tower-snowy-plaza.jpg
     cue: HOA dues
     label: HOA dues
   - file: /Snowshoe/EDITED/snowshoe-winter-slopeside-condo-chairlift.jpg
     cue: property taxes
     label: Taxes & insurance
-  - file: /Seneca/EDITED/seneca-living-room-fireplace.jpg
+  - file: /Highland-House/EDITED/highland-house-winter-village-exterior.jpg
     cue: utilities
     label: Utilities
   - file: /Snowshoe/EDITED/snowshoe-winter-village-chapel-sunlit-mountain-panorama.jpg
     cue: surprises almost
-  - file: /Mountain-Crest/EDITED/mountain-crest-winter-shuttle-stop-with-skiers.jpg
+  - file: /Treetop/EDITED/treetop-snowy-shuttle-stop.jpg
     cue: Mountaintop Assessment
     label: Helps pay for shuttles
-  - file: /Highland-House/EDITED/highland-house-fireplace-kitchen.jpg
+  - file: /Seneca/EDITED/seneca-winter-village-aerial.jpg
     cue: In some buildings
     label: In some HOA dues
   - file: /Snowshoe/EDITED/snowshoe-winter-village-approach-directional-sign.jpg
     cue: In others
     label: Or a separate bill
-  - file: /Soaring-Eagle/EDITED/soaring-eagle-living-room-fireplace.jpg
+  - file: /Expedition-Station/EDITED/expedition-station-winter-slopeside-end.jpg
     cue: So ask before
     label: Ask before you offer
 - chapter: Contact
   branded: true
   text: I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
   photos:
-  - /Allegheny-Springs/EDITED/allegheny-springs-winter-sunset-over-ballhooter.jpg
-  - file: rimfire-winter-sunset-hot-tubs.jpg
+  - /Snowshoe/EDITED/snowshoe-snowy-chairlift-slopes-homes-aerial.jpg
+  - file: /Soaring-Eagle/EDITED/soaring-eagle-lodge-tower-and-winter-lift.jpg
     cue: Call me
