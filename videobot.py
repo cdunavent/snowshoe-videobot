@@ -1019,6 +1019,24 @@ def yt_delete(slug, vid):
     print('DELETED' if r.status_code == 204 else f'DELETE FAILED ({r.status_code}: {r.text[:200]})', vid, flush=True)
 
 
+def yt_unlist(slug, vid):
+    """Set an old, replaced YouTube video to unlisted (old links keep working). Refuses the building's current one."""
+    cur = json.loads((ROOT / 'out' / f'{slug}.youtube.json').read_text())['id']
+    if not vid or vid == cur:
+        sys.exit(f'Refusing: {vid!r} is the current video for {slug} (or empty)')
+    h = yth()
+    items = requests.get(f'{YT}/videos', headers=h, timeout=60,
+                         params={'part': 'status,snippet', 'id': vid}).json().get('items', [])
+    if not items:
+        sys.exit(f'Video not found: {vid}')
+    st = items[0]['status']
+    keep = ('embeddable', 'license', 'publicStatsViewable', 'selfDeclaredMadeForKids', 'containsSyntheticMedia')
+    body = {'id': vid, 'status': {**{k: st[k] for k in keep if k in st}, 'privacyStatus': 'unlisted'}}
+    r = requests.put(f'{YT}/videos', headers=h, params={'part': 'status'}, json=body, timeout=60)
+    r.raise_for_status()
+    print('UNLISTED', vid, items[0]['snippet']['title'], '->', r.json()['status']['privacyStatus'], flush=True)
+
+
 def yt_unlabel(slug):
     """Turn off the AI/altered-content label on an already-uploaded video."""
     vid = json.loads((ROOT / 'out' / f'{slug}.youtube.json').read_text())['id']
@@ -1257,7 +1275,7 @@ def check():
 if __name__ == '__main__':
     load_env()
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2', 'setthumb', 'retake', 'list', 'getmusic', 'contact', 'ytdelete', 'mls', 'webshot', 'fbcopy'])
+    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2', 'setthumb', 'retake', 'list', 'getmusic', 'contact', 'ytdelete', 'ytunlist', 'mls', 'webshot', 'fbcopy'])
     ap.add_argument('slug', nargs='?')
     ap.add_argument('--upload', action='store_true')
     ap.add_argument('--force', action='store_true', help='upload: upload again even if already posted')
@@ -1276,6 +1294,8 @@ if __name__ == '__main__':
         build(a.slug, True, mls=True)
     elif a.cmd == 'ytdelete':
         yt_delete(a.slug, a.old)
+    elif a.cmd == 'ytunlist':
+        yt_unlist(a.slug, a.old)
     elif a.cmd == 'webshot':
         # slug = url ; --old = ImageKit folder ; --new = file name
         webshot(a.slug, a.old or '/Snowshoe/EDITED', a.new or 'website.jpg')
