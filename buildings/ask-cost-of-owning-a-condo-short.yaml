@@ -44,9 +44,9 @@ sections:
     label: Utilities
   - file: /Snowshoe/EDITED/snowshoe-winter-village-chapel-sunlit-mountain-panorama.jpg
     cue: surprises almost
-  - file: /Treetop/EDITED/treetop-snowy-shuttle-stop.jpg
+  - file: /Snowshoe/EDITED/snowshoe-winter-village-ski-slope-overlook.jpg
     cue: Mountaintop Assessment
-    label: Helps pay for shuttles
+    label: Goes to the resort
   - file: /Seneca/EDITED/seneca-winter-village-aerial.jpg
     cue: In some buildings
     label: In some HOA dues
