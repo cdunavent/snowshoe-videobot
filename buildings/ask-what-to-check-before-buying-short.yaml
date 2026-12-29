@@ -32,10 +32,10 @@ sections:
 - chapter: Five checks
   text: One, rental bookings. Someone may have already booked your first ski weekend. Two, the last two years of gross rental income. Three, the resale certificate. It shows the health of the HOA. Four, the property disclosure. Read all of it. And five, the locks. Find out what needs a physical key.
   photos:
-  - file: allegheny-springs-clock-tower-snowy-plaza.jpg
-    label: 1. Rental bookings
+  - allegheny-springs-clock-tower-snowy-plaza.jpg
   - file: /Soaring-Eagle/EDITED/soaring-eagle-express-lift-and-winter-valley.jpg
     cue: Someone may
+    label: 1. Rental bookings
   - file: /Soaring-Eagle/EDITED/soaring-eagle-winter-lodge-aerial.jpg
     cue: Two, the last
     label: 2. Two years' income
