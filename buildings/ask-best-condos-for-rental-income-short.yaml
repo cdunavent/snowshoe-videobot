@@ -1,0 +1,62 @@
+# Instagram Reel cut of ask-best-condos-for-rental-income. Real photos only: no staged people or rooms
+name: Best Condos for Rental Income
+format: short
+imagekit_folder: /Highland-House/EDITED
+voice: Chris 1
+music: folk-guitar-optimistic
+history_item_id: null
+contact:
+  cta: Full video on YouTube
+youtube:
+  title: 'Best Snowshoe Condos for Rental Income? #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/mountain-lodge/
+  description: |
+    Three buildings I'd start with for rental income at Snowshoe, and the number to compare. Results vary by unit, and past income doesn't guarantee future income.
+
+    Watch the full video: https://youtu.be/fX96ACxfoGE
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty in Snowshoe, West Virginia.
+  tags: [Snowshoe rental income, Mountain Lodge Snowshoe, Highland House Snowshoe, Expedition Station Snowshoe, Snowshoe Premier Realty]
+  hashtags: [Shorts, Snowshoe, SnowshoeMountain, WestVirginia]
+  category: 19
+title_card:
+  line1: Rents Best?
+  line2: Ask a Snowshoe Broker
+  seconds: 4
+endcard_photo: /Soaring-Eagle/EDITED/soaring-eagle-winter-balcony-sunset.jpg
+sections:
+- chapter: Hook
+  text: Which Snowshoe condos are best for rental income?
+  photos:
+  - /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg
+- chapter: The answer
+  text: I'd start with three buildings. Mountain Lodge, Highland House, and Expedition Station. But the building is only half of it. Ask how many it sleeps, not just how many bedrooms it has. Make sure the HOA and the fire marshal are okay with that number. Then compare gross rental income, with cleaning and fees left out.
+  photos:
+  - /Snowshoe/EDITED/snowshoe-winter-village-approach-directional-sign.jpg
+  - file: /Mountain-Lodge/EDITED/mountain-lodge-winter-twilight-aerial.jpg
+    cue: Mountain Lodge
+    label: Mountain Lodge
+  - file: highland-house-winter-village-exterior.jpg
+    cue: Highland House
+    label: Highland House
+  - file: /Expedition-Station/EDITED/expedition-station-winter-building-aerial.jpg
+    cue: Expedition Station
+    label: Expedition Station
+  - file: /Snowshoe/EDITED/snowshoe-winter-village-uphill-ski-trails.jpg
+    cue: But the building
+  - file: /Snowshoe/EDITED/snowshoe-winter-slopeside-condo-chairlift.jpg
+    cue: Ask how many
+    label: "How many does it sleep?"
+  - file: /Soaring-Eagle/EDITED/soaring-eagle-winter-lodge-aerial.jpg
+    cue: Make sure the
+    label: Check max occupancy
+  - file: /Seneca/EDITED/seneca-winter-village-aerial.jpg
+    cue: Then compare
+    label: Gross rental income
+- chapter: Contact
+  branded: true
+  text: I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - /Snowshoe/EDITED/snowshoe-snowy-chairlift-slopes-homes-aerial.jpg
+  - file: /Soaring-Eagle/EDITED/soaring-eagle-lodge-tower-and-winter-lift.jpg
+    cue: Call me
