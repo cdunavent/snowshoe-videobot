@@ -468,7 +468,7 @@ def render_clip(img, dur, move, out, fx=None):
         return
     cover(Image.open(img), W * 2, H * 2).save(src, quality=93)
     n = frames - 1
-    z = {'in': f'1+0.10*on/{n}', 'out': f'1.10-0.10*on/{n}', 'pan_r': '1.10', 'pan_l': '1.10'}[move]
+    z = {'hold': '1', 'in': f'1+0.10*on/{n}', 'out': f'1.10-0.10*on/{n}', 'pan_r': '1.10', 'pan_l': '1.10'}[move]
     x = {'pan_r': f'(iw-iw/zoom)*on/{n}', 'pan_l': f'(iw-iw/zoom)*(1-on/{n})'}.get(move, 'iw/2-(iw/zoom/2)')
     y = 'ih/2-(ih/zoom/2)'
     run(['ffmpeg', '-y', '-v', 'error', '-i', src, '-vf',
@@ -560,6 +560,7 @@ def build(slug, upload, mls=False):
             cl, ct, cs = crops[p]
             full = Image.open(img).convert('RGB')
             img = work / f'crop{i:02d}.jpg'
+            move = 'hold'                # already tight: no zoom, so nothing gets cut off
             full.crop((round(cl * full.width), round(ct * full.height), round((cl + cs) * full.width),
                        round((ct + cs) * full.height))).save(img, quality=95)
         render_clip(img, d + TD, move, c, focus.get(p))

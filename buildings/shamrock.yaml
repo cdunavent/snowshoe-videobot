@@ -33,7 +33,7 @@ title_card:
   line1: Shamrock
   line2: Townhome-Style Condos · Snowshoe, WV
   seconds: 6
-endcard_photo: /Snowshoe/EDITED/snowshoe-frosted-mountain-ridges-aerial.jpg
+endcard_photo: shamrock-summer-aerial-and-tennis-court.jpg
 hook:
   shots:
     - {photo: shamrock-snowy-townhomes-aerial.jpg, text: "A mountain\nneighborhood.", seconds: 1.1}
@@ -57,7 +57,7 @@ sections:
       - /Snowshoe/EDITED/snowshoe-ski-racks-and-skiers-gearing-up.jpg
       - {file: /Snowshoe/EDITED/snowshoe-freshly-groomed-corduroy-and-skiers.jpg, cue: fresh corduroy}
       - {file: shamrock-living-room-stone-fireplace.jpg, cue: day winds down}
-      - {file: shamrock-firewood-signs.jpg, crop: [0.37, 0.02, 0.5], cue: firewood on site, label: Firewood on site}
+      - {file: shamrock-firewood-signs.jpg, crop: [0.315, 0.0, 0.39], cue: firewood on site, label: Firewood on site}
       - {file: shamrock-stacked-firewood.jpg, cue: homes that burn}
   - chapter: "One- to four-bedroom homes"
     text: >-
@@ -73,8 +73,8 @@ sections:
       Then the snow melts, and everybody heads outside. Play tennis or pickleball, or shoot some hoops.
     photos:
       - /Snowshoe/EDITED/snowshoe-village-entrance-shuttle-stop.jpg
-      - {file: shamrock-summer-aerial-and-tennis-court.jpg, cue: Play tennis, label: Tennis & pickleball}
-      - {file: shamrock-basketball-half-court.jpg, crop: [0.02, 0.12, 0.41], cue: shoot some hoops, label: Basketball}
+      - {file: shamrock-tennis-players.jpg, crop: [0.36, 0.3, 0.365], cue: Play tennis, label: Tennis & pickleball}
+      - {file: shamrock-basketball-half-court.jpg, crop: [0.04, 0.09, 0.395], cue: shoot some hoops, label: Basketball}
   - chapter: "Pavilion, fire pit & pets"
     text: >-
       Fire up the smoker for a cookout under the covered pavilion, then pull up a chair at the fire pit
