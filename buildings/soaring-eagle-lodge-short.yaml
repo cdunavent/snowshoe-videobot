@@ -44,18 +44,18 @@ sections:
   text: One of the newest buildings at Snowshoe.
   photos:
   - file: soaring-eagle-covered-lodge-entrance.jpg
-    label: One of the newest buildings
+    label: One of the newest
   - file: soaring-eagle-lobby-sign-seating-wide.jpg
     cue: newest
 - chapter: Highlights
   text: Soaring Eagle Lodge sits next to the Soaring Eagle Express, with a beautiful hearth room, courtyard hot tubs, underground parking, and 10 Prime in the building. Condos range from one to six bedrooms.
   photos:
   - file: soaring-eagle-lodge-tower-and-winter-lift.jpg
-    label: Next to Soaring Eagle Express
+    label: Next to the lift
   - file: soaring-eagle-hearth-room-vaulted-ceiling.jpg
     cue: hearth room
     label: Hearth room
-  - file: soaring-eagle-courtyard-hot-tubs-close-view.jpg
+  - file: soaring-eagle-summer-courtyard-aerial.jpg
     cue: courtyard
     label: Courtyard hot tubs
   - file: soaring-eagle-covered-parking-garage.jpg
@@ -73,5 +73,5 @@ sections:
   - Naturally bright vacation rental interior-6.jpg
   - file: soaring-eagle-library-table-and-bookshelves.jpg
     cue: I'm Chris
-  - file: soaring-eagle-winter-forest-and-mountain-home-view.jpg
+  - file: soaring-eagle-balcony-winter-view.jpg
     cue: Call me

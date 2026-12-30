@@ -54,7 +54,7 @@ sections:
     label: In Snowshoe Village
   - file: /Snowshoe/EDITED/snowshoe-ski-school-gathering-with-colored-flags.jpg
     cue: ski school
-    label: Next to the ski school
+    label: Next to ski school
   - file: /Shavers-Center/EDITED/shavers-center-outdoor-deck.jpg
     cue: Shavers Center
     label: New Shavers Center

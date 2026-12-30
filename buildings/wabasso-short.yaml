@@ -51,7 +51,7 @@ sections:
   text: Wabasso is twenty-four townhome-style condos on South Mountain, near Upper Flume and Flume Shack. Every home has its own deck and covered parking underneath, plus a community fire pit and a bike wash rack.
   photos:
   - file: wabasso-winter-townhomes-aerial.jpg
-    label: 24 townhome-style condos
+    label: 24 townhome condos
   - file: /Flume-Shack/EDITED/flume-shack-snowy-slope-side-view.jpg
     cue: Upper Flume
     label: Near Upper Flume

@@ -52,10 +52,10 @@ sections:
   text: Top of the World sits at the top of the Soaring Eagle Express, with green, blue and black trails outside, Hoots Bar and Grill on site, a rental shop, an indoor hot tub, and elevators.
   photos:
   - file: top-of-the-world-213-winter-parking-view.jpg
-    label: Top of Soaring Eagle Express
+    label: Top of the lift
   - file: /Snowshoe/EDITED/snowshoe-soaring-eagle-express-skiers-and-snowboarders.jpg
     cue: green, blue
-    label: Green, blue & black trails
+    label: Green, blue & black
   - file: top-of-the-world-hoots-welcome-sign.jpg
     cue: Hoots
     label: Hoots on site

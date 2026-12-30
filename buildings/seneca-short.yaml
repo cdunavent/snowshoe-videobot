@@ -51,7 +51,7 @@ sections:
   photos:
   - file: seneca-studio-bedroom-kitchenette.jpg
     label: Studios to 4 bedrooms
-  - file: seneca-balconies-courtyard-hot-tub-view.jpg
+  - file: seneca-rooftop-courtyard-aerial.jpg
     cue: hot tub
     label: Sunset hot tub
   - file: seneca-outdoor-fireplace-courtyard.jpg
@@ -64,7 +64,7 @@ sections:
     label: Underground parking
   - file: /Snowshoe/EDITED/snowshoe-village-entrance-shuttle-stop.jpg
     cue: free shuttle
-    label: Free shuttle next door
+    label: Shuttle next door
 - chapter: Full tour
   branded: true
   text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.

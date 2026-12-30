@@ -51,7 +51,7 @@ sections:
   text: Snowcrest is across from Soaring Eagle Lodge, about five minutes on foot from the lift, with four indoor hot tubs, a game room, a laundromat on every floor, a fire pit, and the free shuttle next door.
   photos:
   - file: snowcrest-wooden-entrance-sign.jpg
-    label: Across from Soaring Eagle Lodge
+    label: Near Soaring Eagle
   - file: /Top-of-the-World/EDITED/top-of-the-world-soaring-eagle-express-winter-skiers.jpg
     cue: five minutes
     label: 5 min to the lift
@@ -60,7 +60,7 @@ sections:
     label: 4 indoor hot tubs
   - file: snowcrest-shared-laundry-room.jpg
     cue: laundromat
-    label: Laundry on every floor
+    label: Laundry each floor
   - file: timbers-bus-stop-11-shelter.jpg
     cue: free shuttle
 - chapter: Full tour
