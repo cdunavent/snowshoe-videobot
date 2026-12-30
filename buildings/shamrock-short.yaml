@@ -1,0 +1,76 @@
+# DRAFT 2026-12-30: awaiting Chris's OK on the script. Do not build yet.
+name: Shamrock
+format: short
+imagekit_folder: /Shamrock/EDITED
+voice: Chris 1
+music: folk-acoustic-guitar
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'A Snowshoe Condo Neighborhood with a Ski-Out Trail | Shamrock #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/shamrock/
+  description: 'A Snowshoe condo neighborhood with a ski-out trail. Shamrock has 80 townhome-style condos close to the Village, a small green trail that lets you ski or ride out when conditions allow, and tennis, pickleball, a playground and a fire pit.
+
+
+    Watch the full Shamrock tour: https://youtu.be/FDW8bdv9SzI
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - Shamrock Snowshoe
+  - Snowshoe WV condos
+  - Snowshoe condos for sale
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: Shamrock
+  line2: Close to the Village · WV
+  seconds: 4
+endcard_photo: shamrock-summer-aerial-and-tennis-court.jpg
+sections:
+- chapter: Hook
+  text: Here's a Snowshoe condo neighborhood with a ski-out trail.
+  photos:
+  - file: shamrock-snowy-townhomes-aerial.jpg
+  - file: shamrock-winter-trail-sign.jpg
+    cue: ski-out
+    label: Ski-out trail
+- chapter: Highlights
+  text: Shamrock has eighty townhome-style condos close to the Village. When conditions allow, a small green trail, also called Shamrock, lets you ski or ride out. In summer, there's tennis, pickleball, a playground and a fire pit.
+  photos:
+  - file: shamrock-entrance-and-monument-sign.jpg
+    label: 80 townhome-style condos
+  - file: /Snowshoe/EDITED/snowshoe-village-winter-aerial.jpg
+    cue: the Village
+    label: Close to the Village
+  - file: /Snowshoe/EDITED/snowshoe-ski-racks-and-skiers-gearing-up.jpg
+    cue: When conditions
+  - file: shamrock-tennis-players.jpg
+    cue: In summer
+    label: Tennis & pickleball
+  - file: shamrock-playground-slide-children.jpg
+    cue: a playground
+  - file: shamrock-fire-pit-daytime.jpg
+    cue: a fire pit
+    label: Fire pit
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - file: shamrock-living-room-stone-fireplace.jpg
+  - file: shamrock-bedroom-woodland-view.jpg
+    cue: I'm Chris
+  - file: shamrock-deck-woodland-view.jpg
+    cue: Call me

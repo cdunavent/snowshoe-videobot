@@ -1,0 +1,72 @@
+# DRAFT 2026-12-30: awaiting Chris's OK on the script. Do not build yet.
+name: The Sanctuary
+format: short
+imagekit_folder: /Sanctuary/EDITED
+voice: Chris 1
+music: travel-vlog-orchestral
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'Modern Tiny Homes at Snowshoe, WV | The Sanctuary #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/the-sanctuary/
+  description: 'Modern tiny homes at Snowshoe. The Sanctuary has new tiny homes alongside big mountain houses, the new Sebway ski-out trail when it''s open, HOA fees that run lower than in many other Snowshoe neighborhoods, and about a 10-minute walk to the Village.
+
+
+    Watch the full The Sanctuary tour: https://youtu.be/aVjHkVzgX9A
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - The Sanctuary Snowshoe
+  - Snowshoe tiny homes
+  - Snowshoe WV homes
+  - Snowshoe homes for sale
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: The Sanctuary
+  line2: South Mountain · WV
+  seconds: 4
+endcard_photo: sanctuary-aerial-mountainside-homes-and-distant-lake.jpg
+sections:
+- chapter: Hook
+  text: Yes, you can own a modern tiny home at Snowshoe.
+  photos:
+  - file: sanctuary-three-homes-front-elevations.jpg
+    label: Modern tiny homes
+- chapter: Highlights
+  text: At The Sanctuary, they're going up alongside big mountain houses. When it's open, the new Sebway trail lets you ski or ride out. HOA fees run lower than in many other Snowshoe neighborhoods, and the Village is about a ten-minute walk.
+  photos:
+  - file: sanctuary-stone-entry-arch-and-drive.jpg
+    label: South Mountain
+  - file: sanctuary-aerial-hillside-homes-along-road.jpg
+    cue: big mountain
+  - file: /Snowshoe/EDITED/snowshoe-ski-racks-and-skiers-gearing-up.jpg
+    cue: When it's open
+  - file: sanctuary-living-room-and-green-kitchen.jpg
+    cue: HOA fees
+    label: Lower HOA fees
+  - file: /Snowshoe/EDITED/snowshoe-village-winter-aerial.jpg
+    cue: the Village
+    label: 10-minute walk
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - file: sanctuary-loft-bunk-and-sofa.jpg
+  - file: sanctuary-bedroom-forest-view.jpg
+    cue: I'm Chris
+  - file: sanctuary-patio-hot-tub-and-stone-wall.jpg
+    cue: Call me
