@@ -77,5 +77,6 @@ sections:
   - file: silver-creek-living-room-fireplace.jpg
   - file: silver-creek-bedroom-rustic-headboard.jpg
     cue: I'm Chris
-  - file: silver-creek-kitchen-stainless-appliances.jpg
+  - file: silver-creek-bedroom-bunk-beds.jpg
     cue: Call me
+    x: 0.3
