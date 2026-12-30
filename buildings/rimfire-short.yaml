@@ -54,6 +54,7 @@ sections:
   - file: /Foxfire/EDITED/foxfire-grille-main-dining-room.jpg
     cue: Foxfire Grille
     label: Foxfire Grille
+    x: 0.25
   - file: /Snowshoe/EDITED/snowshoe-village-shop-mugs-and-fireplace.jpg
     cue: shops
   - file: rimfire-facade-balconies-close-aerial.jpg
@@ -64,7 +65,6 @@ sections:
     label: Heated parking
   - file: rimfire-garage-ev-charging-stations.jpg
     cue: EV charging
-    label: EV charging
 - chapter: Full tour
   branded: true
   text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
