@@ -1256,6 +1256,7 @@ def contact_sheet(folder):
     out.parent.mkdir(exist_ok=True)
     sheet.save(out, quality=80)
     print('CONTACT', ik_upload(out, '/Videos/drafts').split('?')[0])
+    print('NAMES ' + ' | '.join(f"{i + 1}. {f['name']}" for i, f in enumerate(files)))
 
 
 def webshot(url, folder, name):
