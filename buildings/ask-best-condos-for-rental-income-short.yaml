@@ -23,7 +23,7 @@ title_card:
   line1: Rents Best?
   line2: Ask a Snowshoe Broker
   seconds: 4
-endcard_photo: /Soaring-Eagle/EDITED/soaring-eagle-winter-balcony-sunset.jpg
+endcard_photo: /Snowshoe/EDITED/snowshoe-winter-village-ridge-ski-trails-aerial.jpg
 sections:
 - chapter: Hook
   text: Which Snowshoe condos are best for rental income?
@@ -33,7 +33,7 @@ sections:
   text: I'd start with three buildings. Mountain Lodge, Highland House, and Expedition Station. But the building is only half of it. Ask how many it sleeps, not just how many bedrooms it has. Make sure the HOA and the fire marshal are okay with that number. Then compare gross rental income, with cleaning and fees left out.
   photos:
   - /Snowshoe/EDITED/snowshoe-winter-village-approach-directional-sign.jpg
-  - file: /Mountain-Lodge/EDITED/mountain-lodge-winter-twilight-aerial.jpg
+  - file: /Mountain-Lodge/EDITED/mountain-lodge-snowy-parking-courtyard.jpg
     cue: Mountain Lodge
     label: Mountain Lodge
   - file: highland-house-winter-village-exterior.jpg
@@ -47,7 +47,7 @@ sections:
   - file: /Snowshoe/EDITED/snowshoe-winter-slopeside-condo-chairlift.jpg
     cue: Ask how many
     label: How many it sleeps
-  - file: /Soaring-Eagle/EDITED/soaring-eagle-winter-lodge-aerial.jpg
+  - file: /Seneca/EDITED/seneca-lodge-winter-exterior.jpg
     cue: Make sure the
     label: Check max occupancy
   - file: /Seneca/EDITED/seneca-winter-village-aerial.jpg

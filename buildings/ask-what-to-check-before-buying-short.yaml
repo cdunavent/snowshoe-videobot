@@ -33,16 +33,16 @@ sections:
   text: One, rental bookings. Someone may have already booked your first ski weekend. Two, the last two years of gross rental income. Three, the resale certificate. It shows the health of the HOA. Four, the property disclosure. Read all of it. And five, the locks. Find out what needs a physical key.
   photos:
   - allegheny-springs-clock-tower-snowy-plaza.jpg
-  - file: /Soaring-Eagle/EDITED/soaring-eagle-express-lift-and-winter-valley.jpg
+  - file: /Snowshoe/EDITED/snowshoe-winter-slopeside-condo-chairlift.jpg
     cue: Someone may
     label: 1. Rental bookings
-  - file: /Soaring-Eagle/EDITED/soaring-eagle-winter-lodge-aerial.jpg
+  - file: /Soaring-Eagle/EDITED/soaring-eagle-lodge-tower-and-winter-lift.jpg
     cue: Two, the last
     label: 2. Two years' income
   - file: /Seneca/EDITED/seneca-lodge-winter-exterior.jpg
     cue: Three, the resale
     label: 3. Resale certificate
-  - file: /Soaring-Eagle/EDITED/soaring-eagle-lobby-writing-desk.jpg
+  - file: /Highland-House/EDITED/highland-house-winter-village-exterior.jpg
     cue: Four, the property
     label: 4. Disclosure
   - file: /Seneca/EDITED/seneca-guest-entry-209-211.jpg
@@ -52,6 +52,6 @@ sections:
   branded: true
   text: I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
   photos:
-  - allegheny-springs-winter-village-aerial.jpg
+  - /Snowshoe/EDITED/snowshoe-frosted-mountain-ridges-aerial.jpg
   - file: /Snowshoe/EDITED/snowshoe-winter-chalets-and-ridgeline-aerial.jpg
     cue: Call me
