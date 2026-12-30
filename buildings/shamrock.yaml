@@ -25,7 +25,6 @@ youtube:
       a: Owners may bring pets under the association's rules. Rental guests may not.
   tags: [Shamrock Snowshoe, Shamrock condos, Shamrock Condominiums Snowshoe, Snowshoe WV condos, Snowshoe condos for sale, Snowshoe townhomes, Snowshoe Mountain real estate, ski-out condo West Virginia, Snowshoe Premier Realty, vacation rental investment, Snowshoe Mountain Resort, Snowshoe West Virginia]
   hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiCondo]
-  ai_label: true   # people in the summer photos were added with AI (Chris, 2026-12-30)
   category: 19
   thumbnail_photo: shamrock-winter-aerial-mountain-view.jpg
   thumbnail_text: "Shamrock"
@@ -34,12 +33,11 @@ title_card:
   line1: Shamrock
   line2: Townhome-Style Condos · Snowshoe, WV
   seconds: 6
-endcard_photo: shamrock-summer-aerial-and-tennis-court.jpg
+endcard_photo: /Snowshoe/EDITED/snowshoe-frosted-mountain-ridges-aerial.jpg
 hook:
   shots:
     - {photo: shamrock-snowy-townhomes-aerial.jpg, text: "A mountain\nneighborhood.", seconds: 1.1}
-    - {photo: shamrock-picnic-grilling.jpg, text: "Summer\ncookouts.", seconds: 1.1}
-    - {photo: shamrock-hammock-play-ship.jpg, text: "Room for\nthe kids.", seconds: 1.1}
+    - {photo: /Snowshoe/EDITED/snowshoe-skis-on-snow-beside-trail-map.jpg, text: "Ski-out\naccess.", seconds: 1.1}
 sections:
   - chapter: "A mountain neighborhood"
     text: >-
@@ -49,7 +47,7 @@ sections:
     photos:
       - shamrock-entrance-and-monument-sign.jpg
       - {file: shamrock-winter-aerial-mountain-view.jpg, cue: Eighty, label: 80 townhome-style condos}
-      - {file: /Snowshoe/EDITED/snowshoe-winter-village-walkway-and-lodges.jpg, cue: Village, label: Close to the Village}
+      - {file: /Snowshoe/EDITED/snowshoe-village-skiers-outside-the-junction.jpg, cue: Village, label: Close to the Village}
       - {file: shamrock-winter-trail-sign.jpg, cue: ski or ride out, label: Ski-out trail access}
   - chapter: "Winter at Shamrock"
     text: >-
@@ -59,7 +57,7 @@ sections:
       - /Snowshoe/EDITED/snowshoe-ski-racks-and-skiers-gearing-up.jpg
       - {file: /Snowshoe/EDITED/snowshoe-freshly-groomed-corduroy-and-skiers.jpg, cue: fresh corduroy}
       - {file: shamrock-living-room-stone-fireplace.jpg, cue: day winds down}
-      - {file: shamrock-firewood-carrying.jpg, cue: firewood on site, label: Firewood on site}
+      - {file: shamrock-firewood-signs.jpg, crop: [0.37, 0.02, 0.5], cue: firewood on site, label: Firewood on site}
       - {file: shamrock-stacked-firewood.jpg, cue: homes that burn}
   - chapter: "One- to four-bedroom homes"
     text: >-
@@ -70,25 +68,23 @@ sections:
       - {file: shamrock-living-dining-room-woodland-view.jpg, cue: whole crew}
       - {file: shamrock-74-front-entrance.jpg, cue: one-level entry, label: One-level entry}
       - {file: shamrock-deck-woodland-view.jpg, cue: a deck, label: Wooded views}
-  - chapter: "Tennis, pickleball & playground"
+  - chapter: "Tennis, pickleball & basketball"
     text: >-
-      Then the snow melts, and everybody heads outside. Play tennis or pickleball, shoot some hoops, or
-      turn the kids loose on the wooden ship playground.
+      Then the snow melts, and everybody heads outside. Play tennis or pickleball, or shoot some hoops.
     photos:
-      - shamrock-children-playing.jpg
-      - {file: shamrock-tennis-players.jpg, cue: Play tennis, label: Tennis & pickleball}
-      - {file: shamrock-basketball-half-court.jpg, cue: shoot some hoops, label: Basketball}
-      - {file: shamrock-playground-slide-children.jpg, cue: wooden ship, label: Playground}
+      - /Snowshoe/EDITED/snowshoe-village-entrance-shuttle-stop.jpg
+      - {file: shamrock-summer-aerial-and-tennis-court.jpg, cue: Play tennis, label: Tennis & pickleball}
+      - {file: shamrock-basketball-half-court.jpg, crop: [0.02, 0.12, 0.41], cue: shoot some hoops, label: Basketball}
   - chapter: "Pavilion, fire pit & pets"
     text: >-
       Fire up the smoker for a cookout under the covered pavilion, then pull up a chair at the fire pit
       when the stars come out. You can stroll the trails nearby, and owners can bring their pets.
     photos:
       - shamrock-pavilion-barbecue-smoker.jpg
-      - {file: shamrock-covered-picnic-pavilion.jpg, cue: covered pavilion, label: Covered pavilion}
+      - {file: shamrock-covered-picnic-pavilion.jpg, crop: [0.0, 0.3, 0.385], cue: covered pavilion, label: Covered pavilion}
       - {file: shamrock-fire-pit-daytime.jpg, cue: pull up a chair, label: Community fire pit}
-      - {file: shamrock-trail-walkers.jpg, cue: stroll the trails}
-      - {file: shamrock-dog-walk.jpg, cue: owners can bring, label: Pet-friendly for owners}
+      - {file: shamrock-trail-walkers.jpg, crop: [0.05, 0.0, 0.42], cue: stroll the trails}
+      - {file: shamrock-dog-walk.jpg, crop: [0.07, 0.05, 0.48], cue: owners can bring, label: Pet-friendly for owners}
   - chapter: "Buying & renting at Shamrock"
     text: >-
       In addition to real estate sales, I'm also the broker for Mountaintop Condos, a local vacation
@@ -99,7 +95,7 @@ sections:
     photos:
       - shamrock-kitchen-coffee-station.jpg
       - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos}
-      - {file: /Snowshoe/EDITED/snowshoe-village-entrance-shuttle-stop.jpg, cue: most of the buildings}
+      - {file: /Snowshoe/EDITED/snowshoe-village-winter-aerial.jpg, cue: most of the buildings}
       - {file: shamrock-kitchen-black-appliances.jpg, cue: perform as rentals}
       - {file: shamrock-stacked-washer-dryer.jpg, cue: rental income}
       - {file: shamrock-rear-exterior-deck-stairs.jpg, cue: for sale}

@@ -10,7 +10,7 @@ contact:
 youtube:
   title: 'A Snowshoe Condo Neighborhood with a Ski-Out Trail | Shamrock #Shorts'
   community_url: https://www.snowshoemtnhomes.com/shamrock/
-  description: 'A Snowshoe condo neighborhood with a ski-out trail. Shamrock has 80 townhome-style condos close to the Village, a small green trail that lets you ski or ride out when conditions allow, and tennis, pickleball, a playground and a fire pit.
+  description: 'A Snowshoe condo neighborhood with a ski-out trail. Shamrock has 80 townhome-style condos close to the Village, a small green trail that lets you ski or ride out when conditions allow, and tennis, pickleball and a fire pit.
 
 
     Watch the full Shamrock tour: https://youtu.be/FDW8bdv9SzI
@@ -33,7 +33,6 @@ youtube:
   - Snowshoe
   - SnowshoeMountain
   - WestVirginia
-  ai_label: true   # people in the summer photos were added with AI (Chris, 2026-12-30)
   category: 19
 title_card:
   line1: Shamrock
@@ -48,7 +47,7 @@ sections:
   - file: /Snowshoe/EDITED/snowshoe-ski-racks-and-skiers-gearing-up.jpg
     cue: ski-out
 - chapter: Highlights
-  text: Shamrock has eighty townhome-style condos close to the Village. When conditions allow, a small green trail, also called Shamrock, lets you ski or ride out. In summer, there's tennis, pickleball, a playground and a fire pit.
+  text: Shamrock has eighty townhome-style condos close to the Village. When conditions allow, a small green trail, also called Shamrock, lets you ski or ride out. In summer, there's tennis, pickleball and a fire pit.
   photos:
   - file: shamrock-74-front-entrance.jpg
     label: 80 townhome-style condos
@@ -59,10 +58,9 @@ sections:
     cue: When conditions
     x: 0.68
   - file: shamrock-tennis-players.jpg
+    x: 0.545
     cue: In summer
     label: Tennis & pickleball
-  - file: shamrock-playground-slide-children.jpg
-    cue: a playground
   - file: shamrock-fire-pit-daytime.jpg
     cue: a fire pit
     label: Fire pit

@@ -77,5 +77,8 @@ Separate series with its own look (`format: ask`, drawn by `ask.py`). Template: 
 - **Live episodes:** Village or Silver Creek https://youtu.be/yeLQeS5Agis ; Best condos for rental income https://youtu.be/fX96ACxfoGE ; Cost of owning a condo https://youtu.be/fgJAr7L_T7k (embedded in the MTA blog post, Sierra blog id 27512, as a normal YouTube iframe) ; What to check before buying https://youtu.be/jTkcP2I4CmU (on the Buyers page, Sierra id 122430) ; Best ski-in/ski-out condos https://youtu.be/sZnV2RC_4qE (live 2026-12-30)
 - **Substack check:** click the box that says "Title" (its position moves with window size) and confirm the title is not in the subtitle box before Continue.
 
+## Cropping people out
+`crop: [left, top, size]` (fractions 0-1) on a photo shows only that part of it, e.g. to leave out AI-added people. It lowers resolution, so keep `size` at 0.38 or more.
+
 ## Shorts (`format: short`)
 Wide photos are cropped to a vertical strip, so check the frames for cut-off signs. Add `x: 0.0-1.0` to a photo to keep that part of it centered (e.g. `x: 0.68` for the Shamrock trail sign). The people in Shamrock's summer photos were added with AI (Chris, 2026-12-30), so any video using them needs `ai_label: true`. Skip photos marked "Virtually Staged": the crop can cut the label off.

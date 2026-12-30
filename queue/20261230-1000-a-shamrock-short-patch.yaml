@@ -1,0 +1,1 @@
+args: [patch, shamrock-short, --old, "In summer, there's tennis, pickleball, a playground and a fire pit.", --new, "In summer, there's tennis, pickleball and a fire pit."]

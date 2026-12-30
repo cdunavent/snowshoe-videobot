@@ -549,12 +549,20 @@ def build(slug, upload, mls=False):
     for w in warn:
         print('WARNING', w, flush=True)
 
+    crops = {pname(p): p['crop'] for s in sections for p in s['photos'] if isinstance(p, dict) and 'crop' in p}
     focus = {pname(p): p['x'] for s in sections for p in s['photos'] if isinstance(p, dict) and 'x' in p}
     clips = []
     for i, (p, d, kind) in enumerate(plan):
         c = work / f'clip{i:02d}.mp4'
         move = 'in' if kind == 'hook' else MOVES[i % len(MOVES)]
-        render_clip(photos / pathlib.Path(p).name, d + TD, move, c, focus.get(p))
+        img = photos / pathlib.Path(p).name
+        if p in crops:                   # `crop: [left, top, size]` (0-1): show only that part of the photo
+            cl, ct, cs = crops[p]
+            full = Image.open(img).convert('RGB')
+            img = work / f'crop{i:02d}.jpg'
+            full.crop((round(cl * full.width), round(ct * full.height), round((cl + cs) * full.width),
+                       round((ct + cs) * full.height))).save(img, quality=95)
+        render_clip(img, d + TD, move, c, focus.get(p))
         clips.append((c, d, kind))
     endcard = work / 'endcard.jpg'
     (make_endcard_mls if mls else make_endcard)(cfg, photos / pathlib.Path(cfg['endcard_photo']).name, endcard)
