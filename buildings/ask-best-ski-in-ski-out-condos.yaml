@@ -1,0 +1,148 @@
+# "Ask a Snowshoe Broker" series: one buyer question per video (format: ask -> ask.py)
+name: Best Ski-In/Ski-Out Condos
+format: ask
+imagekit_folder: /Highland-House/EDITED
+voice: Chris 1
+music: wanderlust-indie-folk
+history_item_id:
+youtube:
+  title: "Best Ski-In/Ski-Out Condos at Snowshoe? A Local Broker's Top 3"
+  community_url: https://www.snowshoemtnhomes.com/mountain-lodge/
+  link_lines:
+    - "See what's for sale at Snowshoe: https://www.snowshoemtnhomes.com/property-search/results/?searchid=3165172"
+    - "Mountain Lodge condos: https://www.snowshoemtnhomes.com/mountain-lodge/"
+    - "Expedition Station condos: https://www.snowshoemtnhomes.com/expedition-station/"
+    - "Highland House condos: https://www.snowshoemtnhomes.com/highland-house/"
+  description: |
+    Which Snowshoe condos are best for ski-in, ski-out? I count down my top three, for skiers and riders: Highland House, Expedition Station and Mountain Lodge. You'll see how you get from each building to the snow, and which one I bought in first.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty in Snowshoe, West Virginia. I'm also the broker for Mountaintop Condos, a vacation rental company here on the mountain.
+  faq:
+    - q: Which Snowshoe condo building is closest to a lift?
+      a: Mountain Lodge is my pick. Its back door leads to the Ballhooter lift.
+    - q: Is Highland House ski-in/ski-out?
+      a: Yes. It's in the center of Snowshoe Village, and a door in the building walks you out onto the slope.
+    - q: Is Expedition Station good for beginners?
+      a: Yes. The Skidder lift and the ski school are just outside, and there's a rental shop on site.
+    - q: Do you start the day with a chairlift at Snowshoe?
+      a: Not from the Village. It's at the top of the mountain, so your first run goes down.
+  tags: [Snowshoe ski in ski out, ski in ski out condo West Virginia, Mountain Lodge Snowshoe, Expedition Station Snowshoe, Highland House Snowshoe, Snowshoe WV condos for sale, slopeside condos Snowshoe, Ballhooter lift, Skidder lift, Snowshoe Village, Snowshoe real estate, Snowshoe Premier Realty]
+  hashtags: [Snowshoe, SnowshoeMountain, WestVirginia, SkiInSkiOut]
+  playlist: Ask a Snowshoe Broker
+  playlist_about: Straight answers to common questions about buying, owning and renting out a condo at Snowshoe, WV.
+  ai_label: true   # some photos are staged with people
+  category: 19
+  thumbnail:
+    text: Which is closest?
+    photos:
+      - {file: /Mountain-Lodge/EDITED/mountain-lodge-winter-main-entrance.jpg, tag: MOUNTAIN LODGE, color: orange}
+      - {file: /Expedition-Station/EDITED/expedition-station-winter-slopeside-end.jpg, tag: EXPEDITION STATION, color: green}
+sections:
+  - chapter: "Best ski-in, ski-out condos"
+    text: >-
+      Which Snowshoe condos are best for ski-in, ski-out? My top three are Highland House, Expedition
+      Station and Mountain Lodge. Let's count them down.
+  - chapter: "No. 3: Highland House"
+    text: >-
+      Number three is Highland House. It's in the center of the Village, on the side that butts up
+      against the slopes. There's a door in the building that walks you straight out to the snow, and
+      the Skidder lift is steps away.
+  - chapter: "No. 2: Expedition Station"
+    text: >-
+      Number two is Expedition Station. Same side of the Village, same kind of door. The lift is close
+      by, and so is the ski school. So if somebody in your group is learning to ski or ride, this is the
+      spot. There's even a rental shop on site.
+  - chapter: "No. 1: Mountain Lodge"
+    text: >-
+      And number one is Mountain Lodge. It sits next to the Village, and its back door leads right to
+      the Ballhooter lift. In my book, you cannot get any closer. It's also the first place I ever
+      bought up here. And in 2023, the building got new siding and decks.
+  - chapter: "Is it worth it?"
+    text: >-
+      So is ski-in, ski-out worth it? That depends on you. If you want to get dressed in your condo,
+      walk outside and go, then yes. You don't have to load up the car or hunt for parking. And here's
+      the fun part. The Village is at the top of the mountain. So your first run of the day goes down,
+      before you ever get on a lift.
+  - chapter: "Buying & renting at Snowshoe"
+    text: >-
+      I'm also the broker for Mountaintop Condos, a local vacation rental company, so I see how these
+      buildings perform. To see what's for sale, check the link below. I'm Chris, broker with Snowshoe
+      Premier Realty. Call me at 301-501-7231.
+scenes:
+  - type: split
+    title: "Best ski-in, ski-out condos?"
+    series: Ask a Snowshoe Broker
+    photos:
+      - {file: highland-house-winter-village-exterior.jpg, tag: HIGHLAND HOUSE, color: blue, show: Highland House}
+      - {file: /Expedition-Station/EDITED/expedition-station-winter-building-aerial.jpg, tag: EXPEDITION STATION, color: green, show: Expedition}
+      - {file: /Mountain-Lodge/EDITED/mountain-lodge-winter-main-entrance.jpg, tag: MOUNTAIN LODGE, color: orange, show: Mountain Lodge}
+  - type: list
+    side: left
+    cue: Number three is
+    tag: "NO. 3: HIGHLAND HOUSE"
+    color: blue
+    title: "Out the door,\nonto the snow"
+    photos:
+      - {file: highland-house-main-entrance-exterior.jpg, x: .6}
+      - {file: highland-house-slopeside-entrance.jpg, cue: a door in}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-village-ski-slope-overlook.jpg, cue: the Skidder lift}
+    items:
+      - {text: Center of the Village, cue: center of the Village}
+      - {text: Door to the slope, cue: a door in}
+      - {text: Skidder lift steps away, cue: the Skidder lift}
+  - type: list
+    cue: Number two is
+    tag: "NO. 2: EXPEDITION STATION"
+    color: green
+    title: "Great for\nlearning"
+    photos:
+      - /Expedition-Station/EDITED/expedition-station-winter-slopeside-end.jpg
+      - {file: /Expedition-Station/EDITED/expedition-station-winter-chairlift.jpg, cue: The lift is}
+      - {file: /Snowshoe/EDITED/snowshoe-ski-school-gathering-with-colored-flags.jpg, cue: the ski school}
+      - {file: /Expedition-Station/EDITED/expedition-station-ski-rental-counter-v2.jpg, cue: a rental shop}
+    items:
+      - {text: Door to the slope, cue: same kind of door}
+      - {text: Ski school close by, cue: the ski school}
+      - {text: Rental shop on site, cue: a rental shop}
+  - type: list
+    side: left
+    cue: And number one
+    tag: "NO. 1: MOUNTAIN LODGE"
+    color: orange
+    title: "Back door to\nBallhooter"
+    photos:
+      - /Mountain-Lodge/EDITED/mountain-lodge-snowy-exterior-wayfinding-sign.jpg
+      - {file: /Mountain-Lodge/EDITED/mountain-lodge-ballhooter-lift-winter-view.jpg, cue: its back door}
+      - {file: /Snowshoe/EDITED/snowshoe-ballhooter-mountain-lodge-winter-skiers.jpg, cue: In my book}
+      - {file: /Mountain-Lodge/EDITED/mountain-lodge-lobby-stone-fireplace.jpg, cue: the first place}
+      - {file: /Mountain-Lodge/EDITED/mountain-lodge-winter-twilight-aerial.jpg, cue: And in 2023}
+    items:
+      - {text: Next to the Village, cue: next to the Village}
+      - {text: Back door to the lift, cue: its back door}
+      - {text: "New siding, decks (2023)", cue: new siding}
+  - type: photo
+    cue: So is ski-in
+    title: Is it worth it?
+    photos:
+      - /Snowshoe/EDITED/snowshoe-village-skiers-outside-the-junction.jpg
+      - {file: /Expedition-Station/EDITED/expedition-station-ski-lockers-entrance.jpg, cue: get dressed}
+      - {file: /Mountain-Lodge/EDITED/mountain-lodge-snowy-parking-courtyard.jpg, cue: load up the car}
+  - type: photo
+    cue: And here's
+    title: Your first run goes down
+    photos:
+      - /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg
+      - {file: /Snowshoe/EDITED/snowshoe-gandy-dancer-trail-skiers.jpg, cue: your first run}
+  - type: photo
+    cue: "I'm also the broker"
+    title: I know the rental side too
+    photos:
+      - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, y: 0}
+      - {file: /Seneca/EDITED/seneca-winter-village-aerial.jpg, cue: these buildings}
+  - type: photo
+    cue: To see what's for sale
+    title: "See what's for sale: Link below"
+    photos: [/Expedition-Station/EDITED/8.jpg]
+  - type: end
+    cue: "I'm Chris"
+    title: Have a Snowshoe question?
