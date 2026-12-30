@@ -57,7 +57,6 @@ sections:
     label: Close to the Village
   - file: shamrock-winter-trail-sign.jpg
     cue: When conditions
-    label: Ski-out trail
     x: 0.68
   - file: shamrock-tennis-players.jpg
     cue: In summer
