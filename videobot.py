@@ -1057,19 +1057,19 @@ def yt_unlist(slug, vid):
     print('playlist check done', flush=True)
 
 
-def yt_unlabel(slug):
-    """Turn off the AI/altered-content label on an already-uploaded video."""
+def yt_unlabel(slug, on=False):
+    """Turn the AI/altered-content label off (or on) for an already-uploaded video."""
     vid = json.loads((ROOT / 'out' / f'{slug}.youtube.json').read_text())['id']
     h = yth()
     st = requests.get(f'{YT}/videos', headers=h, timeout=60,
                       params={'part': 'status', 'id': vid}).json()['items'][0]['status']
-    st['containsSyntheticMedia'] = False
+    st['containsSyntheticMedia'] = on
     keep = {k: st[k] for k in ('privacyStatus', 'embeddable', 'license', 'publicStatsViewable',
                                'selfDeclaredMadeForKids', 'containsSyntheticMedia') if k in st}
     r = requests.put(f'{YT}/videos', headers=h, timeout=60, params={'part': 'status'},
                      json={'id': vid, 'status': keep})
     r.raise_for_status()
-    print('AI LABEL OFF', vid, r.json()['status'].get('containsSyntheticMedia'))
+    print('AI LABEL', 'ON' if on else 'OFF', vid, r.json()['status'].get('containsSyntheticMedia'), 'privacy:', r.json()['status'].get('privacyStatus'))
 
 
 def make_avatars():
@@ -1297,6 +1297,7 @@ if __name__ == '__main__':
     load_env()
     ap = argparse.ArgumentParser()
     ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2', 'setthumb', 'retake', 'list', 'getmusic', 'contact', 'ytdelete', 'ytunlist', 'mls', 'webshot', 'fbcopy'])
+    ap.add_argument('--on', action='store_true', help='with unlabel: turn the AI label ON instead of off')
     ap.add_argument('slug', nargs='?')
     ap.add_argument('--upload', action='store_true')
     ap.add_argument('--force', action='store_true', help='upload: upload again even if already posted')
@@ -1385,7 +1386,7 @@ if __name__ == '__main__':
     elif a.cmd == 'avatars':
         make_avatars()
     elif a.cmd == 'unlabel':
-        yt_unlabel(a.slug)
+        yt_unlabel(a.slug, on=a.on)
     elif a.cmd == 'upload':
         yt_upload(a.slug, a.force)
         if yaml.safe_load((ROOT / 'buildings' / f'{a.slug}.yaml').read_text()).get('format') not in ('short', 'ask'):
