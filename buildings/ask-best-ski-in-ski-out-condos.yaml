@@ -84,8 +84,9 @@ scenes:
     title: "Out the door,\nonto the snow"
     photos:
       - {file: highland-house-main-entrance-exterior.jpg, x: .6}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-village-uphill-ski-trails.jpg, cue: on the side}
       - {file: highland-house-slopeside-entrance.jpg, cue: a door in}
-      - {file: /Snowshoe/EDITED/snowshoe-winter-village-ski-slope-overlook.jpg, cue: the Skidder lift}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-village-ski-slope-overlook.jpg, cue: out to the snow}
     items:
       - {text: Center of the Village, cue: center of the Village}
       - {text: Door to the slope, cue: a door in}
