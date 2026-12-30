@@ -45,10 +45,12 @@ sections:
   text: Twelve townhomes, big private decks, and a mountain sunset.
   photos:
   - file: lands-end-townhomes-aerial-sunset.jpg
+    x: 0.58
   - file: lands-end-sunny-deck-adirondack-chairs.jpg
     cue: big private
   - file: lands-end-deck-sunset-mountain-view.jpg
     cue: a mountain
+    x: 0.36
 - chapter: Highlights
   text: That's Lands End, just across Snowshoe Drive from the Village, so you can walk to dinner or to the lifts. Most homes have four bedrooms. Picture a crackling fireplace and a full kitchen, and in many homes, an attached two-car garage.
   photos:
@@ -64,6 +66,7 @@ sections:
     label: Mostly 4 bedrooms
   - file: lands-end-living-room-stone-fireplace.jpg
     cue: a crackling
+    x: 0.68
   - file: lands-end-kitchen-wood-cabinets.jpg
     cue: a full kitchen
   - file: lands-end-two-car-garage-interior.jpg
