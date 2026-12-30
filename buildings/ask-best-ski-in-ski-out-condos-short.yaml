@@ -42,6 +42,7 @@ sections:
   - file: /Snowshoe/EDITED/snowshoe-ski-school-gathering-with-colored-flags.jpg
     cue: the ski school
   - file: mountain-lodge-snowy-exterior-wayfinding-sign.jpg
+    x: 0.12
     cue: Number one
     label: 1. Mountain Lodge
   - file: mountain-lodge-ballhooter-lift-winter-view.jpg
