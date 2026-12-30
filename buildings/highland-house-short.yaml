@@ -51,13 +51,13 @@ sections:
   text: Highland House sits beside the Skidder slope, steps from the Skidder and Ballhooter lifts. Units are air-conditioned, with a Hearth Room overlooking the slopes, an outdoor hot tub, a sauna, and a fitness room.
   photos:
   - file: /Snowshoe/EDITED/snowshoe-winter-village-ski-slope-overlook.jpg
-    label: Beside the Skidder slope
+    label: By Skidder slope
   - file: highland-house-fireplace-kitchen.jpg
     cue: air-conditioned
     label: Air-conditioned units
   - file: highland-house-lobby-fireplace.jpg
     cue: Hearth Room
-    label: Hearth Room over the slopes
+    label: Hearth Room
   - file: highland-house-outdoor-hot-tub.jpg
     cue: hot tub
   - file: highland-house-sauna.jpg
