@@ -1,0 +1,56 @@
+# Instagram Reel cut of ask-best-ski-in-ski-out-condos. Real photos only: no staged people or rooms
+name: Best Ski-In/Ski-Out Condos
+format: short
+imagekit_folder: /Mountain-Lodge/EDITED
+voice: Chris 1
+music: country-boy-with-his-banjo
+history_item_id: null
+contact:
+  cta: Full video on YouTube
+youtube:
+  title: 'Best Ski-In/Ski-Out Condos at Snowshoe? My Top 3 #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/mountain-lodge/
+  description: |
+    My top three ski-in, ski-out buildings at Snowshoe, for skiers and riders.
+
+    Watch the full video: https://youtu.be/sZnV2RC_4qE
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty in Snowshoe, West Virginia.
+  tags: [Snowshoe ski in ski out, Mountain Lodge Snowshoe, Expedition Station Snowshoe, Highland House Snowshoe, Snowshoe Premier Realty]
+  hashtags: [Shorts, Snowshoe, SnowshoeMountain, WestVirginia]
+  category: 19
+title_card:
+  line1: Top 3 Ski-In
+  line2: Ask a Snowshoe Broker
+  seconds: 4
+endcard_photo: mountain-lodge-winter-twilight-aerial.jpg
+sections:
+- chapter: Hook
+  text: Which Snowshoe condos are best for ski-in, ski-out? Here are my top three.
+  photos:
+  - /Snowshoe/EDITED/snowshoe-gandy-dancer-trail-skiers.jpg
+- chapter: The countdown
+  text: Number three, Highland House. A door in the building walks you straight out to the snow. Number two, Expedition Station. Same kind of door, and the ski school is close by. Number one, Mountain Lodge. Its back door leads right to the Ballhooter lift.
+  photos:
+  - file: /Highland-House/EDITED/highland-house-winter-village-exterior.jpg
+    label: 3. Highland House
+  - file: /Snowshoe/EDITED/snowshoe-winter-village-ski-slope-overlook.jpg
+    cue: out to the snow
+  - file: /Expedition-Station/EDITED/expedition-station-winter-slopeside-end.jpg
+    cue: Number two
+    label: 2. Expedition Station
+  - file: /Snowshoe/EDITED/snowshoe-ski-school-gathering-with-colored-flags.jpg
+    cue: the ski school
+  - file: mountain-lodge-snowy-exterior-wayfinding-sign.jpg
+    cue: Number one
+    label: 1. Mountain Lodge
+  - file: mountain-lodge-ballhooter-lift-winter-view.jpg
+    cue: Its back door
+    label: Back door to the lift
+- chapter: Contact
+  branded: true
+  text: I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - /Snowshoe/EDITED/snowshoe-village-skiers-outside-the-junction.jpg
+  - file: /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg
+    cue: Call me
