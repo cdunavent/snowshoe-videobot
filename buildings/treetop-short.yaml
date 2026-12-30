@@ -43,12 +43,12 @@ sections:
   text: Townhomes tucked into the trees, near the Village.
   photos:
   - treetop-frosted-forest-sign.jpg
-  - file: treetop-winter-townhomes-with-deer.jpg
+  - file: treetop-snowy-trees-picnic-area.jpg
     cue: into the trees
 - chapter: Highlights
   text: Treetop is a gated community of two- and three-bedroom townhomes, most with wooded views, with a fire pit and grills, a basketball court, and its own shuttle stop. Flume Shack is close by.
   photos:
-  - file: Snowy Treetop Gate, SUV with Skis.png
+  - file: treetop-entry-stairs-units-29-34.jpg
     label: Gated community
   - file: treetop-blue-bedroom-wood-bed.jpg
     cue: two- and three-bedroom
@@ -56,12 +56,10 @@ sections:
   - file: treetop-sunny-deck-blue-chairs-grill.jpg
     cue: wooded views
     label: Wooded views
-  - file: treetop-firepit-grill-seating.jpg
+  - file: treetop-grill-firepit-summer.jpg
     cue: fire pit
     label: Fire pit & grills
-  - file: treetop-basketball-summer.jpg
-    cue: basketball
-  - file: treetop-snowy-shuttle-stop.jpg
+  - file: treetop-shuttle-stop-spring.jpg
     cue: shuttle stop
     label: Own shuttle stop
   - file: /Flume-Shack/EDITED/flume-shack-skiers-at-service-window.jpg
@@ -73,5 +71,5 @@ sections:
   - treetop-living-room-stone-fireplace.jpg
   - file: treetop-kitchen-and-dining-table.jpg
     cue: I'm Chris
-  - file: treetop-snow-covered-entrance.jpg
+  - file: treetop-aerial-townhome-decks.jpg
     cue: Call me

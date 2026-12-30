@@ -61,7 +61,7 @@ sections:
   - file: 4.jpg
     cue: studios
     label: Studios to 3 bedrooms
-  - file: expedition-station-ski-rental-counter-v2.jpg
+  - file: expedition-station-rental-shop-exterior.jpg
     cue: rental shop
     label: Rental shop on site
   - file: expedition-station-ski-lockers-entrance.jpg
@@ -71,7 +71,7 @@ sections:
   text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
   photos:
   - 5.jpg
-  - file: expedition-station-fitness-room-window-view.jpg
+  - file: expedition-station-ski-locker-room.jpg
     cue: I'm Chris
   - file: 11.jpg
     cue: Call me

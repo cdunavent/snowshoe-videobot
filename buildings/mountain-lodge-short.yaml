@@ -37,7 +37,7 @@ title_card:
   line1: Mountain Lodge
   line2: Next to the Village · WV
   seconds: 4
-endcard_photo: mountain-lodge-winter-main-entrance.jpg
+endcard_photo: /Snowshoe/EDITED/snowshoe-winter-village-ridge-ski-trails-aerial.jpg
 sections:
 - chapter: Hook
   text: Ski-in, ski-out, with its own gated parking lot.
@@ -55,15 +55,11 @@ sections:
   - file: mountain-lodge-lobby-stone-fireplace.jpg
     cue: renovated lobby
     label: Renovated lobby
-  - file: mountain-lodge-front-desk-ski-family.jpg
+  - file: mountain-lodge-atrium-wide-view.jpg
     cue: 24-hour
     label: 24-hour front desk
-  - file: mountain-lodge-fitness-room.jpg
-    cue: gym
-  - file: mountain-lodge-billiards-lounge.jpg
+  - file: mountain-lodge-lounge-mountain-view.jpg
     cue: billiards
-  - file: mountain-lodge-ping-pong-room.jpg
-    cue: ping pong
   - file: mountain-lodge-al-dente-restaurant.jpg
     cue: Al Dente
     label: Al Dente downstairs
@@ -72,7 +68,7 @@ sections:
   text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
   photos:
   - mountain-lodge-2br-condo-living-room.jpg
-  - file: mountain-lodge-ski-lockers.jpg
+  - file: mountain-lodge-2br-condo-kitchen.jpg
     cue: I'm Chris
-  - file: mountain-lodge-atrium-fireplace-lounge.jpg
+  - file: mountain-lodge-ski-slope-view-seating.jpg
     cue: Call me

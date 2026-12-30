@@ -51,10 +51,10 @@ sections:
   photos:
   - file: seneca-studio-bedroom-kitchenette.jpg
     label: Studios to 4 bedrooms
-  - file: seneca-courtyard-hot-tub-overlook.jpg
+  - file: seneca-balconies-courtyard-hot-tub-view.jpg
     cue: hot tub
     label: Sunset hot tub
-  - file: seneca-courtyard-hot-tub-fireplace.jpg
+  - file: seneca-outdoor-fireplace-courtyard.jpg
     cue: outdoor fireplace
     label: Outdoor fireplace
   - file: seneca-sauna-red-heater.jpg
@@ -69,7 +69,7 @@ sections:
   branded: true
   text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
   photos:
-  - seneca-hearthroom-lounge-seating.jpg
+  - seneca-studio-kitchenette-coffee.jpg
   - file: seneca-living-room-courtyard-balcony.jpg
     cue: I'm Chris
   - file: seneca-lodge-entrance-stone-steps.jpg

@@ -29,23 +29,22 @@ sections:
       This is the only condo building in Snowshoe Village with valet service.
     photos:
       - {file: allegheny-springs-winter-main-entrance-driveway.jpg, label: Only Village valet}
-      - {file: allegheny-springs-lobby-fireplace-and-striped-armchairs.jpg, cue: valet}
+      - {file: allegheny-springs-front-entrance-after-snowfall.jpg, cue: valet}
   - chapter: "Ski-in/ski-out & pool"
     text: >-
       Allegheny Springs is ski-in, ski-out, steps from the Ballhooter lift, with a heated outdoor pool
       and hot tub that's open all year.
     photos:
-      - {file: allegheny-springs-slopeside-exterior-with-skiers.jpg, label: Ski-in / ski-out}
+      - {file: /Snowshoe/EDITED/snowshoe-winter-village-ski-slope-overlook.jpg, label: Ski-in / ski-out}
       - {file: allegheny-springs-village-clock-tower-and-ballhooter-aerial.jpg, cue: Ballhooter}
-      - {file: allegheny-springs-courtyard-pool-winter-dusk.jpg, cue: heated outdoor pool, label: Heated pool all year}
+      - {file: allegheny-springs-courtyard-pool-and-balconies.jpg, cue: heated outdoor pool, label: Heated pool all year}
       - {file: allegheny-springs-outdoor-hot-tub-with-stone-border.jpg, cue: hot tub}
   - chapter: "Amenities"
     text: >-
       There's a sauna, a fitness center, ski lockers, and Cheat Mountain Pizza right on site.
     photos:
       - allegheny-springs-dry-sauna.jpg
-      - {file: allegheny-springs-fitness-room-treadmills.jpg, cue: fitness center}
-      - {file: Skiers preparing in a bright locker room.png, cue: ski lockers}
+      - {file: allegheny-springs-ski-bike-storage-and-conference-center-doors.jpg, cue: ski lockers}
       - {file: allegheny-springs-cheat-mountain-pizza-entrance.jpg, cue: Cheat Mountain, label: Cheat Mountain Pizza}
   - chapter: "Full tour"
     branded: true
@@ -53,6 +52,6 @@ sections:
       Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at
       301-501-7231.
     photos:
-      - allegheny-springs-courtyard-fire-pit-gathering.jpg
-      - {file: allegheny-springs-timber-lounge-stone-fireplace.jpg, cue: I'm Chris}
-      - {file: allegheny-springs-snowy-village-walkway.jpg, cue: Call me}
+      - 5.jpg
+      - {file: allegheny-springs-landscaped-courtyard-walkway.jpg, cue: I'm Chris}
+      - {file: allegheny-springs-clock-tower-snowy-plaza.jpg, cue: Call me}

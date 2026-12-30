@@ -43,7 +43,7 @@ sections:
   text: Room to spread out, a short walk from the Village.
   photos:
   - leatherbark-sectional-and-window-daybed.jpg
-  - file: /Snowshoe/EDITED/snowshoe-village-winter-walkway-to-slopes.jpg
+  - file: leatherbark-village-and-lake-aerial.jpg
     cue: short walk
     label: Short walk to the Village
 - chapter: Highlights
@@ -62,8 +62,6 @@ sections:
   - file: leatherbark-sunny-rear-lawn.jpg
     cue: grassy lawn
     label: Big grassy lawn
-  - file: leatherbark-firepit-picnic-area.jpg
-    cue: fire pit
   - file: leatherbark-bus-shelter-roadside.jpg
     cue: shuttle stop
     label: Own shuttle stop

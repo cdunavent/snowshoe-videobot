@@ -1,0 +1,1 @@
+args: [build, loggers-run-short, --upload]

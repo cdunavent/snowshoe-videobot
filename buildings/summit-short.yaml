@@ -56,16 +56,14 @@ sections:
   photos:
   - file: summit-building-d-entrance.jpg
     label: 3-bedroom condos
-  - file: /Snowshoe/EDITED/snowshoe-village-winter-walkway-to-slopes.jpg
+  - file: /Snowshoe/EDITED/snowshoe-winter-village-uphill-ski-trails.jpg
     cue: a walk from
     label: Walk to the slopes
-  - file: summit-stone-fireplace-balcony-view.jpg
+  - file: summit-condos-balconies-walkway.jpg
     cue: west-facing
     label: West-facing balconies
-  - file: summit-firepit-guests-seating.jpg
+  - file: summit-stone-seating-firewood.jpg
     cue: fire pit
-  - file: summit-picnic-area-mountain-view.jpg
-    cue: picnic area
 - chapter: Full tour
   branded: true
   text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
@@ -73,5 +71,5 @@ sections:
   - summit-kitchen-island-and-living-area.jpg
   - file: summit-bunk-room-twin-bunks.jpg
     cue: I'm Chris
-  - file: summit-snowy-deck-mountain-sunset.jpg
+  - file: summit-winter-aerial.jpg
     cue: Call me

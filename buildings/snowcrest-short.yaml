@@ -55,16 +55,12 @@ sections:
   - file: /Top-of-the-World/EDITED/top-of-the-world-soaring-eagle-express-winter-skiers.jpg
     cue: five minutes
     label: 5 min to the lift
-  - file: snowcrest-indoor-hot-tub-with-guests.jpg
+  - file: snowcrest-entry-and-covered-ramp.jpg
     cue: indoor hot tubs
     label: 4 indoor hot tubs
-  - file: snowcrest-game-room-billiards-and-arcade.jpg
-    cue: game room
   - file: snowcrest-shared-laundry-room.jpg
     cue: laundromat
     label: Laundry on every floor
-  - file: snowcrest-winter-fireside-gathering.jpg
-    cue: fire pit
   - file: timbers-bus-stop-11-shelter.jpg
     cue: free shuttle
 - chapter: Full tour

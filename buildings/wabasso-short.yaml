@@ -61,8 +61,6 @@ sections:
   - file: wabasso-exterior-deck-covered-parking.jpg
     cue: covered parking
     label: Covered parking
-  - file: Snowy Apres-Ski by the Firepit.jpg
-    cue: fire pit
   - file: Forest Bike Wash Rack with Mountain Bike.jpg
     cue: bike wash
     label: Bike wash rack
