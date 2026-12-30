@@ -1,0 +1,87 @@
+# DRAFT 2026-12-30: awaiting Chris's OK on the script. Photos checked: none marked Virtually Staged.
+name: Stemwinder
+format: short
+imagekit_folder: /Stemwinder/EDITED
+voice: Chris 1
+music: blue-ridge-mountain
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'Snowshoe Townhomes with the Slopes Just Outside | Stemwinder #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/stemwinder/
+  description: 'Snowshoe townhomes with the slopes just outside. Stemwinder sits at the north end of the Village, next to the Powder Monkey lift, with two- to five-bedroom homes, wood-burning fireplaces and private decks.
+
+
+    Watch the full Stemwinder tour: https://youtu.be/KjYffEjrkrY
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - Stemwinder Snowshoe
+  - Snowshoe townhomes for sale
+  - Snowshoe WV townhomes
+  - slopeside townhome West Virginia
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: Stemwinder
+  line2: Slopeside Townhomes · WV
+  seconds: 4
+endcard_photo: stemwinder-aerial-townhomes-and-ski-lift.jpg
+sections:
+- chapter: Hook
+  text: Want a Snowshoe townhome with the slopes just outside?
+  photos:
+  - file: stemwinder-snowy-townhomes-aerial.jpg
+    x: 0.5
+  - file: stemwinder-winter-slopeside-townhomes.jpg
+    cue: the slopes
+    label: Slopeside
+    x: 0.75
+- chapter: Highlights
+  text: Stemwinder is at the north end of the Village, next to the Powder Monkey lift and a beginner trail. Homes run from two to five bedrooms, with wood-burning fireplaces and private decks. From some of those decks, you can watch skiers and riders come down the hill.
+  photos:
+  - file: stemwinder-10-winter-entry-exterior.jpg
+    x: 0.3
+  - file: /Snowshoe/EDITED/snowshoe-powder-monkey-lift-and-snowboarder.jpg
+    cue: the Powder Monkey
+    label: Next to Powder Monkey
+    x: 0.53
+  - file: stemwinder-bedroom-blue-quilt.jpg
+    cue: two to five
+    label: 2 to 5 bedrooms
+    x: 0.45
+  - file: stemwinder-dining-living-fireplace.jpg
+    cue: wood-burning
+    x: 0.68
+  - file: stemwinder-deck-mountain-view.jpg
+    cue: private decks
+    label: Private decks
+    x: 0.5
+  - file: stemwinder-porch-snowy-ski-trail-view.jpg
+    cue: watch skiers
+    x: 0.6
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - file: stemwinder-kitchen-island-four-stools.jpg
+    x: 0.5
+  - file: stemwinder-game-room-foosball-mountain-view.jpg
+    cue: I'm Chris
+    x: 0.2
+  - file: stemwinder-living-room-pine-paneling.jpg
+    cue: Call me
+    x: 0.45

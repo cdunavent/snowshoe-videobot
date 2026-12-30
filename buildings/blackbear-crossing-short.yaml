@@ -1,0 +1,95 @@
+# DRAFT 2026-12-30: awaiting Chris's OK on the script. Photos checked: none marked Virtually Staged.
+name: Black Bear Crossing
+format: short
+imagekit_folder: /Blackbear-Crossing/EDITED
+voice: Chris 1
+music: folk-acoustic-guitar
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'A Snowshoe Townhome with a Ski-Out Trail & Private Hot Tub | Black Bear Crossing #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/black-bear-crossing/
+  description: 'A Snowshoe townhome for the whole crew, with a ski-out trail and a private hot tub. Most homes at Black Bear Crossing have four or five bedrooms, stone fireplaces and bunk rooms, and stairs lead down to the Black Bear trail.
+
+
+    Watch the full Black Bear Crossing tour: https://youtu.be/Y5fypLVbjCM
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - Black Bear Crossing Snowshoe
+  - Snowshoe townhomes for sale
+  - Snowshoe WV townhomes
+  - ski out townhome West Virginia
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: Black Bear Crossing
+  line2: Ski-Out Townhomes · WV
+  seconds: 4
+endcard_photo: blackbear-crossing-winter-aerial-rooftops.jpg
+sections:
+- chapter: Hook
+  text: Picture a Snowshoe townhome with room for the whole crew, a ski-out trail, and a private hot tub.
+  photos:
+  - file: blackbear-crossing-winter-aerial-townhouses.jpg
+    x: 0.6
+  - file: blackbear-crossing-winter-stairs-to-ski-trail.jpg
+    cue: a ski-out
+    x: 0.5
+  - file: blackbear-crossing-open-hot-tub-wooded-deck.jpg
+    cue: a private hot tub
+    x: 0.42
+- chapter: Highlights
+  text: That's Black Bear Crossing. Most homes have four or five bedrooms, plus stone fireplaces and bunk rooms the kids will love. In the morning, take the stairs down to the Black Bear trail and ski or ride out. Later, meet at the covered pavilion or the courtyard fire pit.
+  photos:
+  - file: blackbear-crossing-townhouse-row-and-front-porches.jpg
+    x: 0.62
+  - file: blackbear-crossing-bedroom-wooded-view.jpg
+    cue: four or five
+    label: Mostly 4–5 bedrooms
+    x: 0.65
+  - file: blackbear-crossing-living-room-stone-fireplace.jpg
+    cue: stone fireplaces
+    x: 0.2
+  - file: blackbear-crossing-bunk-room-navy-quilts.jpg
+    cue: bunk rooms
+    label: Bunk rooms
+    x: 0.76
+  - file: blackbear-crossing-ski-trail-access-v2.jpg
+    cue: take the stairs
+    x: 0.62
+  - file: blackbear-crossing-black-bear-ski-trail.jpg
+    cue: the Black Bear trail
+    x: 0.38
+  - file: blackbear-crossing-pavilion-grilling-station.jpg
+    cue: the covered pavilion
+    label: Covered pavilion
+    x: 0.42
+  - file: blackbear-crossing-courtyard-fire-pit.jpg
+    cue: the courtyard
+    x: 0.5
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - file: blackbear-crossing-kitchen-island.jpg
+    x: 0.45
+  - file: blackbear-crossing-dining-room-fireplace.jpg
+    cue: I'm Chris
+    x: 0.4
+  - file: blackbear-crossing-pavilion-projector-and-screen.jpg
+    cue: Call me
+    x: 0.6
