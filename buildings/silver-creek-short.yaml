@@ -1,0 +1,76 @@
+# DRAFT 2026-12-30: awaiting Chris's OK on the script. Do not build yet.
+name: Silver Creek
+format: short
+imagekit_folder: /Silver-Creek/EDITED
+voice: Chris 1
+music: folk-guitar-optimistic
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'The Snowshoe Condo Lodge at the Base of Its Own Ski Area | Silver Creek #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/silver-creek/
+  description: 'A Snowshoe condo lodge at the base of its own ski area. Silver Creek has slopes, lifts and a rental shop steps from your condo, a magic carpet for beginners, an indoor/outdoor pool and a big atrium lobby.
+
+
+    Watch the full Silver Creek tour: https://youtu.be/f9VkCHiibrw
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - Silver Creek Snowshoe
+  - Silver Creek condos
+  - Snowshoe WV condos
+  - Snowshoe condos for sale
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: Silver Creek
+  line2: Slopeside Condo Lodge · WV
+  seconds: 4
+endcard_photo: silver-creek-32.jpg
+sections:
+- chapter: Hook
+  text: This Snowshoe condo lodge sits at the base of its own ski area.
+  photos:
+  - file: silver-creek-dji-0630.jpg
+  - file: silver-creek-21.jpg
+    cue: its own ski area
+- chapter: Highlights
+  text: At Silver Creek, the slopes, the lifts and the rental shop are steps from your condo. Skiers and riders get their own trails, plus a magic carpet for beginners. Then head in for the indoor and outdoor pool, or unwind in the big atrium lobby.
+  photos:
+  - file: silver-creek-23.jpg
+    label: Slopeside lodge
+  - file: silver-creek-6.jpg
+    cue: the rental shop
+    label: On-site rentals
+  - file: silver-creek-25.jpg
+    cue: Skiers and riders
+  - file: silver-creek-24.jpg
+    cue: a magic carpet
+    label: Beginner friendly
+  - file: silver-creek-15.jpg
+    cue: the indoor
+    label: Indoor/outdoor pool
+  - file: silver-creek-8.jpg
+    cue: the big atrium
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - file: silver-creek-living-room-fireplace.jpg
+  - file: silver-creek-bedroom-rustic-headboard.jpg
+    cue: I'm Chris
+  - file: silver-creek-balcony-pool-view.jpg
+    cue: Call me

@@ -1,0 +1,80 @@
+# DRAFT 2026-12-30: awaiting Chris's OK on the script. Do not build yet.
+name: Lands End
+format: short
+imagekit_folder: /Lands-End/EDITED
+voice: Chris 1
+music: wanderlust-indie-folk
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'Only 12 Townhomes, Across from Snowshoe Village | Lands End #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/lands-end/
+  description: 'Twelve townhomes, big decks and a mountain sunset. Lands End is just across Snowshoe Drive from the Village, and most homes have four bedrooms. Many have an attached two-car garage.
+
+
+    Watch the full Lands End tour: https://youtu.be/kWEG7PIE3XI
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - Lands End Snowshoe
+  - Snowshoe townhomes for sale
+  - Snowshoe WV townhomes
+  - Snowshoe Village
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: Lands End
+  line2: Across from the Village · WV
+  seconds: 4
+endcard_photo: lands-end-townhomes-snowshoe-resort-aerial.jpg
+sections:
+- chapter: Hook
+  text: Twelve townhomes, big private decks, and a mountain sunset.
+  photos:
+  - file: lands-end-townhomes-aerial-sunset.jpg
+  - file: lands-end-sunny-deck-adirondack-chairs.jpg
+    cue: big private
+  - file: lands-end-deck-sunset-mountain-view.jpg
+    cue: a mountain
+- chapter: Highlights
+  text: That's Lands End, just across Snowshoe Drive from the Village, so you can walk to dinner or to the lifts. Most homes have four bedrooms. Picture a crackling fireplace and a full kitchen, and in many homes, an attached two-car garage.
+  photos:
+  - file: lands-end-green-townhome-front-garage.jpg
+    label: Only 12 townhomes
+  - file: /Snowshoe/EDITED/snowshoe-village-winter-aerial.jpg
+    cue: the Village
+    label: Walk to the Village
+  - file: /Snowshoe/EDITED/snowshoe-yellow-jacket-skier-at-green-lift.jpg
+    cue: the lifts
+  - file: lands-end-double-bunk-bedroom.jpg
+    cue: four bedrooms
+    label: Mostly 4 bedrooms
+  - file: lands-end-living-room-stone-fireplace.jpg
+    cue: a crackling
+  - file: lands-end-kitchen-wood-cabinets.jpg
+    cue: a full kitchen
+  - file: lands-end-two-car-garage-interior.jpg
+    cue: an attached
+    label: Garages in many homes
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - file: lands-end-living-room-sofa-deck-view.jpg
+  - file: lands-end-dining-room-deck-access.jpg
+    cue: I'm Chris
+  - file: lands-end-deck-lit-windows-twilight.jpg
+    cue: Call me
