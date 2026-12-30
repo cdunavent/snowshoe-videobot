@@ -47,7 +47,6 @@ sections:
   - file: shamrock-snowy-townhomes-aerial.jpg
   - file: /Snowshoe/EDITED/snowshoe-ski-racks-and-skiers-gearing-up.jpg
     cue: ski-out
-    label: Ski-out trail
 - chapter: Highlights
   text: Shamrock has eighty townhome-style condos close to the Village. When conditions allow, a small green trail, also called Shamrock, lets you ski or ride out. In summer, there's tennis, pickleball, a playground and a fire pit.
   photos:
@@ -58,6 +57,8 @@ sections:
     label: Close to the Village
   - file: shamrock-winter-trail-sign.jpg
     cue: When conditions
+    label: Ski-out trail
+    x: 0.68
   - file: shamrock-tennis-players.jpg
     cue: In summer
     label: Tennis & pickleball

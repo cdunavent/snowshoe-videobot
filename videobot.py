@@ -445,7 +445,7 @@ def pname(p):
 MOVES = ['in', 'pan_r', 'out', 'pan_l']
 
 
-def render_clip(img, dur, move, out):
+def render_clip(img, dur, move, out, fx=None):
     frames = max(2, round(dur * FPS))
     src = out.with_suffix('.src.jpg')
     im0 = Image.open(img)
@@ -456,6 +456,9 @@ def render_clip(img, dur, move, out):
         im0.convert('RGB').resize((ww, hh), Image.LANCZOS).save(src, quality=93)
         span = (ww - W) * 0.4            # use the middle 40% of the travel
         a0 = (ww - W) / 2 - span / 2
+        if fx is not None:               # `x` on the photo (0-1): keep this part of it centered, small drift
+            span = (ww - W) * 0.06
+            a0 = min(max(fx * ww - W / 2 - span / 2, 0), ww - W - span)
         sgn = -1 if move in ('pan_l', 'out') else 1
         xs = f'{a0:.1f}+{span:.1f}*t/{dur:.3f}' if sgn > 0 else f'{a0 + span:.1f}-{span:.1f}*t/{dur:.3f}'
         run(['ffmpeg', '-y', '-v', 'error', '-loop', '1', '-framerate', FPS, '-i', src, '-vf',
@@ -546,11 +549,12 @@ def build(slug, upload, mls=False):
     for w in warn:
         print('WARNING', w, flush=True)
 
+    focus = {pname(p): p['x'] for s in sections for p in s['photos'] if isinstance(p, dict) and 'x' in p}
     clips = []
     for i, (p, d, kind) in enumerate(plan):
         c = work / f'clip{i:02d}.mp4'
         move = 'in' if kind == 'hook' else MOVES[i % len(MOVES)]
-        render_clip(photos / pathlib.Path(p).name, d + TD, move, c)
+        render_clip(photos / pathlib.Path(p).name, d + TD, move, c, focus.get(p))
         clips.append((c, d, kind))
     endcard = work / 'endcard.jpg'
     (make_endcard_mls if mls else make_endcard)(cfg, photos / pathlib.Path(cfg['endcard_photo']).name, endcard)
