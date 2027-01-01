@@ -1,0 +1,1 @@
+args: [patch, ask-what-hoa-dues-cover-short, --old, "Property taxes, insurance for your own unit, and repairs inside it.", --new, "Your electric bill, property taxes, insurance for your own unit, and repairs inside it."]
