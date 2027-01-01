@@ -1,0 +1,64 @@
+# Ask a Snowshoe Broker, vertical only (TikTok/Reel). Facts from Chris's own snowshoemtnhomes.com posts. Real photos only: no staged people or rooms
+name: What HOA Dues Cover
+format: short
+imagekit_folder: /Snowshoe/EDITED
+voice: Chris 1
+music: folk-acoustic-guitar
+history_item_id: null
+contact:
+  cta: More answers on YouTube
+youtube:
+  title: 'What Do Snowshoe HOA Dues Cover? #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/blog/what-snowshoe-condo-hoa-fees-cover/
+  description: |
+    What condo dues usually pay for at Snowshoe, and what is still on the owner. Coverage varies by building and can change.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty in Snowshoe, West Virginia.
+  tags: [Snowshoe HOA fees, Snowshoe condo dues, buying a condo at Snowshoe, Snowshoe real estate, Snowshoe Premier Realty]
+  hashtags: [Shorts, Snowshoe, SnowshoeMountain, WestVirginia]
+  category: 19
+title_card:
+  line1: HOA Dues
+  line2: Ask a Snowshoe Broker
+  seconds: 4
+endcard_photo: /Snowshoe/EDITED/snowshoe-winter-village-ridge-ski-trails-aerial.jpg
+sections:
+- chapter: Hook
+  text: What do HOA dues actually pay for at Snowshoe?
+  photos:
+  - /Seneca/EDITED/seneca-winter-village-aerial.jpg
+- chapter: What dues cover
+  text: Most buildings cover the building and grounds, snow removal, the master insurance policy, management, and reserves. Several Village buildings add water, sewer, trash, and internet. So what's on you? Property taxes, insurance for your own unit, and repairs inside it. Don't just compare the dues. Compare what the dues include.
+  photos:
+  - /Seneca/EDITED/seneca-lodge-winter-exterior.jpg
+  - file: /Leatherbark/EDITED/leatherbark-snowy-entrance-walkway.jpg
+    cue: snow removal
+    label: "Snow removal"
+  - file: /Expedition-Station/EDITED/expedition-station-winter-building-aerial.jpg
+    cue: the master insurance
+    label: "Building insurance"
+  - file: /Snowshoe/EDITED/snowshoe-village-winter-aerial.jpg
+    cue: Several Village
+    label: "Some Village buildings"
+  - file: /Seneca/EDITED/seneca-laundry-washers-and-dryers.jpg
+    cue: water, sewer
+    label: "Water & internet too"
+    x: .25
+  - file: /Seneca/EDITED/seneca-guest-entry-209-211.jpg
+    cue: So what's on you
+    label: "What you still pay"
+  - file: /Loggers-Run/EDITED/loggers-run-snowy-townhomes.jpg
+    cue: insurance for your
+    label: "Your own insurance"
+  - file: /Snowshoe/EDITED/snowshoe-frosted-mountain-ridges-aerial.jpg
+    cue: Don't just compare
+  - file: /Highland-House/EDITED/highland-house-winter-village-exterior.jpg
+    cue: Compare what the
+    label: "Compare what you get"
+- chapter: Contact
+  branded: true
+  text: I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - /Snowshoe/EDITED/snowshoe-basin-winter-aerial.jpg
+  - file: /Leatherbark/EDITED/leatherbark-winter-aerial.jpg
+    cue: Call me

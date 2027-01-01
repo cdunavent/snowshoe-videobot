@@ -1,0 +1,64 @@
+# Ask a Snowshoe Broker, vertical only (TikTok/Reel). Facts from Chris's own snowshoemtnhomes.com posts. Real photos only: no staged people or rooms
+name: What Is the MTA
+format: short
+imagekit_folder: /Snowshoe/EDITED
+voice: Chris 1
+music: blue-ridge-mountain
+history_item_id: null
+contact:
+  cta: More answers on YouTube
+youtube:
+  title: 'What Is the MTA at Snowshoe? #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/blog/mountain-top-assessment/
+  description: |
+    The Mountaintop Assessment explained, including which buildings put it in the HOA dues. Billing can change, so get the current statement for any condo you're considering.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty in Snowshoe, West Virginia.
+  tags: [Snowshoe MTA, Mountaintop Assessment, Snowshoe HOA dues, Snowshoe real estate, Snowshoe Premier Realty]
+  hashtags: [Shorts, Snowshoe, SnowshoeMountain, WestVirginia]
+  category: 19
+title_card:
+  line1: What's the MTA?
+  line2: Ask a Snowshoe Broker
+  seconds: 4
+endcard_photo: /Snowshoe/EDITED/snowshoe-winter-village-ski-slope-overlook.jpg
+sections:
+- chapter: Hook
+  text: What's the MTA at Snowshoe, and why do you have to pay it?
+  photos:
+  - /Snowshoe/EDITED/snowshoe-winter-village-ridge-ski-trails-aerial.jpg
+- chapter: The MTA
+  text: It's the Mountaintop Assessment, a yearly charge that goes to the resort, not your HOA. It helps pay for roads, the shuttle, and fire and public safety. And it isn't always a separate bill. At Allegheny Springs and Soaring Eagle Lodge, it's in the HOA dues. At Mountain Lodge, Rimfire, and Highland House, it's billed on its own.
+  photos:
+  - /Snowshoe/EDITED/snowshoe-winter-village-uphill-ski-trails.jpg
+  - file: /Snowshoe/EDITED/snowshoe-winter-village-approach-directional-sign.jpg
+    cue: It helps pay
+    label: "Roads"
+  - file: /Treetop/EDITED/treetop-snowy-shuttle-stop.jpg
+    cue: the shuttle
+    label: "The shuttle"
+    x: .7
+  - file: /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg
+    cue: And it isn't
+  - file: /Allegheny-Springs/EDITED/allegheny-springs-front-entrance-after-snowfall.jpg
+    cue: Allegheny Springs
+    label: "In the HOA dues"
+  - file: /Soaring-Eagle/EDITED/soaring-eagle-winter-lodge-aerial.jpg
+    cue: Soaring Eagle
+    label: "In the HOA dues"
+  - file: /Mountain-Lodge/EDITED/mountain-lodge-snowy-parking-courtyard.jpg
+    cue: Mountain Lodge
+    label: "Billed separately"
+  - file: /Rimfire/EDITED/rimfire-winter-roadside-exterior.jpg
+    cue: Rimfire
+    label: "Billed separately"
+  - file: /Highland-House/EDITED/highland-house-winter-village-exterior.jpg
+    cue: Highland House
+    label: "Billed separately"
+- chapter: Contact
+  branded: true
+  text: I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - /Snowshoe/EDITED/snowshoe-snowy-chairlift-slopes-homes-aerial.jpg
+  - file: /Snowshoe/EDITED/snowshoe-winter-chalets-and-ridgeline-aerial.jpg
+    cue: Call me

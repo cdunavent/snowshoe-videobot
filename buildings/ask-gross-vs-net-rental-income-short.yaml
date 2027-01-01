@@ -1,0 +1,62 @@
+# Ask a Snowshoe Broker, vertical only (TikTok/Reel). Facts from Chris's own snowshoemtnhomes.com posts. Real photos only: no staged people or rooms
+name: Gross vs Net Rental Income
+format: short
+imagekit_folder: /Snowshoe/EDITED
+voice: Chris 1
+music: wanderlust-indie-folk
+history_item_id: null
+contact:
+  cta: More answers on YouTube
+youtube:
+  title: 'Gross vs Net Rental Income at Snowshoe #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/blog/estimate-snowshoe-vacation-rental-income/
+  description: |
+    How to tell gross rental income from net when you compare Snowshoe condos. General information, not tax or financial advice. Results vary by unit, and past income doesn't guarantee future income.
+
+    I'm Chris Dunavent, broker at Snowshoe Premier Realty in Snowshoe, West Virginia.
+  tags: [Snowshoe rental income, gross vs net rental income, Snowshoe vacation rental, Snowshoe real estate, Snowshoe Premier Realty]
+  hashtags: [Shorts, Snowshoe, SnowshoeMountain, WestVirginia]
+  category: 19
+title_card:
+  line1: Gross or Net?
+  line2: Ask a Snowshoe Broker
+  seconds: 4
+endcard_photo: /Snowshoe/EDITED/snowshoe-winter-village-uphill-ski-trails.jpg
+sections:
+- chapter: Hook
+  text: Somebody tells you what a Snowshoe condo makes in rent. Is that gross, or net?
+  photos:
+  - /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg
+- chapter: Gross vs net
+  text: Gross is the rent, with cleaning and guest fees left out. Those come in and go right back out. Net is what's left after your costs. Management, HOA dues, the MTA, taxes, insurance, utilities, and repairs. So ask which number you're looking at, and ask for two years of it.
+  photos:
+  - file: /Mountain-Lodge/EDITED/mountain-lodge-winter-twilight-aerial.jpg
+    cue: Gross is the rent
+    label: "Gross = the rent"
+  - file: /Snowshoe/EDITED/snowshoe-winter-slopeside-condo-chairlift.jpg
+    cue: with cleaning
+    label: "Minus cleaning & fees"
+  - file: /Seneca/EDITED/seneca-lodge-winter-exterior.jpg
+    cue: Net is what's left
+    label: "Net = after costs"
+  - file: /Allegheny-Springs/EDITED/allegheny-springs-front-entrance-after-snowfall.jpg
+    cue: HOA dues
+    label: "HOA dues & MTA"
+  - file: /Expedition-Station/EDITED/expedition-station-winter-building-aerial.jpg
+    cue: taxes, insurance
+    label: "Taxes & insurance"
+  - file: /Loggers-Run/EDITED/loggers-run-snowy-townhomes.jpg
+    cue: and repairs
+    label: "Repairs"
+  - file: /Snowshoe/EDITED/snowshoe-winter-village-chapel-sunlit-mountain-panorama.jpg
+    cue: So ask which
+  - file: /Soaring-Eagle/EDITED/soaring-eagle-winter-lodge-aerial.jpg
+    cue: and ask for two
+    label: "Ask for 2 years"
+- chapter: Contact
+  branded: true
+  text: I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - /Snowshoe/EDITED/snowshoe-winter-mountain-valley-aerial.jpg
+  - file: /Snowshoe/EDITED/snowshoe-winter-chalets-and-ridgeline-aerial.jpg
+    cue: Call me
