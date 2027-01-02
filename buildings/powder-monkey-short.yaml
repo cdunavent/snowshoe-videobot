@@ -44,8 +44,8 @@ sections:
 - chapter: Hook
   text: How about a Snowshoe townhome with a ski lift next door?
   photos:
-  - file: powder-monkey-deck-chairlift-swing.jpg
-    x: 0.55
+  - file: powder-monkey-deck-chairlift-view.jpg
+    x: 0.17
   - file: powder-monkey-lift-terminal-winter.jpg
     cue: a ski lift
     label: Next to the lift
@@ -76,10 +76,10 @@ sections:
   - file: powder-monkey-living-room-loft-fireplace.jpg
     cue: a gas fireplace
     x: 0.15
-  - file: powder-monkey-deck-chairlift-view.jpg
+  - file: powder-monkey-deck-chairlift-swing.jpg
     cue: a private deck
     label: Private decks
-    x: 0.17
+    x: 0.55
 - chapter: Full tour
   branded: true
   text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
