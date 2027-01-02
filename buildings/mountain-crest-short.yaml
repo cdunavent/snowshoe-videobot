@@ -1,0 +1,93 @@
+# DRAFT 2027-01-02: awaiting Chris's OK on the script. Photos checked: none marked Virtually Staged.
+name: Mountain Crest
+format: short
+imagekit_folder: /Mountain-Crest/EDITED
+voice: Chris 1
+music: fried-taters-bluegrass
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'Walk to the Lift from Your Snowshoe Condo | Mountain Crest #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/mountain-crest/
+  description: 'Walk to the lift from your Snowshoe condo. Mountain Crest sits on North Mountain, about 125 yards from the slopes and the Powderidge lift, with studios and studio lofts, private outdoor entrances and the resort shuttle out front.
+
+
+    Watch the full Mountain Crest tour: https://youtu.be/G4BzW-KWvFg
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - Mountain Crest Snowshoe
+  - Snowshoe WV condos
+  - Snowshoe condos for sale
+  - Snowshoe studio condo
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: Mountain Crest
+  line2: North Mountain · WV
+  seconds: 4
+endcard_photo: mountain-crest-snowshoe-ridgeline-aerial.jpg
+sections:
+- chapter: Hook
+  text: How would you like to walk to the lift from your Snowshoe condo?
+  photos:
+  - file: mountain-crest-front-entrance-and-balconies.jpg
+    x: 0.5
+  - file: /Powderidge/EDITED/powderidge-winter-chairlift-trail-access.jpg
+    cue: walk to the lift
+    label: Walk to the lift
+    x: 0.25
+- chapter: Highlights
+  text: Mountain Crest sits on North Mountain, about 125 yards from the slopes and the Powderidge lift. Choose a studio, or a studio loft that can sleep up to six. Every condo has its own outdoor entrance, and many have wood-burning fireplaces, with firewood storage on site. For dinner in the Village, the resort shuttle stops out front.
+  photos:
+  - file: mountain-crest-front-aerial-in-fall-sunlight.jpg
+    x: 0.5
+  - file: /Powderidge/EDITED/powderidge-winter-skiers-trail-view.jpg
+    cue: the slopes
+    label: 125 yards to the slopes
+    x: 0.6
+  - file: mountain-crest-studio-bed-and-nightstands.jpg
+    cue: a studio,
+    label: Studios & lofts
+    x: 0.45
+  - file: mountain-crest-dining-table-and-balcony-door.jpg
+    cue: sleep up to six
+    x: 0.55
+  - file: mountain-crest-bear-emblem-entrance.jpg
+    cue: its own outdoor
+    label: Private entrances
+    x: 0.58
+  - file: mountain-crest-living-area-stone-fireplace.jpg
+    cue: wood-burning
+    x: 0.84
+  - file: mountain-crest-firewood-storage.jpg
+    cue: firewood storage
+    x: 0.75
+  - file: /Snowshoe/EDITED/snowshoe-village-winter-aerial.jpg
+    cue: the Village
+    label: Shuttle to the Village
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - file: mountain-crest-kitchen-sink-and-range.jpg
+    x: 0.55
+  - file: mountain-crest-balcony-wooded-view.jpg
+    cue: I'm Chris
+    x: 0.45
+  - file: mountain-crest-entrance-sign.jpg
+    cue: Call me
+    x: 0.72

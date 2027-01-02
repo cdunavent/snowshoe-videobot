@@ -1,0 +1,94 @@
+# DRAFT 2027-01-02: awaiting Chris's OK on the script. Photos checked: none marked Virtually Staged.
+name: Camp Four
+format: short
+imagekit_folder: /Camp-Four/EDITED
+voice: Chris 1
+music: banjo-romp
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'Snowshoe Townhomes with Room to Spread Out | Camp Four #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/camp-four/
+  description: 'Snowshoe townhomes with room to spread out. Camp Four is on quiet North Mountain, behind the green Camp Four trail, with one- to four-bedroom homes, a shared hot tub, a picnic area and a free shuttle to the Village.
+
+
+    Watch the full Camp Four tour: https://youtu.be/npOKsY8gM_o
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - Camp Four Snowshoe
+  - Snowshoe WV townhomes
+  - Snowshoe townhomes for sale
+  - Snowshoe North Mountain
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: Camp Four
+  line2: North Mountain · WV
+  seconds: 4
+endcard_photo: camp-four-aerial-over-snowshoe-basin.jpg
+sections:
+- chapter: Hook
+  text: Want a Snowshoe townhome with room to spread out?
+  photos:
+  - file: camp-four-entrance-sign-in-winter.jpg
+    x: 0.5
+  - file: camp-four-living-room-red-sofas.jpg
+    cue: room to spread out
+    x: 0.42
+- chapter: Highlights
+  text: Camp Four is on quiet North Mountain, tucked behind the green Camp Four trail, which leads to the Powderidge lift. Homes run from one to four bedrooms, and many have a gas fireplace. You also get a shared hot tub and a picnic area, plus a free shuttle to the Village.
+  photos:
+  - file: camp-four-twin-entrances-stone-columns.jpg
+    label: Quiet North Mountain
+    x: 0.5
+  - file: camp-four-winter-aerial-with-ski-slopes.jpg
+    cue: tucked behind
+    x: 0.5
+  - file: /Powderidge/EDITED/powderidge-ski-trail-and-lift-station.jpg
+    cue: the Powderidge lift
+    x: 0.45
+  - file: camp-four-paisley-bedroom-corner-windows.jpg
+    cue: one to four
+    label: 1 to 4 bedrooms
+    x: 0.55
+  - file: camp-four-striped-quilt-bedroom-deck.jpg
+    cue: a gas fireplace
+    x: 0.15
+  - file: camp-four-camp-4-hot-tub.jpg
+    cue: a shared hot tub
+    label: Shared hot tub
+    x: 0.5
+  - file: camp-four-picnic-table-and-grill.jpg
+    cue: a picnic area
+    label: Picnic area
+    x: 0.35
+  - file: /Powderidge/EDITED/powderidge-camp-four-shuttle-stop.jpg
+    cue: a free shuttle
+    label: Free shuttle
+    x: 0.47
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - file: camp-four-dining-area-living-room.jpg
+    x: 0.65
+  - file: camp-four-sunny-deck-woodland-view.jpg
+    cue: I'm Chris
+    x: 0.68
+  - file: camp-four-entryway-gear-racks.jpg
+    cue: Call me
+    x: 0.65
