@@ -67,7 +67,7 @@ sections:
     x: 0.55
   - file: camp-four-striped-quilt-bedroom-deck.jpg
     cue: a gas fireplace
-    x: 0.15
+    x: 0.0
   - file: camp-four-camp-4-hot-tub.jpg
     cue: a shared hot tub
     label: Shared hot tub
