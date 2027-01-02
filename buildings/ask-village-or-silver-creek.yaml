@@ -91,7 +91,7 @@ scenes:
       - /Sunset-Cantina/EDITED/sunset-cantina-snowy-storefront-and-skis.jpg
       - {file: /Snowshoe/EDITED/snowshoe-village-skiers-outside-the-junction.jpg, cue: Restaurants}
       - {file: /Highland-House/EDITED/highland-house-slopeside-entrance.jpg, cue: some buildings}
-      - {file: /Snowshoe/EDITED/snowshoe-winter-village-holiday-lights-evening.jpg, cue: Park once, x: .2}
+      - {file: /Seneca/EDITED/seneca-winter-village-aerial.jpg, cue: Park once}
     items:
       - {text: Restaurants and shops, cue: Restaurants}
       - {text: Lifts close by, cue: lifts}
