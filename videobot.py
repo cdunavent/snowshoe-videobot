@@ -1305,7 +1305,7 @@ def check():
 if __name__ == '__main__':
     load_env()
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2', 'setthumb', 'retake', 'list', 'getmusic', 'contact', 'ytdelete', 'ytunlist', 'mls', 'webshot', 'fbcopy'])
+    ap.add_argument('cmd', choices=['build', 'check', 'patch', 'yt-auth', 'upload', 'thumb', 'unlabel', 'avatars', 'banners', 'refresh', 'yt-auth2', 'setthumb', 'retake', 'list', 'getmusic', 'contact', 'ytdelete', 'ytunlist', 'mls', 'webshot', 'fbcopy', 'putimg'])
     ap.add_argument('--on', action='store_true', help='with unlabel: turn the AI label ON instead of off')
     ap.add_argument('slug', nargs='?')
     ap.add_argument('--upload', action='store_true')
@@ -1390,6 +1390,9 @@ if __name__ == '__main__':
                 print('ERROR', sl, e, flush=True)
     elif a.cmd == 'refresh':
         yt_refresh(a.slug)
+    elif a.cmd == 'putimg':
+        # Copy a photo from assets/social/ to ImageKit drafts, so a social post can use it
+        print('IMAGE', ik_upload(ROOT / 'assets' / 'social' / Path(a.slug).name, '/Videos/drafts'))
     elif a.cmd == 'banners':
         make_banners()
     elif a.cmd == 'avatars':
