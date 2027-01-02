@@ -1,0 +1,99 @@
+# DRAFT 2027-01-02: awaiting Chris's OK on the script. Photos checked: none marked Virtually Staged.
+name: Powderidge
+format: short
+imagekit_folder: /Powderidge/EDITED
+voice: Chris 1
+music: autumn-acoustic-guitar
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'Slopeside on the Quiet Side of Snowshoe | Powderidge #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/powderidge/
+  description: 'Slopeside condos on the quiet side of Snowshoe. Powderidge is on North Mountain, near the top of the Powderidge lift, with one-bedroom condos, two-bedroom flats and two-bedroom townhome-style units. The resort shuttle to the Village stops across the street.
+
+
+    Watch the full Powderidge tour: https://youtu.be/0F62EVJBS2k
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - Powderidge Snowshoe
+  - Powderidge condos
+  - Snowshoe WV condos
+  - Snowshoe condos for sale
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: Powderidge
+  line2: North Mountain · WV
+  seconds: 4
+endcard_photo: powderidge-summer-townhomes-lake-panorama.jpg
+sections:
+- chapter: Hook
+  text: Want to be slopeside at Snowshoe, on the quiet side of the mountain?
+  photos:
+  - file: powderidge-winter-ski-trail-townhomes.jpg
+    label: Slopeside
+    x: 0.62
+  - file: powderidge-snow-covered-townhomes-aerial.jpg
+    cue: the quiet side
+    x: 0.5
+- chapter: Highlights
+  text: Powderidge is on North Mountain, near the top of the Powderidge lift, with the Basin's northern trails close by. Choose a one-bedroom condo, a two-bedroom flat, or a two-bedroom townhome-style unit. Many have fireplaces, plus there are mudrooms for your gear and private decks. For dinner in the Village, catch the shuttle across the street.
+  photos:
+  - file: powderidge-winter-sign-and-green-roofs.jpg
+    label: North Mountain
+    x: 0.53
+  - file: powderidge-ski-trail-and-lift-station.jpg
+    cue: the Powderidge lift
+    x: 0.45
+  - file: powderidge-skiers-and-snowboarders-at-trail-junction.jpg
+    cue: northern trails
+    x: 0.72
+  - file: powderidge-living-room-live-edge-table.jpg
+    cue: a one-bedroom
+    label: 1 & 2 bedrooms
+    x: 0.5
+  - file: powderidge-bedroom-bear-quilt-woodland-view.jpg
+    cue: a two-bedroom townhome
+    x: 0.45
+  - file: powderidge-fireplace-and-mountain-tv.jpg
+    cue: fireplaces
+    x: 0.5
+  - file: powderidge-blue-entryway-wall-rack.jpg
+    cue: mudrooms
+    x: 0.3
+  - file: powderidge-deck-grill-mountain-view.jpg
+    cue: private decks
+    label: Private decks
+    x: 0.35
+  - file: /Snowshoe/EDITED/snowshoe-village-winter-aerial.jpg
+    cue: the Village
+  - file: powderidge-camp-four-shuttle-stop.jpg
+    cue: the shuttle
+    label: Shuttle stop
+    x: 0.47
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - file: powderidge-kitchen-breakfast-bar-four-stools.jpg
+    x: 0.5
+  - file: powderidge-snowy-entry-lift-view.jpg
+    cue: I'm Chris
+    x: 0.5
+  - file: powderidge-winter-ridgeline-from-ski-trail.jpg
+    cue: Call me
+    x: 0.55

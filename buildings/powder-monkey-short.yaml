@@ -1,0 +1,94 @@
+# DRAFT 2027-01-02: awaiting Chris's OK on the script. Photos checked: none marked Virtually Staged.
+name: Powder Monkey
+format: short
+imagekit_folder: /Powder-Monkey/EDITED
+voice: Chris 1
+music: acoustic-guitar-warm
+history_item_id: null
+contact:
+  cta: Full tour on my channel
+youtube:
+  title: 'Snowshoe Townhomes with a Ski Lift Next Door | Powder Monkey #Shorts'
+  community_url: https://www.snowshoemtnhomes.com/powder-monkey/
+  description: 'Snowshoe townhomes with a ski lift next door. Powder Monkey sits beside the Powder Monkey lift, about a five-minute walk from the Village, with the new Shavers Center and Tuque''s next door and Western Territory across the street.
+
+
+    Watch the full Powder Monkey tour: https://youtu.be/Gf6z2MSzKek
+
+
+    I''m Chris Dunavent, broker at Snowshoe Premier Realty, and broker for Mountaintop Condos, a vacation rental management company at Snowshoe Mountain Resort in West Virginia.
+
+    '
+  tags:
+  - Powder Monkey Snowshoe
+  - Powder Monkey townhomes
+  - Snowshoe WV townhomes
+  - Snowshoe townhomes for sale
+  - Snowshoe Mountain
+  - Snowshoe Mountain Resort
+  - Snowshoe West Virginia
+  - Snowshoe Premier Realty
+  - Shorts
+  hashtags:
+  - Shorts
+  - Snowshoe
+  - SnowshoeMountain
+  - WestVirginia
+  category: 19
+title_card:
+  line1: Powder Monkey
+  line2: Townhomes by the Lift · WV
+  seconds: 4
+endcard_photo: powder-monkey-aerial-chairlift-and-mountain-ridges.jpg
+sections:
+- chapter: Hook
+  text: How about a Snowshoe townhome with a ski lift next door?
+  photos:
+  - file: powder-monkey-deck-chairlift-swing.jpg
+    x: 0.55
+  - file: powder-monkey-lift-terminal-winter.jpg
+    cue: a ski lift
+    label: Next to the lift
+    x: 0.68
+- chapter: Highlights
+  text: Powder Monkey sits beside the Powder Monkey lift, about a five-minute walk from the Village. The new Shavers Center and Tuque's are next door, and Western Territory is just across the street. Inside, you get two or three bedrooms, a gas fireplace, and a private deck.
+  photos:
+  - file: powder-monkey-tall-tree-trail-chalets.jpg
+    x: 0.62
+  - file: /Snowshoe/EDITED/snowshoe-village-winter-aerial.jpg
+    cue: the Village
+    label: 5-minute walk
+  - file: /Shavers-Center/EDITED/shavers-center-outdoor-deck.jpg
+    cue: The new Shavers
+    label: Shavers Center next door
+    x: 0.65
+  - file: /Tuques/EDITED/tuques-winter-exterior.jpg
+    cue: Tuque's
+    x: 0.45
+  - file: /Snowshoe/EDITED/snowshoe-western-express-terminal-winter.jpg
+    cue: Western Territory
+    label: Western Territory
+    x: 0.42
+  - file: powder-monkey-bedroom-vaulted-ceiling.jpg
+    cue: two or three
+    label: 2 & 3 bedrooms
+    x: 0.45
+  - file: powder-monkey-living-room-loft-fireplace.jpg
+    cue: a gas fireplace
+    x: 0.15
+  - file: powder-monkey-deck-chairlift-view.jpg
+    cue: a private deck
+    label: Private decks
+    x: 0.17
+- chapter: Full tour
+  branded: true
+  text: Want the full tour? It's on my channel. I'm Chris, broker with Snowshoe Premier Realty. Call me at 301-501-7231.
+  photos:
+  - file: powder-monkey-bedroom-patchwork-quilt.jpg
+    x: 0.5
+  - file: powder-monkey-sitting-area-balcony-doors.jpg
+    cue: I'm Chris
+    x: 0.55
+  - file: /Snowshoe/EDITED/snowshoe-three-chairlift-riders-over-ski-run.jpg
+    cue: Call me
+    x: 0.65
