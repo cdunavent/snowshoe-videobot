@@ -74,7 +74,7 @@ sections:
     x: 0.5
   - file: powderidge-blue-entryway-wall-rack.jpg
     cue: mudrooms
-    x: 0.3
+    x: 0.62
   - file: powderidge-deck-grill-mountain-view.jpg
     cue: private decks
     label: Private decks
@@ -93,7 +93,7 @@ sections:
     x: 0.5
   - file: powderidge-snowy-entry-lift-view.jpg
     cue: I'm Chris
-    x: 0.5
+    x: 0.27
   - file: powderidge-winter-ridgeline-from-ski-trail.jpg
     cue: Call me
     x: 0.55
