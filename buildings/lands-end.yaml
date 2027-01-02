@@ -34,7 +34,7 @@ title_card:
   line1: Lands End
   line2: Across from Snowshoe Village · Snowshoe, WV
   seconds: 6
-endcard_photo: /Snowshoe/EDITED/snowshoe-winter-village-holiday-lights-evening.jpg
+endcard_photo: lands-end-rear-decks-blue-hour.jpg
 hook:
   shots:
     - {photo: lands-end-townhomes-aerial-sunset.jpg, text: "Only\n12 homes.", seconds: 1.1}
@@ -56,9 +56,9 @@ sections:
       to the lifts with your skis or board, or hop on the resort shuttle and let someone else drive.
     photos:
       - /Snowshoe/EDITED/snowshoe-winter-village-directional-sign.jpg
-      - {file: /Snowshoe/EDITED/snowshoe-winter-village-walkway-and-lodges.jpg, cue: the Village for dinner, label: Walk to the Village}
+      - {file: /Snowshoe/EDITED/snowshoe-village-skiers-outside-the-junction.jpg, cue: the Village for dinner, label: Walk to the Village}
       - {file: /Snowshoe/EDITED/snowshoe-yellow-jacket-skier-at-green-lift.jpg, cue: the lifts}
-      - {file: /Snowshoe/EDITED/snowshoe-village-entrance-shuttle-stop.jpg, cue: resort shuttle, label: Resort shuttle}
+      - {file: /Silver-Creek/EDITED/silver-creek-19.jpg, cue: resort shuttle, label: Resort shuttle}
   - chapter: "Inside the townhomes"
     text: >-
       Inside, these homes spread out over multiple levels, and most have four bedrooms.
@@ -101,7 +101,7 @@ sections:
       - lands-end-kitchen-red-kettle-coffee-maker.jpg
       - {file: lands-end-twin-bedroom-floral-linens.jpg, cue: real estate sales}
       - {file: /Snowshoe/EDITED/mountaintop-condos-website.jpg, cue: Mountaintop Condos}
-      - {file: /Snowshoe/EDITED/snowshoe-village-winter-walkway-to-slopes.jpg, cue: most of the buildings}
+      - {file: /Snowshoe/EDITED/snowshoe-village-winter-aerial.jpg, cue: most of the buildings}
       - {file: lands-end-kitchen-cart-stainless-appliances.jpg, cue: perform as rentals}
       - {file: lands-end-bathroom-wood-vanity.jpg, cue: rental income}
       - {file: /Snowshoe/EDITED/snowshoe-winter-slopes-village-aerial.jpg, cue: for sale}
