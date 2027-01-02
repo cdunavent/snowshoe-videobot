@@ -1392,7 +1392,7 @@ if __name__ == '__main__':
         yt_refresh(a.slug)
     elif a.cmd == 'putimg':
         # Copy a photo from assets/social/ to ImageKit drafts, so a social post can use it
-        print('IMAGE', ik_upload(ROOT / 'assets' / 'social' / Path(a.slug).name, '/Videos/drafts'))
+        print('IMAGE', ik_upload(ROOT / 'assets' / 'social' / pathlib.Path(a.slug).name, '/Videos/drafts'))
     elif a.cmd == 'banners':
         make_banners()
     elif a.cmd == 'avatars':
